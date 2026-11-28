@@ -55,7 +55,7 @@
 				provincias={provinciasSenado}
 				buscador
 				onMunicipio={irAMunicipioDelSenado}
-				nota={`Senadores de elección directa — ${CONVOCATORIA} — busca tu municipio o pasa el ratón para ver el detalle. Gris = sin escrutar; en un empate a escaños se pinta el color del más votado y el popup lo indica`}
+				nota={`Senadores de elección directa — ${CONVOCATORIA} — busca tu municipio o pasa el ratón para ver el detalle. Gris = sin escrutar; en un empate a senadores se pinta el color del más votado y el popup lo indica`}
 			>
 				{#snippet popup(a)}
 					<div class="popup-senado">

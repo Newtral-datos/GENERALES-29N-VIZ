@@ -53,6 +53,7 @@
 		municipios,
 		nota,
 		buscador = false,
+		buscadorArriba = false,
 		color,
 		leyenda,
 		nivelInicial = 'ccaa',
@@ -67,6 +68,17 @@
 		municipios: Snippet<[string]>;
 		nota: string;
 		buscador?: boolean;
+		/**
+		 * Dónde va la caja de buscar municipio: debajo del mapa (por defecto) o
+		 * encima, justo bajo las migas de pan.
+		 *
+		 * Lo pide `/senado/provincias`, donde esta vista ya tiene su propio
+		 * desplegable de provincia encima del mapa: con el buscador abajo, los dos
+		 * formularios que hacen lo mismo —elegir territorio— quedaban uno a cada
+		 * lado de la figura y el de municipio no se veía sin bajar. Arriba se leen
+		 * como lo que son, las dos formas de entrar al mapa.
+		 */
+		buscadorArriba?: boolean;
 		/**
 		 * Con qué color se rellena cada ámbito. Por defecto, el del partido
 		 * ganador.
@@ -422,6 +434,10 @@
 			{/if}
 		</nav>
 
+		{#if buscador && buscadorArriba}
+			{@render cajaBuscador()}
+		{/if}
+
 		{#if nivel === 'municipio' && codProvSel}
 			{@render municipios(codProvSel)}
 		{:else if !allFeatures || !ccaaFeatures || !ambitos}
@@ -489,34 +505,40 @@
 		{/if}
 	</div>
 
-	{#if buscador}
-		<div class="buscador">
-			<input
-				type="text"
-				class="buscador-input"
-				placeholder="Buscar municipio…"
-				bind:value={busqueda}
-				onfocus={() => (dropdownAbierto = true)}
-				onblur={onBuscadorBlur}
-			/>
-			{#if dropdownAbierto && resultadosBusqueda.length}
-				<ul class="buscador-resultados">
-					{#each resultadosBusqueda as m (m.codProv + m.ine)}
-						<li>
-							<button type="button" class="buscador-opcion" onclick={() => irAMunicipio(m)}>
-								{m.nombre} <span class="buscador-provincia">({m.provincia})</span>
-							</button>
-						</li>
-					{/each}
-				</ul>
-			{:else if dropdownAbierto && normalizar(busqueda.trim()).length >= 2}
-				<ul class="buscador-resultados">
-					<li class="buscador-sin-resultados">Sin coincidencias</li>
-				</ul>
-			{/if}
-	</div>
+	{#if buscador && !buscadorArriba}
+		{@render cajaBuscador()}
 	{/if}
 </div>
+
+<!-- Un solo sitio donde se escribe la caja de buscar: la posición la decide
+     `buscadorArriba`, no una copia del marcado en cada sitio. -->
+{#snippet cajaBuscador()}
+	<div class="buscador" class:arriba={buscadorArriba}>
+		<input
+			type="text"
+			class="buscador-input"
+			placeholder="Buscar municipio…"
+			bind:value={busqueda}
+			onfocus={() => (dropdownAbierto = true)}
+			onblur={onBuscadorBlur}
+		/>
+		{#if dropdownAbierto && resultadosBusqueda.length}
+			<ul class="buscador-resultados">
+				{#each resultadosBusqueda as m (m.codProv + m.ine)}
+					<li>
+						<button type="button" class="buscador-opcion" onclick={() => irAMunicipio(m)}>
+							{m.nombre} <span class="buscador-provincia">({m.provincia})</span>
+						</button>
+					</li>
+				{/each}
+			</ul>
+		{:else if dropdownAbierto && normalizar(busqueda.trim()).length >= 2}
+			<ul class="buscador-resultados">
+				<li class="buscador-sin-resultados">Sin coincidencias</li>
+			</ul>
+		{/if}
+	</div>
+{/snippet}
 
 {#if activeProvincia}
 	<div class="popup" style="left:{popupPos.x}px; top:{popupPos.y}px;">
@@ -630,6 +652,11 @@
 	.buscador {
 		position: relative;
 		margin: 12px 0 0 0;
+	}
+
+	/* Encima del mapa el hueco va al otro lado: separa del mapa, no de las migas. */
+	.buscador.arriba {
+		margin: 0 0 14px 0;
 	}
 
 	.buscador-input {

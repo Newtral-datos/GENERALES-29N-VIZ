@@ -69,6 +69,14 @@ const DEL_REPO = [
 	// Geometría del nivel de comunidad: es la vista por defecto del mapa de la
 	// home y faltaba en esta lista.
 	'ccaa.geojson',
+	// Geometría municipal: 52 ficheros, ~4 MB, el nivel más bajo del
+	// drill-down. Tampoco la escribe el pipeline —sale de
+	// `scripts/generar_geometria_provincias.py` y del reparto con mapshaper— y
+	// faltaba aquí igual que faltó `ccaa.geojson`. Si no está, el mapa de
+	// municipios no dibuja nada en las cuatro vistas que bajan a ese nivel
+	// (Congreso, Senado y los dos de participación) y en consola solo hay un
+	// 404 por provincia que nadie mira la noche electoral.
+	'municipios/',
 	// Composición de la convocatoria anterior. Es dato fijo y además el respaldo
 	// del panel cuando todavía no hay escrutinio: sin estos dos, a las 20:00 del
 	// 29N la tabla y el hemiciclo salen vacíos. Los genera
@@ -96,7 +104,13 @@ const DEL_REPO = [
 const FAMILIAS = {
 	'23j': [
 		{ nombre: 'participación', ficheros: ['participacion23j.json'] },
-		{ nombre: 'participación por municipio', ficheros: ['participacion-municipios-29n/'] },
+		// 23J NO tiene participación por municipio: ningún script la genera (los
+		// de `historico/` escriben solo `participacion23j.json`). Aquí había una
+		// entrada apuntando a `participacion-municipios-29n/`, que es del 29N —un
+		// copia-pega de la rama de abajo—, y daba las dos señales falsas posibles:
+		// si esa carpeta del 29N existía, declaraba completa una familia de 23J
+		// que no existe; si no, avisaba para siempre de que "falta" algo que nunca
+		// hubo. Encontrado el 27/11 al cerrar I1.
 		{
 			nombre: 'escrutinio',
 			ficheros: ['resultados23j.json', 'resultadosSenado23j.json']
@@ -110,12 +124,38 @@ const FAMILIAS = {
 			nombre: 'escrutinio',
 			ficheros: ['resultados29n.json', 'resultadosSenado29n.json']
 		},
-		{ nombre: 'escrutinio por municipio', ficheros: ['resultados-municipios-29n/'] }
+		// Las dos cámaras van en la MISMA familia, y eso es el arreglo de I1.
+		//
+		// El municipal del Senado no estaba en esta lista: se podía publicar el
+		// mapa municipal del Congreso con el del Senado vacío y el predeploy
+		// pasaba en verde. Pero ponerlo como familia aparte no lo arregla —
+		// probado el 27/11—, porque una familia que falta **entera** es un estado
+		// válido (es el caso de `--rapido`), así que "falta el del Senado" salía
+		// como aviso y seguía pasando.
+		//
+		// Juntas, la aritmética de familias dice lo correcto en los tres casos:
+		// las dos presentes = completa; las dos ausentes = `--rapido`, avisa y
+		// pasa; **una sola = a medias y aborta**, que es la vuelta cortada entre
+		// `congreso_29n_municipios` y `senado_29n_municipios`. La invariante que
+		// lo sostiene: ningún modo del script escribe una sin la otra.
+		{
+			nombre: 'escrutinio por municipio (las dos cámaras)',
+			ficheros: ['resultados-municipios-29n/', 'resultados-municipios-senado-29n/']
+		}
 	]
 };
 
-// Cuál de esas carpetas debería tener 52 provincias.
-const CARPETA_MUNICIPIOS = { '23j': 'resultados-municipios/', '29n': 'resultados-municipios-29n/' };
+// Las carpetas por provincia que deberían tener 52 ficheros, por convocatoria.
+// Antes solo se contaba la del escrutinio del Congreso; las otras tres bajaban
+// al mismo nivel y no las miraba nadie.
+const CARPETAS_POR_PROVINCIA = {
+	'23j': ['resultados-municipios/'],
+	'29n': [
+		'resultados-municipios-29n/',
+		'resultados-municipios-senado-29n/',
+		'participacion-municipios-29n/'
+	]
+};
 
 const existe = (f) => existsSync(join(DATA, f.replace(/\/$/, '')));
 
@@ -129,6 +169,20 @@ if (faltanRepo.length) {
 	console.error('\nLos dos `anterior-*.json` los regenera `python3 -m pipeline.procesado.anterior_29n`.');
 	console.error('El índice del buscador, `python3 scripts/generar_indice_municipios.py`.');
 	console.error('La geometría y las tablas fijas están versionadas: `git checkout -- static/data`.');
+	process.exit(1);
+}
+
+// La geometría municipal son 52 ficheros, y que la carpeta exista no dice que
+// estén todos: un `mapshaper -split` interrumpido deja unas cuantas provincias
+// sin su geojson, y el síntoma es un mapa en blanco **solo** en esas, que es
+// de lo más difícil de ver mirando el panel. Aborta igual que si faltara la
+// carpeta: es material del repo, no de la jornada.
+const dirGeoMunicipios = join(DATA, 'municipios');
+const geoMunicipios = readdirSync(dirGeoMunicipios).filter((f) => f.endsWith('.geojson')).length;
+if (geoMunicipios < 52) {
+	console.error(`\nLa geometría municipal está a medias: ${geoMunicipios} de 52 provincias en static/data/municipios/.`);
+	console.error('Las provincias que falten saldrán con el mapa en blanco y solo un 404 en consola.');
+	console.error('Está versionada: `git checkout -- static/data/municipios`.');
 	process.exit(1);
 }
 
@@ -176,12 +230,13 @@ if (!completas.length) {
 for (const f of completas) console.log(`  ✓ ${f.nombre}`);
 for (const f of vacias) console.warn(`  ⚠ sin ${f.nombre} — esas piezas saldrán vacías o en gris`);
 
-const dirMunicipios = join(DATA, CARPETA_MUNICIPIOS[fuente].replace(/\/$/, ''));
-if (existsSync(dirMunicipios)) {
-	const n = readdirSync(dirMunicipios).filter((f) => f.endsWith('.json')).length;
+for (const carpeta of CARPETAS_POR_PROVINCIA[fuente]) {
+	const dir = join(DATA, carpeta.replace(/\/$/, ''));
+	if (!existsSync(dir)) continue;
+	const n = readdirSync(dir).filter((f) => f.endsWith('.json')).length;
 	// 52 provincias. Menos no es necesariamente un error durante la jornada (el
 	// Ministerio publica por ámbitos), pero conviene verlo antes de publicar.
-	if (n < 52) console.warn(`  aviso: ${CARPETA_MUNICIPIOS[fuente]} tiene ${n} de 52 provincias`);
+	if (n < 52) console.warn(`  aviso: ${carpeta} tiene ${n} de 52 provincias`);
 }
 
 

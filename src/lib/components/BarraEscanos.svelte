@@ -236,6 +236,16 @@
 		display: flex;
 		flex-direction: column;
 		align-items: center;
+		/* La marca va ENCIMA de los segmentos, así que sin esto se come su hover:
+		   el partido que cae bajo la línea de mayoría no enseñaba su popup. Y no
+		   es un hueco de 2px, que sería difícil de notar — lo que tapa es el
+		   rótulo "Mayoría / 176", que va en `nowrap` y mide bastante más que la
+		   raya. Justo el partido que está en la frontera de la mayoría, que es el
+		   que más interés tiene la noche electoral.
+
+		   Nada de aquí dentro es interactivo (es un rótulo y una raya), así que
+		   dejar pasar el puntero no quita ninguna función. */
+		pointer-events: none;
 	}
 
 	.maj-text {

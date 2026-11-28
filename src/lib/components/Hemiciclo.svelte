@@ -251,9 +251,14 @@
 			     los topes de r=2 a r=3). Es la referencia contra la que se lee el
 			     reparto entero y es el único trazo del dibujo que no es un partido:
 			     con 1,5px pesaba lo mismo que la separación entre dos arcos. -->
-			<line x1={majStart.x} y1={majStart.y} x2={majEnd.x} y2={majEnd.y} stroke="var(--ink)" stroke-width="2.5" />
-			<circle cx={majStart.x} cy={majStart.y} r="3" fill="var(--ink)" />
-			<circle cx={majEnd.x} cy={majEnd.y} r="3" fill="var(--ink)" />
+			<!-- `pointer-events="none"` en la marca y sus topes: un trazo de SVG
+			     captura el puntero sobre su propio ancho, así que la raya tapaba el
+			     hover del arco que cruza. Son 2,5px y por eso no se notaba tanto
+			     como en la barra, pero es el mismo fallo y cae justo sobre el
+			     partido que está en la frontera de la mayoría. -->
+			<line x1={majStart.x} y1={majStart.y} x2={majEnd.x} y2={majEnd.y} stroke="var(--ink)" stroke-width="2.5" pointer-events="none" />
+			<circle cx={majStart.x} cy={majStart.y} r="3" fill="var(--ink)" pointer-events="none" />
+			<circle cx={majEnd.x} cy={majEnd.y} r="3" fill="var(--ink)" pointer-events="none" />
 
 			<text x={cx} y={cy - 18} text-anchor="middle" class="centre-label">Mayoría</text>
 			<text x={cx} y={cy + 10} text-anchor="middle" class="centre-number">{nacional.mayoria}</text>

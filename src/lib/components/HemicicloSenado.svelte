@@ -252,6 +252,12 @@
 						</g>
 					{/each}
 
+					<!-- `pointer-events="none"`: el trazo captura el puntero sobre su
+					     ancho y tapaba el hover de la celda que cruza — el mismo fallo
+					     que en la barra, donde el rótulo de mayoría se comía el popup
+					     del partido que cae en el umbral. Aquí la unidad es un senador,
+					     así que lo que se perdía era poder consultar justo al que está
+					     en la frontera de la mitad de los electos. -->
 					<line
 						x1={mayInicio.x}
 						y1={mayInicio.y}
@@ -259,8 +265,9 @@
 						y2={mayFin.y}
 						stroke="var(--ink)"
 						stroke-width="1.5"
+						pointer-events="none"
 					/>
-					<circle cx={mayFin.x} cy={mayFin.y} r="2" fill="var(--ink)" />
+					<circle cx={mayFin.x} cy={mayFin.y} r="2" fill="var(--ink)" pointer-events="none" />
 
 					<!-- **El umbral se rotula en el centro, no sobre el arco** (27/11).
 					     La raya y su punto se quedan, que son los que sitúan la mitad de
@@ -294,11 +301,18 @@
 						</text>
 					{:else if sinEscrutinio}
 						<!-- La cámara dibujada y vacía dice la verdad del momento: hay
-						     209 escaños que repartir y todavía no se ha repartido
-						     ninguno. Mejor que un hueco en blanco, que parece un fallo. -->
+						     209 senadores que elegir y todavía no se ha elegido a
+						     ninguno. Mejor que un hueco en blanco, que parece un fallo.
+
+						     **"senadores" y no "escaños"**: en el Senado la unidad real
+						     es la persona, no una posición de lista —se elige candidato a
+						     candidato por voto limitado—, y es la palabra que usa ya el
+						     resto de la vista (los popups de la barra y del hemiciclo, y
+						     el pie de la barra). "Escaños" era el único resto del
+						     vocabulario del Congreso que quedaba aquí. -->
 						<text x={cx} y={cy - 26} text-anchor="middle" class="centro-vacio">Sin escrutar</text>
 						<text x={cx} y={cy - 6} text-anchor="middle" class="centro-label">
-							{electos} escaños en juego
+							{electos} senadores en juego
 						</text>
 					{/if}
 
@@ -332,7 +346,7 @@
 
 				<p class="nota">
 					Cada cuadrado es un senador de elección directa — los {electos} que se
-					eligen en las urnas ({CONVOCATORIA}); la marca del arco es la mitad de esos escaños
+					eligen en las urnas ({CONVOCATORIA}); la marca del arco es la mitad de ellos
 					({mitadElectos}). <b>No es la mayoría absoluta del Senado</b>: a estos se suman después
 					los senadores que designan los parlamentos autonómicos, y la mayoría se cuenta sobre
 					la Cámara completa.

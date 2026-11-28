@@ -119,115 +119,93 @@
 
 </script>
 
-<section class="panel">
-	<p class="kicker">Senado por municipio</p>
-
-	<div class="panel-body">
-		{#if !features || !datos}
-			<p class="loading">Cargando mapa…</p>
-		{:else if features.length === 0}
-			<p class="loading">No hay geometría de esta provincia</p>
-		{:else}
-			<div class="wrap">
-				<svg viewBox="0 0 {vp.w} {vp.h}" class="mapa">
-					<defs>
-						<PatronesEmpate {ganadores} />
-					</defs>
-					{#each features as f (f.properties.NATCODE)}
-						{#each featurePaths(f, bounds!, vp.w, vp.h) as d, i (i)}
-							<path
-								{d}
-								fill={colorFor(f.properties.NATCODE)}
-								stroke={f.properties.NATCODE === natcodeMarcado ? 'var(--ink)' : '#d8d8d8'}
-								stroke-width={f.properties.NATCODE === natcodeMarcado ? 1.5 : 0.4}
-								class="muni"
-								role="img"
-								aria-label={f.properties.NAMEUNIT}
-								onmouseenter={(e) => onEnter(e, f)}
-								onmousemove={onMove}
-								onmouseleave={onLeave}
-							/>
-						{/each}
+<div class="panel">
+	{#if !features || !datos}
+		<p class="loading">Cargando mapa…</p>
+	{:else if features.length === 0}
+		<p class="loading">No hay geometría de esta provincia</p>
+	{:else}
+		<div class="wrap">
+			<svg viewBox="0 0 {vp.w} {vp.h}" class="mapa">
+				<defs>
+					<PatronesEmpate {ganadores} />
+				</defs>
+				{#each features as f (f.properties.NATCODE)}
+					{#each featurePaths(f, bounds!, vp.w, vp.h) as d, i (i)}
+						<path
+							{d}
+							fill={colorFor(f.properties.NATCODE)}
+							stroke={f.properties.NATCODE === natcodeMarcado ? 'var(--ink)' : '#d8d8d8'}
+							stroke-width={f.properties.NATCODE === natcodeMarcado ? 1.5 : 0.4}
+							class="muni"
+							role="img"
+							aria-label={f.properties.NAMEUNIT}
+							onmouseenter={(e) => onEnter(e, f)}
+							onmousemove={onMove}
+							onmouseleave={onLeave}
+						/>
 					{/each}
-				</svg>
-
-				{#if activo}
-					<div class="popup" style="left:{popupPos.x}px; top:{popupPos.y}px;">
-						<span class="popup-nombre">
-							{activo.nombre}{#if etiquetaDe(activo.ganador)}<span class="popup-estado"> — {etiquetaDe(activo.ganador)}</span>{/if}
-						</span>
-						<!-- El escrutinio del municipio: sin él los porcentajes de abajo no
-						     se pueden interpretar (el Ministerio cierra mesa a mesa). Mismo
-						     añadido que en el mapa municipal del Congreso. -->
-						{#if activo.pctEscrutado != null}
-							<span class="popup-escrutado">
-								{activo.pctEscrutado.toLocaleString('es-ES', { maximumFractionDigits: 1 })}% escrutado
-							</span>
-						{/if}
-						{#each activo.principales.slice(0, 3) as p (p.siglas)}
-							<span class="popup-fila">
-								<span class="popup-swatch" style="background:{p.color}"></span>
-								<span class="popup-siglas">{p.siglas}</span>
-								<span class="popup-pct">
-									{p.pctVotos.toLocaleString('es-ES', { minimumFractionDigits: 1 })}%
-								</span>
-							</span>
-						{/each}
-					</div>
-				{/if}
-			</div>
+				{/each}
+			</svg>
 
 			<p class="nota">
 				Partido más votado al Senado en cada municipio — gris = sin escrutar; en un
 				empate se pinta el color del más votado. Son votos a candidatos, no
 				papeletas: con voto limitado cada votante marca hasta tres
 			</p>
+		</div>
+	{/if}
+</div>
+
+{#if activo}
+	<div class="popup" style="left:{popupPos.x}px; top:{popupPos.y}px;">
+		<span class="popup-nombre">
+			{activo.nombre}{#if etiquetaDe(activo.ganador)}<span class="popup-estado"> — {etiquetaDe(activo.ganador)}</span>{/if}
+		</span>
+		<!-- El escrutinio del municipio: sin él los porcentajes de abajo no
+		     se pueden interpretar (el Ministerio cierra mesa a mesa). Mismo
+		     añadido que en el mapa municipal del Congreso. -->
+		{#if activo.pctEscrutado != null}
+			<span class="popup-escrutado">
+				{activo.pctEscrutado.toLocaleString('es-ES', { maximumFractionDigits: 1 })}% escrutado
+			</span>
 		{/if}
+		{#each activo.principales.slice(0, 3) as p (p.siglas)}
+			<span class="popup-fila">
+				<span class="popup-swatch" style="background:{p.color}"></span>
+				<span class="popup-siglas">{p.siglas}</span>
+				<span class="popup-pct">
+					{p.pctVotos.toLocaleString('es-ES', { minimumFractionDigits: 1 })}%
+				</span>
+			</span>
+		{/each}
 	</div>
-</section>
+{/if}
 
 <style>
+	/* Este mapa se dibuja DENTRO del cuerpo de `MapaTerritorios` (es su snippet
+	   `municipios`), igual que `MapaMunicipios` en el Congreso, así que no lleva
+	   caja propia ni rótulo: la tarjeta, las migas de pan y el encabezado los
+	   pone el contenedor. Hasta el 28/11 tenía borde, fondo blanco y un kicker
+	   "Senado por municipio", o sea una caja dentro de otra caja justo debajo de
+	   las migas — y el nivel municipal se veía distinto de los otros dos niveles
+	   del mismo mapa. */
 	.panel {
-		background: #fff;
-		border: 1px solid #e5e7eb;
-		min-width: 0;
-	}
-
-	/* El rótulo del mapa, con el kicker de la casa (27/11): el mismo que llevan
-	   el hemiciclo, el ranking y las tablas. Antes era una franja gris a todo
-	   lo ancho con un filete teal en el canto izquierdo, y desentonaba por dos
-	   motivos: el teal es el color de "esto está pasando ahora" —el punto de
-	   "en directo", la barra de escrutinio—, no un adorno de encabezado, y la
-	   franja metía una caja dentro de otra caja justo debajo de las migas de
-	   pan. Sin fondo ni filetes, el rótulo se lee como lo que es: el título de
-	   lo que hay debajo. */
-	.kicker {
-		font-family: var(--font-display);
-		font-size: 10px;
-		font-weight: 700;
-		letter-spacing: 0.08em;
-		text-transform: uppercase;
-		color: var(--ink);
-		margin: 0;
-		padding: 14px 20px 0;
-		text-align: center;
-	}
-
-	.panel-body {
-		padding: 20px;
+		width: 100%;
 		min-width: 0;
 	}
 
 	.wrap {
-		position: relative;
+		display: flex;
+		flex-direction: column;
+		align-items: center;
 	}
 
 	.mapa {
 		display: block;
 		width: 100%;
-		max-width: 420px;
+		max-width: 400px;
 		height: auto;
-		margin: 0 auto;
 	}
 
 	.muni:hover {
@@ -246,11 +224,13 @@
 
 
 
+	/* Misma nota al pie que los otros dos niveles del mapa (`MapaTerritorios`):
+	   9px, gris recesivo y en cursiva. */
 	.nota {
-		margin: 10px 0 0;
-		font-size: 9.5px;
+		margin: 6px 0 0;
+		font-size: 9px;
 		line-height: 1.45;
-		color: #9ca3af;
+		color: var(--grey, #6b7280);
 		text-align: center;
 		font-style: italic;
 	}
@@ -315,11 +295,5 @@
 		font-weight: 400;
 		text-transform: none;
 		color: #9ca3af;
-	}
-
-	@media (max-width: 640px) {
-		.panel-body {
-			padding: 14px;
-		}
 	}
 </style>

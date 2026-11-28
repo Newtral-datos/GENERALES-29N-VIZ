@@ -469,9 +469,20 @@ export type ParticipacionNacional = {
 	censo: number;
 	votantes: number;
 	participacionPct: number;
+	// Las tres van sobre **CER** (censo de residentes en España, sin C.E.R.A.),
+	// igual que `participacionPct` y que el `participacionPctAnterior` de cada
+	// corte: es la base de los ficheros del 29N, cuyo servicio no reporta voto
+	// exterior. Restar cualquier par de estos campos da un delta válido.
 	censoAnterior: number;
 	votantesAnterior: number;
 	participacionPctAnterior: number;
+	// Las cifras de 2023 sobre censo CON C.E.R.A. — las que publicó la prensa
+	// (66,59 % nacional). **Están solo para auditar y no se pueden comparar con
+	// nada del 29N**: hasta el 27/11 los campos de arriba traían esta base y el
+	// delta salía desviado −3,82 puntos en el nacional y hasta −19,21 en Ourense,
+	// porque el CERA pesa el 40 % del censo allí y el 1,8 % en Ciudad Real.
+	censoAnteriorConCera?: number | null;
+	participacionPctAnteriorConCera?: number | null;
 	avances: AvanceParticipacion[];
 };
 
@@ -486,9 +497,20 @@ export type ParticipacionProvincia = {
 	censo: number;
 	votantes: number;
 	participacionPct: number;
+	// Las tres van sobre **CER** (censo de residentes en España, sin C.E.R.A.),
+	// igual que `participacionPct` y que el `participacionPctAnterior` de cada
+	// corte: es la base de los ficheros del 29N, cuyo servicio no reporta voto
+	// exterior. Restar cualquier par de estos campos da un delta válido.
 	censoAnterior: number;
 	votantesAnterior: number;
 	participacionPctAnterior: number;
+	// Las cifras de 2023 sobre censo CON C.E.R.A. — las que publicó la prensa
+	// (66,59 % nacional). **Están solo para auditar y no se pueden comparar con
+	// nada del 29N**: hasta el 27/11 los campos de arriba traían esta base y el
+	// delta salía desviado −3,82 puntos en el nacional y hasta −19,21 en Ourense,
+	// porque el CERA pesa el 40 % del censo allí y el 1,8 % en Ciudad Real.
+	censoAnteriorConCera?: number | null;
+	participacionPctAnteriorConCera?: number | null;
 	avances: AvanceParticipacion[];
 };
 

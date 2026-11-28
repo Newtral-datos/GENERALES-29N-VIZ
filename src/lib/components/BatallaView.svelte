@@ -649,7 +649,29 @@
 			Arriba están las proporciones más pequeñas, que son los escaños que se deciden por menos.
 			Cuando el hueco es mayor que los votos que faltan por contar la provincia aparece como "sin batalla".
 		</p>
-		
+
+		<!-- El aviso del voto exterior, repuesto el 27/11. Estaba y se fue con el
+		     bloque de notas que se quitó, y es la cautela que más falta hace en esta
+		     vista concreta: es la única que titula sobre escaños al filo, y "sin
+		     batalla" se lee como un veredicto.
+
+		     Va en prosa y dentro de la nota metodológica, no en un recuadro con
+		     filete de color (AGENTS.md), y no se mete en el pie del mapa porque ahí
+		     el texto cambia al pasar por encima y una cautela permanente no puede
+		     vivir en un sitio que se sobreescribe.
+
+		     Comprobado antes de redactarlo, no asumido: en el rodaje del 26/11 los
+		     ficheros del 29N no traen ni un registro de ámbito 999, que es cómo el
+		     Ministerio publica el C.E.R.A. Así que el voto exterior no está en lo
+		     que se está contando — por eso se dice "aún no está contado" y no "puede
+		     estar". -->
+		<p>
+			<em
+				>El voto de los españoles en el exterior se escruta al final y todavía no está
+				contado, así que un último escaño que hoy aparece sin batalla puede moverse cuando
+				entre.</em
+			>
+		</p>
 	</section>
 </main>
 

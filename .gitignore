@@ -7,6 +7,10 @@ node_modules
 .wrangler
 /.svelte-kit
 /build
+# Envoltorio que monta scripts/deploy-cloudflare.mjs: es una copia de `build/`
+# dentro de una carpeta con el nombre de la ruta base, para que el mismo build
+# sirva en Cloudflare sin recompilar. Se regenera en cada ejecución.
+/.cloudflare-deploy
 
 # OS
 .DS_Store

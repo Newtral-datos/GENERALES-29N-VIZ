@@ -1,32 +1,38 @@
 {
-	"name": "elecciones-panel",
-	"private": true,
-	"version": "0.0.1",
-	"type": "module",
-	"homepage": "https://newtral-datos.github.io/GENERALES-29N-VIZ/",
-	"scripts": {
-		"dev": "vite dev",
-		"build": "vite build",
-		"preview": "vite preview",
-		"predeploy": "npm run build && npm run sin-simulados && npm run comprobar:datos",
-		"deploy": "gh-pages -d build --nojekyll",
-		"prepare": "svelte-kit sync || echo ''",
-		"check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
-		"check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch",
-		"comprobar:datos": "node scripts/comprobar-fuente.mjs",
-		"sin-simulados": "node scripts/sin-simulados.mjs"
-	},
-	"devDependencies": {
-		"@sveltejs/adapter-static": "^4.0.0",
-		"@sveltejs/kit": "^3.0.0",
-		"@sveltejs/vite-plugin-svelte": "^7.2.0",
-		"gh-pages": "^6.3.0",
-		"svelte": "^5.57.1",
-		"svelte-check": "^4.6.0",
-		"typescript": "^6.0.3",
-		"vite": "^8.3.0"
-	},
-	"imports": {
-		"#lib/*": "./src/lib/*"
-	}
+  "name": "elecciones-panel",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "homepage": "https://newtral-datos.github.io/GENERALES-29N-VIZ/",
+  "scripts": {
+    "dev": "vite dev",
+    "build": "vite build",
+    "preview": "vite preview",
+    "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
+    "check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch",
+    "predeploy": "npm run build && npm run sin-simulados && npm run comprobar:datos",
+    "comprobar:datos": "node scripts/comprobar-fuente.mjs",
+    "sin-simulados": "node scripts/sin-simulados.mjs",
+    "subir:gh": "gh-pages -d build --nojekyll",
+    "subir:cf": "node scripts/deploy-cloudflare.mjs",
+    "deploy": "npm run subir:gh",
+    "deploy:gh": "npm run deploy",
+    "deploy:cf": "npm run predeploy && npm run subir:cf",
+    "deploy:ambos": "npm run predeploy && (npm run subir:gh || echo 'AVISO: la subida a GitHub ha fallado \u2014 se sigue con Cloudflare') && npm run subir:cf",
+    "prepare": "svelte-kit sync || echo ''"
+  },
+  "devDependencies": {
+    "@sveltejs/adapter-static": "^4.0.0",
+    "@sveltejs/kit": "^3.0.0",
+    "@sveltejs/vite-plugin-svelte": "^7.2.0",
+    "gh-pages": "^6.3.0",
+    "svelte": "^5.57.1",
+    "svelte-check": "^4.6.0",
+    "typescript": "^6.0.3",
+    "vite": "^8.3.0",
+    "wrangler": "^4.168.0"
+  },
+  "imports": {
+    "#lib/*": "./src/lib/*"
+  }
 }

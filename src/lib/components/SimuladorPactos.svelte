@@ -277,7 +277,13 @@
 								<img src={lider.foto} alt={lider.nombre} class="ficha-avatar-img" />
 							{/if}
 						</span>
-						<span class="ficha-siglas">{p.siglas}</span>
+						<!-- `title` con la sigla entera: el chip la recorta a dos líneas y
+						     hay siglas del catálogo del 29N que no caben de ninguna manera
+						     (la más larga son 48 caracteres). Recortada, "FRENTE AMPLIO -
+						     FRONTE AMPLA" y "FRENTE AMPLIO - FRONTE ZABALA" se quedan en el
+						     mismo texto, que es el fallo que se vio con "SUMAR -" dos veces:
+						     dos chips distintos con la misma etiqueta. -->
+						<span class="ficha-siglas" title={p.siglas}>{p.siglas}</span>
 						<span class="ficha-escanos">{p.escanos}</span>
 					</button>
 				</li>
@@ -462,9 +468,20 @@
 		display: -webkit-box;
 		-webkit-box-orient: vertical;
 		-webkit-line-clamp: 2;
+		/* La estándar junto a la `-webkit-`: es lo que pedía el único aviso de
+		   `npm run check` en este fichero. */
+		line-clamp: 2;
 		overflow: hidden;
 		width: 100%;
 		height: 2.6em;
+		/* El recorte a dos líneas solo funciona si el texto PUEDE partirse, y en
+		   el catálogo del 29N hay siglas que son una sola palabra de 25
+		   caracteres (`COMPROMIS-EUPV-PODEM-ERPV`): sin esto se salen a lo ancho
+		   del chip de 66px en vez de pasar a la segunda línea. Pasa con cualquier
+		   marca sin catalogar, que conserva su sigla literal del fichero —el caso
+		   de las cuatro del Senado—, no con las agrupadas, que llevan la sigla
+		   corta de su ficha. */
+		overflow-wrap: anywhere;
 		font-family: var(--font-body);
 		font-size: 10px;
 		font-weight: 700;

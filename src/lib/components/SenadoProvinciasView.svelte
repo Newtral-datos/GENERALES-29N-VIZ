@@ -105,19 +105,11 @@
 </script>
 
 <main class="main">
-	<div class="volver-fila">
-		<a href={resolve('/senado')} class="volver">← Volver al Senado</a>
-	</div>
+	<a href={resolve('/senado')} class="volver">← Volver al Senado</a>
 
 	<div class="intro">
 		<p class="kicker">Senado por provincia y municipio</p>
 		<h1 class="titulo">Cómo ha votado tu provincia al Senado</h1>
-		<p class="entradilla">
-			En el Senado se vota a personas, no a listas: cada votante marca hasta tres
-			candidatos y salen los más votados de la circunscripción, sean del partido que
-			sean. Por eso aquí no hay escaños por municipio — solo qué partido ha sido el
-			más votado en cada uno.
-		</p>
 	</div>
 
 	<SelectorProvincia {provincias} bind:cod />
@@ -136,9 +128,10 @@
 			bind:nivel
 			bind:codProvSel
 			buscador
+			buscadorArriba
 			onCambioDeNivel={alCambiarDeNivel}
 			onMunicipio={alBuscarMunicipio}
-			nota={`Senadores de elección directa por provincia — ${CONVOCATORIA} — busca tu municipio o pulsa una provincia para ver los suyos. Gris = sin escrutar; en un empate a escaños se pinta el color del más votado`}
+			nota={`Senadores de elección directa por provincia — ${CONVOCATORIA} — busca tu municipio o pulsa una provincia para ver los suyos. Gris = sin escrutar; en un empate a senadores se pinta el color del más votado`}
 		>
 			{#snippet popup(a)}
 				<div class="popup-senado">
@@ -199,19 +192,28 @@
 		min-width: 0;
 	}
 
-	.volver-fila {
-		margin-bottom: 14px;
-	}
-
+	/* El mismo botón que el "← Volver al Congreso" de `ProvinciasView`, `BatallaView`,
+	   `PactosView` y `ParticipacionView`: caja con filete de tinta que se tiñe de teal
+	   al pasar por encima. Aquí era un enlace de texto suelto que solo se subrayaba en
+	   hover, así que la misma vuelta atrás tenía dos formas según la cámara. */
 	.volver {
-		font-size: 11px;
-		font-weight: 700;
-		color: var(--ink, #0a0e14);
+		display: inline-flex;
+		align-items: center;
+		gap: 5px;
+		font-family: var(--font-body);
+		font-size: 12px;
+		font-weight: 600;
+		color: var(--ink);
 		text-decoration: none;
+		border: 1px solid var(--ink);
+		padding: 7px 12px;
+		margin-bottom: 16px;
+		background: var(--paper);
+		transition: background 0.15s ease;
 	}
 
 	.volver:hover {
-		text-decoration: underline;
+		background: var(--c);
 	}
 
 	.intro {
@@ -234,13 +236,6 @@
 		line-height: 1.15;
 	}
 
-	.entradilla {
-		margin: 0 auto;
-		max-width: 620px;
-		font-size: 12px;
-		line-height: 1.5;
-		color: #6b7280;
-	}
 
 
 

@@ -181,7 +181,7 @@
 
 	<p class="nota">
 		Los {electos} senadores de elección directa — {CONVOCATORIA}; la marca central es la mitad de
-		esos escaños ({mitadElectos}). <b>No es la mayoría absoluta del Senado</b>: a estos se suman
+		ellos ({mitadElectos}). <b>No es la mayoría absoluta del Senado</b>: a estos se suman
 		después los senadores que designan los parlamentos autonómicos, y la mayoría se cuenta sobre
 		la Cámara completa.
 	</p>
@@ -265,6 +265,10 @@
 		display: flex;
 		flex-direction: column;
 		align-items: center;
+		/* Mismo motivo que en `BarraEscanos`: la marca está encima de los
+		   segmentos y sin esto se come el hover del que tiene debajo, que aquí es
+		   el que cae en la mitad de los electos. El rótulo tapa más que la raya. */
+		pointer-events: none;
 	}
 
 	.maj-text {
