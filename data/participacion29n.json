@@ -2,7 +2,7 @@
   "_guia": "Participación 29N. Tres cortes por ámbito: 14:00, 18:00 y cierre. Un corte con `participacionPct` en null es un corte PENDIENTE, no un 0 % — si lo pones a 0 el panel lo pinta como dato real. El % de cierre se calcula sobre censo escrutado, no sobre el censo total (si no, empieza la noche muy bajo y parece que la participación baja); el crudo sobre censo total va aparte en `pctSobreCensoTotal`. Los `participacionPctAnterior` salen de referencia/avances-23j.json, porque la API no publica avances de la convocatoria anterior. Un corte con `corregidoAMano` lleva un porcentaje puesto a mano en referencia/correcciones-participacion.json y el calculado queda en `participacionPctCalculado`.",
   "nacional": {
     "fecha": "2026-11-29",
-    "horaTotalizacion": "18:25",
+    "horaTotalizacion": "19:10",
     "censo": 35953381,
     "votantes": null,
     "participacionPct": null,
@@ -19,9 +19,9 @@
       {
         "hora": "14:00",
         "etiqueta": "Primer avance",
-        "votantes": 16445150,
-        "participacionPct": 45.74,
-        "pctSobreCensoTotal": 45.74,
+        "votantes": 16441555,
+        "participacionPct": 45.73,
+        "pctSobreCensoTotal": 45.73,
         "pctMesasNotificadas": 100.0,
         "mesasNotificadas": 61033,
         "participacionPctAnterior": 40.48
@@ -29,11 +29,11 @@
       {
         "hora": "18:00",
         "etiqueta": "Segundo avance",
-        "votantes": 24474259,
+        "votantes": 24502339,
         "participacionPct": 68.15,
-        "pctSobreCensoTotal": 68.07,
-        "pctMesasNotificadas": 99.85,
-        "mesasNotificadas": 60940,
+        "pctSobreCensoTotal": 68.15,
+        "pctMesasNotificadas": 100.0,
+        "mesasNotificadas": 61033,
         "participacionPctAnterior": 53.13
       },
       {
@@ -54,7 +54,7 @@
   "provincias": {
     "01": {
       "fecha": "2026-11-29",
-      "horaTotalizacion": "18:25",
+      "horaTotalizacion": "19:10",
       "censo": 256960,
       "votantes": null,
       "participacionPct": null,
@@ -81,11 +81,11 @@
         {
           "hora": "18:00",
           "etiqueta": "Segundo avance",
-          "votantes": 173009,
-          "participacionPct": 67.5,
-          "pctSobreCensoTotal": 67.33,
-          "pctMesasNotificadas": 99.76,
-          "mesasNotificadas": 421,
+          "votantes": 173474,
+          "participacionPct": 67.51,
+          "pctSobreCensoTotal": 67.51,
+          "pctMesasNotificadas": 100.0,
+          "mesasNotificadas": 422,
           "participacionPctAnterior": 48.17
         },
         {
@@ -105,7 +105,7 @@
     },
     "02": {
       "fecha": "2026-11-29",
-      "horaTotalizacion": "18:25",
+      "horaTotalizacion": "19:10",
       "censo": 299550,
       "votantes": null,
       "participacionPct": null,
@@ -156,7 +156,7 @@
     },
     "03": {
       "fecha": "2026-11-29",
-      "horaTotalizacion": "18:25",
+      "horaTotalizacion": "19:10",
       "censo": 1303575,
       "votantes": null,
       "participacionPct": null,
@@ -207,7 +207,7 @@
     },
     "04": {
       "fecha": "2026-11-29",
-      "horaTotalizacion": "18:25",
+      "horaTotalizacion": "19:10",
       "censo": 487775,
       "votantes": null,
       "participacionPct": null,
@@ -258,7 +258,7 @@
     },
     "05": {
       "fecha": "2026-11-29",
-      "horaTotalizacion": "18:25",
+      "horaTotalizacion": "19:10",
       "censo": 127004,
       "votantes": null,
       "participacionPct": null,
@@ -285,11 +285,11 @@
         {
           "hora": "18:00",
           "etiqueta": "Segundo avance",
-          "votantes": 86686,
-          "participacionPct": 68.58,
-          "pctSobreCensoTotal": 68.25,
-          "pctMesasNotificadas": 98.59,
-          "mesasNotificadas": 349,
+          "votantes": 87150,
+          "participacionPct": 68.62,
+          "pctSobreCensoTotal": 68.62,
+          "pctMesasNotificadas": 100.0,
+          "mesasNotificadas": 354,
           "participacionPctAnterior": 58.39
         },
         {
@@ -309,7 +309,7 @@
     },
     "06": {
       "fecha": "2026-11-29",
-      "horaTotalizacion": "18:25",
+      "horaTotalizacion": "19:10",
       "censo": 538937,
       "votantes": null,
       "participacionPct": null,
@@ -360,7 +360,7 @@
     },
     "07": {
       "fecha": "2026-11-29",
-      "horaTotalizacion": "18:25",
+      "horaTotalizacion": "19:10",
       "censo": 828523,
       "votantes": null,
       "participacionPct": null,
@@ -411,7 +411,7 @@
     },
     "08": {
       "fecha": "2026-11-29",
-      "horaTotalizacion": "18:25",
+      "horaTotalizacion": "19:10",
       "censo": 4132494,
       "votantes": null,
       "participacionPct": null,
@@ -428,9 +428,9 @@
         {
           "hora": "14:00",
           "etiqueta": "Primer avance",
-          "votantes": 1885657,
-          "participacionPct": 45.63,
-          "pctSobreCensoTotal": 45.63,
+          "votantes": 1885244,
+          "participacionPct": 45.62,
+          "pctSobreCensoTotal": 45.62,
           "pctMesasNotificadas": 100.0,
           "mesasNotificadas": 6548,
           "participacionPctAnterior": 37.08
@@ -438,11 +438,11 @@
         {
           "hora": "18:00",
           "etiqueta": "Segundo avance",
-          "votantes": 2782650,
+          "votantes": 2786954,
           "participacionPct": 67.44,
-          "pctSobreCensoTotal": 67.34,
-          "pctMesasNotificadas": 99.86,
-          "mesasNotificadas": 6539,
+          "pctSobreCensoTotal": 67.44,
+          "pctMesasNotificadas": 100.0,
+          "mesasNotificadas": 6548,
           "participacionPctAnterior": 49.2
         },
         {
@@ -462,7 +462,7 @@
     },
     "09": {
       "fecha": "2026-11-29",
-      "horaTotalizacion": "18:25",
+      "horaTotalizacion": "19:10",
       "censo": 278214,
       "votantes": null,
       "participacionPct": null,
@@ -513,7 +513,7 @@
     },
     "10": {
       "fecha": "2026-11-29",
-      "horaTotalizacion": "18:25",
+      "horaTotalizacion": "19:10",
       "censo": 321039,
       "votantes": null,
       "participacionPct": null,
@@ -530,9 +530,9 @@
         {
           "hora": "14:00",
           "etiqueta": "Primer avance",
-          "votantes": 145559,
-          "participacionPct": 45.34,
-          "pctSobreCensoTotal": 45.34,
+          "votantes": 145463,
+          "participacionPct": 45.31,
+          "pctSobreCensoTotal": 45.31,
           "pctMesasNotificadas": 100.0,
           "mesasNotificadas": 513,
           "participacionPctAnterior": 45.6
@@ -540,11 +540,11 @@
         {
           "hora": "18:00",
           "etiqueta": "Segundo avance",
-          "votantes": 212645,
-          "participacionPct": 66.34,
-          "pctSobreCensoTotal": 66.24,
-          "pctMesasNotificadas": 99.81,
-          "mesasNotificadas": 512,
+          "votantes": 213009,
+          "participacionPct": 66.35,
+          "pctSobreCensoTotal": 66.35,
+          "pctMesasNotificadas": 100.0,
+          "mesasNotificadas": 513,
           "participacionPctAnterior": 56.5
         },
         {
@@ -564,7 +564,7 @@
     },
     "11": {
       "fecha": "2026-11-29",
-      "horaTotalizacion": "18:25",
+      "horaTotalizacion": "19:10",
       "censo": 1007030,
       "votantes": null,
       "participacionPct": null,
@@ -581,9 +581,9 @@
         {
           "hora": "14:00",
           "etiqueta": "Primer avance",
-          "votantes": 428995,
-          "participacionPct": 42.6,
-          "pctSobreCensoTotal": 42.6,
+          "votantes": 428592,
+          "participacionPct": 42.56,
+          "pctSobreCensoTotal": 42.56,
           "pctMesasNotificadas": 100.0,
           "mesasNotificadas": 1617,
           "participacionPctAnterior": 39.33
@@ -591,11 +591,11 @@
         {
           "hora": "18:00",
           "etiqueta": "Segundo avance",
-          "votantes": 649246,
+          "votantes": 650843,
           "participacionPct": 64.63,
-          "pctSobreCensoTotal": 64.47,
-          "pctMesasNotificadas": 99.75,
-          "mesasNotificadas": 1613,
+          "pctSobreCensoTotal": 64.63,
+          "pctMesasNotificadas": 100.0,
+          "mesasNotificadas": 1617,
           "participacionPctAnterior": 51.59
         },
         {
@@ -615,7 +615,7 @@
     },
     "12": {
       "fecha": "2026-11-29",
-      "horaTotalizacion": "18:25",
+      "horaTotalizacion": "19:10",
       "censo": 435013,
       "votantes": null,
       "participacionPct": null,
@@ -632,9 +632,9 @@
         {
           "hora": "14:00",
           "etiqueta": "Primer avance",
-          "votantes": 223553,
-          "participacionPct": 51.39,
-          "pctSobreCensoTotal": 51.39,
+          "votantes": 223336,
+          "participacionPct": 51.34,
+          "pctSobreCensoTotal": 51.34,
           "pctMesasNotificadas": 100.0,
           "mesasNotificadas": 754,
           "participacionPctAnterior": 46.46
@@ -642,9 +642,9 @@
         {
           "hora": "18:00",
           "etiqueta": "Segundo avance",
-          "votantes": 310904,
-          "participacionPct": 71.47,
-          "pctSobreCensoTotal": 71.47,
+          "votantes": 310686,
+          "participacionPct": 71.42,
+          "pctSobreCensoTotal": 71.42,
           "pctMesasNotificadas": 100.0,
           "mesasNotificadas": 754,
           "participacionPctAnterior": 58.86
@@ -666,7 +666,7 @@
     },
     "13": {
       "fecha": "2026-11-29",
-      "horaTotalizacion": "18:25",
+      "horaTotalizacion": "19:10",
       "censo": 385578,
       "votantes": null,
       "participacionPct": null,
@@ -683,9 +683,9 @@
         {
           "hora": "14:00",
           "etiqueta": "Primer avance",
-          "votantes": 182263,
-          "participacionPct": 47.27,
-          "pctSobreCensoTotal": 47.27,
+          "votantes": 182147,
+          "participacionPct": 47.24,
+          "pctSobreCensoTotal": 47.24,
           "pctMesasNotificadas": 100.0,
           "mesasNotificadas": 711,
           "participacionPctAnterior": 45.46
@@ -693,11 +693,11 @@
         {
           "hora": "18:00",
           "etiqueta": "Segundo avance",
-          "votantes": 265933,
-          "participacionPct": 69.05,
-          "pctSobreCensoTotal": 68.97,
-          "pctMesasNotificadas": 99.86,
-          "mesasNotificadas": 710,
+          "votantes": 266280,
+          "participacionPct": 69.06,
+          "pctSobreCensoTotal": 69.06,
+          "pctMesasNotificadas": 100.0,
+          "mesasNotificadas": 711,
           "participacionPctAnterior": 56.39
         },
         {
@@ -717,7 +717,7 @@
     },
     "14": {
       "fecha": "2026-11-29",
-      "horaTotalizacion": "18:25",
+      "horaTotalizacion": "19:10",
       "censo": 627827,
       "votantes": null,
       "participacionPct": null,
@@ -768,7 +768,7 @@
     },
     "15": {
       "fecha": "2026-11-29",
-      "horaTotalizacion": "18:25",
+      "horaTotalizacion": "19:10",
       "censo": 928060,
       "votantes": null,
       "participacionPct": null,
@@ -795,11 +795,11 @@
         {
           "hora": "18:00",
           "etiqueta": "Segundo avance",
-          "votantes": 632566,
+          "votantes": 633308,
           "participacionPct": 68.24,
-          "pctSobreCensoTotal": 68.16,
-          "pctMesasNotificadas": 99.87,
-          "mesasNotificadas": 1526,
+          "pctSobreCensoTotal": 68.24,
+          "pctMesasNotificadas": 100.0,
+          "mesasNotificadas": 1528,
           "participacionPctAnterior": 55.96
         },
         {
@@ -819,7 +819,7 @@
     },
     "16": {
       "fecha": "2026-11-29",
-      "horaTotalizacion": "18:25",
+      "horaTotalizacion": "19:10",
       "censo": 147724,
       "votantes": null,
       "participacionPct": null,
@@ -870,7 +870,7 @@
     },
     "17": {
       "fecha": "2026-11-29",
-      "horaTotalizacion": "18:25",
+      "horaTotalizacion": "19:10",
       "censo": 545015,
       "votantes": null,
       "participacionPct": null,
@@ -887,9 +887,9 @@
         {
           "hora": "14:00",
           "etiqueta": "Primer avance",
-          "votantes": 237300,
-          "participacionPct": 43.54,
-          "pctSobreCensoTotal": 43.54,
+          "votantes": 237027,
+          "participacionPct": 43.49,
+          "pctSobreCensoTotal": 43.49,
           "pctMesasNotificadas": 100.0,
           "mesasNotificadas": 894,
           "participacionPctAnterior": 34.66
@@ -897,11 +897,11 @@
         {
           "hora": "18:00",
           "etiqueta": "Segundo avance",
-          "votantes": 347869,
-          "participacionPct": 64.21,
-          "pctSobreCensoTotal": 63.83,
-          "pctMesasNotificadas": 99.33,
-          "mesasNotificadas": 888,
+          "votantes": 350063,
+          "participacionPct": 64.23,
+          "pctSobreCensoTotal": 64.23,
+          "pctMesasNotificadas": 100.0,
+          "mesasNotificadas": 894,
           "participacionPctAnterior": 46.48
         },
         {
@@ -921,7 +921,7 @@
     },
     "18": {
       "fecha": "2026-11-29",
-      "horaTotalizacion": "18:25",
+      "horaTotalizacion": "19:10",
       "censo": 728577,
       "votantes": null,
       "participacionPct": null,
@@ -972,7 +972,7 @@
     },
     "19": {
       "fecha": "2026-11-29",
-      "horaTotalizacion": "18:25",
+      "horaTotalizacion": "19:10",
       "censo": 202513,
       "votantes": null,
       "participacionPct": null,
@@ -999,11 +999,11 @@
         {
           "hora": "18:00",
           "etiqueta": "Segundo avance",
-          "votantes": 144546,
-          "participacionPct": 71.54,
-          "pctSobreCensoTotal": 71.38,
-          "pctMesasNotificadas": 98.64,
-          "mesasNotificadas": 580,
+          "votantes": 144837,
+          "participacionPct": 71.52,
+          "pctSobreCensoTotal": 71.52,
+          "pctMesasNotificadas": 100.0,
+          "mesasNotificadas": 588,
           "participacionPctAnterior": 54.07
         },
         {
@@ -1023,7 +1023,7 @@
     },
     "20": {
       "fecha": "2026-11-29",
-      "horaTotalizacion": "18:25",
+      "horaTotalizacion": "19:10",
       "censo": 561839,
       "votantes": null,
       "participacionPct": null,
@@ -1040,9 +1040,9 @@
         {
           "hora": "14:00",
           "etiqueta": "Primer avance",
-          "votantes": 271762,
-          "participacionPct": 48.37,
-          "pctSobreCensoTotal": 48.37,
+          "votantes": 271705,
+          "participacionPct": 48.36,
+          "pctSobreCensoTotal": 48.36,
           "pctMesasNotificadas": 100.0,
           "mesasNotificadas": 867,
           "participacionPctAnterior": 38.63
@@ -1050,11 +1050,11 @@
         {
           "hora": "18:00",
           "etiqueta": "Segundo avance",
-          "votantes": 386843,
-          "participacionPct": 68.95,
-          "pctSobreCensoTotal": 68.85,
-          "pctMesasNotificadas": 99.88,
-          "mesasNotificadas": 866,
+          "votantes": 387332,
+          "participacionPct": 68.94,
+          "pctSobreCensoTotal": 68.94,
+          "pctMesasNotificadas": 100.0,
+          "mesasNotificadas": 867,
           "participacionPctAnterior": 52.82
         },
         {
@@ -1074,7 +1074,7 @@
     },
     "21": {
       "fecha": "2026-11-29",
-      "horaTotalizacion": "18:25",
+      "horaTotalizacion": "19:10",
       "censo": 399651,
       "votantes": null,
       "participacionPct": null,
@@ -1125,7 +1125,7 @@
     },
     "22": {
       "fecha": "2026-11-29",
-      "horaTotalizacion": "18:25",
+      "horaTotalizacion": "19:10",
       "censo": 166250,
       "votantes": null,
       "participacionPct": null,
@@ -1152,11 +1152,11 @@
         {
           "hora": "18:00",
           "etiqueta": "Segundo avance",
-          "votantes": 109540,
+          "votantes": 109642,
           "participacionPct": 65.95,
-          "pctSobreCensoTotal": 65.89,
-          "pctMesasNotificadas": 99.75,
-          "mesasNotificadas": 403,
+          "pctSobreCensoTotal": 65.95,
+          "pctMesasNotificadas": 100.0,
+          "mesasNotificadas": 404,
           "participacionPctAnterior": 52.52
         },
         {
@@ -1176,7 +1176,7 @@
     },
     "23": {
       "fecha": "2026-11-29",
-      "horaTotalizacion": "18:25",
+      "horaTotalizacion": "19:10",
       "censo": 500508,
       "votantes": null,
       "participacionPct": null,
@@ -1227,7 +1227,7 @@
     },
     "24": {
       "fecha": "2026-11-29",
-      "horaTotalizacion": "18:25",
+      "horaTotalizacion": "19:10",
       "censo": 370867,
       "votantes": null,
       "participacionPct": null,
@@ -1278,7 +1278,7 @@
     },
     "25": {
       "fecha": "2026-11-29",
-      "horaTotalizacion": "18:25",
+      "horaTotalizacion": "19:10",
       "censo": 304354,
       "votantes": null,
       "participacionPct": null,
@@ -1329,7 +1329,7 @@
     },
     "26": {
       "fecha": "2026-11-29",
-      "horaTotalizacion": "18:25",
+      "horaTotalizacion": "19:10",
       "censo": 238458,
       "votantes": null,
       "participacionPct": null,
@@ -1346,9 +1346,9 @@
         {
           "hora": "14:00",
           "etiqueta": "Primer avance",
-          "votantes": 121256,
-          "participacionPct": 50.85,
-          "pctSobreCensoTotal": 50.85,
+          "votantes": 121065,
+          "participacionPct": 50.77,
+          "pctSobreCensoTotal": 50.77,
           "pctMesasNotificadas": 100.0,
           "mesasNotificadas": 518,
           "participacionPctAnterior": 45.76
@@ -1356,11 +1356,11 @@
         {
           "hora": "18:00",
           "etiqueta": "Segundo avance",
-          "votantes": 167660,
-          "participacionPct": 70.56,
-          "pctSobreCensoTotal": 70.31,
-          "pctMesasNotificadas": 99.61,
-          "mesasNotificadas": 516,
+          "votantes": 168137,
+          "participacionPct": 70.51,
+          "pctSobreCensoTotal": 70.51,
+          "pctMesasNotificadas": 100.0,
+          "mesasNotificadas": 518,
           "participacionPctAnterior": 57.12
         },
         {
@@ -1380,7 +1380,7 @@
     },
     "27": {
       "fecha": "2026-11-29",
-      "horaTotalizacion": "18:25",
+      "horaTotalizacion": "19:10",
       "censo": 264082,
       "votantes": null,
       "participacionPct": null,
@@ -1397,9 +1397,9 @@
         {
           "hora": "14:00",
           "etiqueta": "Primer avance",
-          "votantes": 112657,
-          "participacionPct": 42.66,
-          "pctSobreCensoTotal": 42.66,
+          "votantes": 112446,
+          "participacionPct": 42.58,
+          "pctSobreCensoTotal": 42.58,
           "pctMesasNotificadas": 100.0,
           "mesasNotificadas": 517,
           "participacionPctAnterior": 37.26
@@ -1407,11 +1407,11 @@
         {
           "hora": "18:00",
           "etiqueta": "Segundo avance",
-          "votantes": 174628,
-          "participacionPct": 66.28,
-          "pctSobreCensoTotal": 66.13,
-          "pctMesasNotificadas": 99.81,
-          "mesasNotificadas": 516,
+          "votantes": 175007,
+          "participacionPct": 66.27,
+          "pctSobreCensoTotal": 66.27,
+          "pctMesasNotificadas": 100.0,
+          "mesasNotificadas": 517,
           "participacionPctAnterior": 54.07
         },
         {
@@ -1431,7 +1431,7 @@
     },
     "28": {
       "fecha": "2026-11-29",
-      "horaTotalizacion": "18:25",
+      "horaTotalizacion": "19:10",
       "censo": 5036558,
       "votantes": null,
       "participacionPct": null,
@@ -1458,11 +1458,11 @@
         {
           "hora": "18:00",
           "etiqueta": "Segundo avance",
-          "votantes": 3660405,
+          "votantes": 3661074,
           "participacionPct": 72.69,
-          "pctSobreCensoTotal": 72.68,
-          "pctMesasNotificadas": 99.99,
-          "mesasNotificadas": 7607,
+          "pctSobreCensoTotal": 72.69,
+          "pctMesasNotificadas": 100.0,
+          "mesasNotificadas": 7608,
           "participacionPctAnterior": 53.7
         },
         {
@@ -1482,7 +1482,7 @@
     },
     "29": {
       "fecha": "2026-11-29",
-      "horaTotalizacion": "18:25",
+      "horaTotalizacion": "19:10",
       "censo": 1218788,
       "votantes": null,
       "participacionPct": null,
@@ -1499,9 +1499,9 @@
         {
           "hora": "14:00",
           "etiqueta": "Primer avance",
-          "votantes": 522373,
-          "participacionPct": 42.86,
-          "pctSobreCensoTotal": 42.86,
+          "votantes": 521398,
+          "participacionPct": 42.78,
+          "pctSobreCensoTotal": 42.78,
           "pctMesasNotificadas": 100.0,
           "mesasNotificadas": 1778,
           "participacionPctAnterior": 40.12
@@ -1509,11 +1509,11 @@
         {
           "hora": "18:00",
           "etiqueta": "Segundo avance",
-          "votantes": 800832,
-          "participacionPct": 65.84,
-          "pctSobreCensoTotal": 65.71,
-          "pctMesasNotificadas": 99.78,
-          "mesasNotificadas": 1774,
+          "votantes": 802328,
+          "participacionPct": 65.83,
+          "pctSobreCensoTotal": 65.83,
+          "pctMesasNotificadas": 100.0,
+          "mesasNotificadas": 1778,
           "participacionPctAnterior": 52.91
         },
         {
@@ -1533,7 +1533,7 @@
     },
     "30": {
       "fecha": "2026-11-29",
-      "horaTotalizacion": "18:25",
+      "horaTotalizacion": "19:10",
       "censo": 1099584,
       "votantes": null,
       "participacionPct": null,
@@ -1560,11 +1560,11 @@
         {
           "hora": "18:00",
           "etiqueta": "Segundo avance",
-          "votantes": 768262,
+          "votantes": 768719,
           "participacionPct": 69.91,
-          "pctSobreCensoTotal": 69.87,
-          "pctMesasNotificadas": 99.94,
-          "mesasNotificadas": 1742,
+          "pctSobreCensoTotal": 69.91,
+          "pctMesasNotificadas": 100.0,
+          "mesasNotificadas": 1743,
           "participacionPctAnterior": 55.09
         },
         {
@@ -1584,7 +1584,7 @@
     },
     "31": {
       "fecha": "2026-11-29",
-      "horaTotalizacion": "18:25",
+      "horaTotalizacion": "19:10",
       "censo": 500298,
       "votantes": null,
       "participacionPct": null,
@@ -1601,9 +1601,9 @@
         {
           "hora": "14:00",
           "etiqueta": "Primer avance",
-          "votantes": 245496,
-          "participacionPct": 49.07,
-          "pctSobreCensoTotal": 49.07,
+          "votantes": 245396,
+          "participacionPct": 49.05,
+          "pctSobreCensoTotal": 49.05,
           "pctMesasNotificadas": 100.0,
           "mesasNotificadas": 956,
           "participacionPctAnterior": 41.28
@@ -1611,11 +1611,11 @@
         {
           "hora": "18:00",
           "etiqueta": "Segundo avance",
-          "votantes": 338900,
+          "votantes": 340503,
           "participacionPct": 68.06,
-          "pctSobreCensoTotal": 67.74,
-          "pctMesasNotificadas": 99.27,
-          "mesasNotificadas": 949,
+          "pctSobreCensoTotal": 68.06,
+          "pctMesasNotificadas": 100.0,
+          "mesasNotificadas": 956,
           "participacionPctAnterior": 51.77
         },
         {
@@ -1635,7 +1635,7 @@
     },
     "32": {
       "fecha": "2026-11-29",
-      "horaTotalizacion": "18:25",
+      "horaTotalizacion": "19:10",
       "censo": 249092,
       "votantes": null,
       "participacionPct": null,
@@ -1652,9 +1652,9 @@
         {
           "hora": "14:00",
           "etiqueta": "Primer avance",
-          "votantes": 109501,
-          "participacionPct": 43.96,
-          "pctSobreCensoTotal": 43.96,
+          "votantes": 109177,
+          "participacionPct": 43.83,
+          "pctSobreCensoTotal": 43.83,
           "pctMesasNotificadas": 100.0,
           "mesasNotificadas": 523,
           "participacionPctAnterior": 39.03
@@ -1662,11 +1662,11 @@
         {
           "hora": "18:00",
           "etiqueta": "Segundo avance",
-          "votantes": 164744,
+          "votantes": 165073,
           "participacionPct": 66.27,
-          "pctSobreCensoTotal": 66.14,
-          "pctMesasNotificadas": 99.81,
-          "mesasNotificadas": 522,
+          "pctSobreCensoTotal": 66.27,
+          "pctMesasNotificadas": 100.0,
+          "mesasNotificadas": 523,
           "participacionPctAnterior": 53.48
         },
         {
@@ -1686,7 +1686,7 @@
     },
     "33": {
       "fecha": "2026-11-29",
-      "horaTotalizacion": "18:25",
+      "horaTotalizacion": "19:10",
       "censo": 835351,
       "votantes": null,
       "participacionPct": null,
@@ -1737,7 +1737,7 @@
     },
     "34": {
       "fecha": "2026-11-29",
-      "horaTotalizacion": "18:25",
+      "horaTotalizacion": "19:10",
       "censo": 128712,
       "votantes": null,
       "participacionPct": null,
@@ -1764,11 +1764,11 @@
         {
           "hora": "18:00",
           "etiqueta": "Segundo avance",
-          "votantes": 87212,
-          "participacionPct": 67.82,
-          "pctSobreCensoTotal": 67.76,
-          "pctMesasNotificadas": 99.71,
-          "mesasNotificadas": 341,
+          "votantes": 87305,
+          "participacionPct": 67.83,
+          "pctSobreCensoTotal": 67.83,
+          "pctMesasNotificadas": 100.0,
+          "mesasNotificadas": 342,
           "participacionPctAnterior": 54.68
         },
         {
@@ -1788,7 +1788,7 @@
     },
     "35": {
       "fecha": "2026-11-29",
-      "horaTotalizacion": "18:25",
+      "horaTotalizacion": "19:10",
       "censo": 872890,
       "votantes": null,
       "participacionPct": null,
@@ -1839,7 +1839,7 @@
     },
     "36": {
       "fecha": "2026-11-29",
-      "horaTotalizacion": "18:25",
+      "horaTotalizacion": "19:10",
       "censo": 776140,
       "votantes": null,
       "participacionPct": null,
@@ -1856,9 +1856,9 @@
         {
           "hora": "14:00",
           "etiqueta": "Primer avance",
-          "votantes": 342821,
-          "participacionPct": 44.17,
-          "pctSobreCensoTotal": 44.17,
+          "votantes": 341734,
+          "participacionPct": 44.03,
+          "pctSobreCensoTotal": 44.03,
           "pctMesasNotificadas": 100.0,
           "mesasNotificadas": 1344,
           "participacionPctAnterior": 40.32
@@ -1866,11 +1866,11 @@
         {
           "hora": "18:00",
           "etiqueta": "Segundo avance",
-          "votantes": 537260,
+          "votantes": 539029,
           "participacionPct": 69.45,
-          "pctSobreCensoTotal": 69.22,
-          "pctMesasNotificadas": 99.63,
-          "mesasNotificadas": 1339,
+          "pctSobreCensoTotal": 69.45,
+          "pctMesasNotificadas": 100.0,
+          "mesasNotificadas": 1344,
           "participacionPctAnterior": 57.45
         },
         {
@@ -1890,7 +1890,7 @@
     },
     "37": {
       "fecha": "2026-11-29",
-      "horaTotalizacion": "18:25",
+      "horaTotalizacion": "19:10",
       "censo": 268150,
       "votantes": null,
       "participacionPct": null,
@@ -1917,11 +1917,11 @@
         {
           "hora": "18:00",
           "etiqueta": "Segundo avance",
-          "votantes": 181285,
-          "participacionPct": 67.65,
-          "pctSobreCensoTotal": 67.61,
-          "pctMesasNotificadas": 99.68,
-          "mesasNotificadas": 631,
+          "votantes": 181377,
+          "participacionPct": 67.64,
+          "pctSobreCensoTotal": 67.64,
+          "pctMesasNotificadas": 100.0,
+          "mesasNotificadas": 633,
           "participacionPctAnterior": 54.67
         },
         {
@@ -1941,7 +1941,7 @@
     },
     "38": {
       "fecha": "2026-11-29",
-      "horaTotalizacion": "18:25",
+      "horaTotalizacion": "19:10",
       "censo": 801955,
       "votantes": null,
       "participacionPct": null,
@@ -1958,9 +1958,9 @@
         {
           "hora": "14:00",
           "etiqueta": "Primer avance",
-          "votantes": 283251,
-          "participacionPct": 35.32,
-          "pctSobreCensoTotal": 35.32,
+          "votantes": 282850,
+          "participacionPct": 35.27,
+          "pctSobreCensoTotal": 35.27,
           "pctMesasNotificadas": 100.0,
           "mesasNotificadas": 1382,
           "participacionPctAnterior": 29.08
@@ -1968,11 +1968,11 @@
         {
           "hora": "18:00",
           "etiqueta": "Segundo avance",
-          "votantes": 460874,
-          "participacionPct": 57.71,
-          "pctSobreCensoTotal": 57.47,
-          "pctMesasNotificadas": 99.64,
-          "mesasNotificadas": 1377,
+          "votantes": 462888,
+          "participacionPct": 57.72,
+          "pctSobreCensoTotal": 57.72,
+          "pctMesasNotificadas": 100.0,
+          "mesasNotificadas": 1382,
           "participacionPctAnterior": 45.84
         },
         {
@@ -1992,7 +1992,7 @@
     },
     "39": {
       "fecha": "2026-11-29",
-      "horaTotalizacion": "18:25",
+      "horaTotalizacion": "19:10",
       "censo": 473141,
       "votantes": null,
       "participacionPct": null,
@@ -2019,11 +2019,11 @@
         {
           "hora": "18:00",
           "etiqueta": "Segundo avance",
-          "votantes": 333714,
-          "participacionPct": 70.74,
-          "pctSobreCensoTotal": 70.53,
-          "pctMesasNotificadas": 99.73,
-          "mesasNotificadas": 740,
+          "votantes": 334747,
+          "participacionPct": 70.75,
+          "pctSobreCensoTotal": 70.75,
+          "pctMesasNotificadas": 100.0,
+          "mesasNotificadas": 742,
           "participacionPctAnterior": 60.45
         },
         {
@@ -2043,7 +2043,7 @@
     },
     "40": {
       "fecha": "2026-11-29",
-      "horaTotalizacion": "18:25",
+      "horaTotalizacion": "19:10",
       "censo": 117269,
       "votantes": null,
       "participacionPct": null,
@@ -2070,11 +2070,11 @@
         {
           "hora": "18:00",
           "etiqueta": "Segundo avance",
-          "votantes": 82449,
-          "participacionPct": 70.32,
+          "votantes": 82452,
+          "participacionPct": 70.31,
           "pctSobreCensoTotal": 70.31,
-          "pctMesasNotificadas": 99.7,
-          "mesasNotificadas": 327,
+          "pctMesasNotificadas": 100.0,
+          "mesasNotificadas": 328,
           "participacionPctAnterior": 58.0
         },
         {
@@ -2094,7 +2094,7 @@
     },
     "41": {
       "fecha": "2026-11-29",
-      "horaTotalizacion": "18:25",
+      "horaTotalizacion": "19:10",
       "censo": 1563228,
       "votantes": null,
       "participacionPct": null,
@@ -2121,11 +2121,11 @@
         {
           "hora": "18:00",
           "etiqueta": "Segundo avance",
-          "votantes": 1080245,
-          "participacionPct": 69.19,
-          "pctSobreCensoTotal": 69.1,
-          "pctMesasNotificadas": 99.89,
-          "mesasNotificadas": 2622,
+          "votantes": 1081441,
+          "participacionPct": 69.18,
+          "pctSobreCensoTotal": 69.18,
+          "pctMesasNotificadas": 100.0,
+          "mesasNotificadas": 2625,
           "participacionPctAnterior": 53.34
         },
         {
@@ -2145,7 +2145,7 @@
     },
     "42": {
       "fecha": "2026-11-29",
-      "horaTotalizacion": "18:25",
+      "horaTotalizacion": "19:10",
       "censo": 68010,
       "votantes": null,
       "participacionPct": null,
@@ -2172,11 +2172,11 @@
         {
           "hora": "18:00",
           "etiqueta": "Segundo avance",
-          "votantes": 44540,
-          "participacionPct": 65.51,
-          "pctSobreCensoTotal": 65.49,
-          "pctMesasNotificadas": 99.61,
-          "mesasNotificadas": 256,
+          "votantes": 44547,
+          "participacionPct": 65.5,
+          "pctSobreCensoTotal": 65.5,
+          "pctMesasNotificadas": 100.0,
+          "mesasNotificadas": 257,
           "participacionPctAnterior": 52.91
         },
         {
@@ -2196,7 +2196,7 @@
     },
     "43": {
       "fecha": "2026-11-29",
-      "horaTotalizacion": "18:25",
+      "horaTotalizacion": "19:10",
       "censo": 599500,
       "votantes": null,
       "participacionPct": null,
@@ -2223,11 +2223,11 @@
         {
           "hora": "18:00",
           "etiqueta": "Segundo avance",
-          "votantes": 389018,
-          "participacionPct": 64.91,
-          "pctSobreCensoTotal": 64.89,
-          "pctMesasNotificadas": 99.91,
-          "mesasNotificadas": 1071,
+          "votantes": 389195,
+          "participacionPct": 64.92,
+          "pctSobreCensoTotal": 64.92,
+          "pctMesasNotificadas": 100.0,
+          "mesasNotificadas": 1072,
           "participacionPctAnterior": 49.32
         },
         {
@@ -2247,7 +2247,7 @@
     },
     "44": {
       "fecha": "2026-11-29",
-      "horaTotalizacion": "18:25",
+      "horaTotalizacion": "19:10",
       "censo": 100354,
       "votantes": null,
       "participacionPct": null,
@@ -2298,7 +2298,7 @@
     },
     "45": {
       "fecha": "2026-11-29",
-      "horaTotalizacion": "18:25",
+      "horaTotalizacion": "19:10",
       "censo": 553837,
       "votantes": null,
       "participacionPct": null,
@@ -2315,9 +2315,9 @@
         {
           "hora": "14:00",
           "etiqueta": "Primer avance",
-          "votantes": 265897,
-          "participacionPct": 48.01,
-          "pctSobreCensoTotal": 48.01,
+          "votantes": 265620,
+          "participacionPct": 47.96,
+          "pctSobreCensoTotal": 47.96,
           "pctMesasNotificadas": 100.0,
           "mesasNotificadas": 932,
           "participacionPctAnterior": 45.34
@@ -2325,11 +2325,11 @@
         {
           "hora": "18:00",
           "etiqueta": "Segundo avance",
-          "votantes": 390956,
-          "participacionPct": 70.87,
-          "pctSobreCensoTotal": 70.59,
-          "pctMesasNotificadas": 99.68,
-          "mesasNotificadas": 929,
+          "votantes": 392449,
+          "participacionPct": 70.86,
+          "pctSobreCensoTotal": 70.86,
+          "pctMesasNotificadas": 100.0,
+          "mesasNotificadas": 932,
           "participacionPctAnterior": 57.54
         },
         {
@@ -2349,7 +2349,7 @@
     },
     "46": {
       "fecha": "2026-11-29",
-      "horaTotalizacion": "18:25",
+      "horaTotalizacion": "19:10",
       "censo": 1984250,
       "votantes": null,
       "participacionPct": null,
@@ -2366,9 +2366,9 @@
         {
           "hora": "14:00",
           "etiqueta": "Primer avance",
-          "votantes": 1023476,
-          "participacionPct": 51.58,
-          "pctSobreCensoTotal": 51.58,
+          "votantes": 1023278,
+          "participacionPct": 51.57,
+          "pctSobreCensoTotal": 51.57,
           "pctMesasNotificadas": 100.0,
           "mesasNotificadas": 3207,
           "participacionPctAnterior": 46.77
@@ -2376,11 +2376,11 @@
         {
           "hora": "18:00",
           "etiqueta": "Segundo avance",
-          "votantes": 1431947,
+          "votantes": 1433819,
           "participacionPct": 72.26,
-          "pctSobreCensoTotal": 72.17,
-          "pctMesasNotificadas": 99.84,
-          "mesasNotificadas": 3202,
+          "pctSobreCensoTotal": 72.26,
+          "pctMesasNotificadas": 100.0,
+          "mesasNotificadas": 3207,
           "participacionPctAnterior": 58.53
         },
         {
@@ -2400,7 +2400,7 @@
     },
     "47": {
       "fecha": "2026-11-29",
-      "horaTotalizacion": "18:25",
+      "horaTotalizacion": "19:10",
       "censo": 422416,
       "votantes": null,
       "participacionPct": null,
@@ -2451,7 +2451,7 @@
     },
     "48": {
       "fecha": "2026-11-29",
-      "horaTotalizacion": "18:25",
+      "horaTotalizacion": "19:10",
       "censo": 909176,
       "votantes": null,
       "participacionPct": null,
@@ -2478,9 +2478,9 @@
         {
           "hora": "18:00",
           "etiqueta": "Segundo avance",
-          "votantes": 637423,
-          "participacionPct": 70.11,
-          "pctSobreCensoTotal": 70.11,
+          "votantes": 637332,
+          "participacionPct": 70.1,
+          "pctSobreCensoTotal": 70.1,
           "pctMesasNotificadas": 100.0,
           "mesasNotificadas": 1402,
           "participacionPctAnterior": 53.39
@@ -2502,7 +2502,7 @@
     },
     "49": {
       "fecha": "2026-11-29",
-      "horaTotalizacion": "18:25",
+      "horaTotalizacion": "19:10",
       "censo": 138140,
       "votantes": null,
       "participacionPct": null,
@@ -2529,11 +2529,11 @@
         {
           "hora": "18:00",
           "etiqueta": "Segundo avance",
-          "votantes": 90998,
-          "participacionPct": 65.89,
-          "pctSobreCensoTotal": 65.87,
-          "pctMesasNotificadas": 99.73,
-          "mesasNotificadas": 367,
+          "votantes": 91034,
+          "participacionPct": 65.9,
+          "pctSobreCensoTotal": 65.9,
+          "pctMesasNotificadas": 100.0,
+          "mesasNotificadas": 368,
           "participacionPctAnterior": 54.47
         },
         {
@@ -2553,7 +2553,7 @@
     },
     "50": {
       "fecha": "2026-11-29",
-      "horaTotalizacion": "18:25",
+      "horaTotalizacion": "19:10",
       "censo": 729968,
       "votantes": null,
       "participacionPct": null,
@@ -2580,11 +2580,11 @@
         {
           "hora": "18:00",
           "etiqueta": "Segundo avance",
-          "votantes": 507821,
+          "votantes": 508861,
           "participacionPct": 69.71,
-          "pctSobreCensoTotal": 69.57,
-          "pctMesasNotificadas": 99.53,
-          "mesasNotificadas": 1477,
+          "pctSobreCensoTotal": 69.71,
+          "pctMesasNotificadas": 100.0,
+          "mesasNotificadas": 1484,
           "participacionPctAnterior": 52.33
         },
         {
@@ -2604,7 +2604,7 @@
     },
     "51": {
       "fecha": "2026-11-29",
-      "horaTotalizacion": "18:25",
+      "horaTotalizacion": "19:10",
       "censo": 62231,
       "votantes": null,
       "participacionPct": null,
@@ -2655,7 +2655,7 @@
     },
     "52": {
       "fecha": "2026-11-29",
-      "horaTotalizacion": "18:25",
+      "horaTotalizacion": "19:10",
       "censo": 57087,
       "votantes": null,
       "participacionPct": null,
