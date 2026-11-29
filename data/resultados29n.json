@@ -2,90 +2,90 @@
   "_guia": "Congreso 29N. Lo que más se mira está arriba de cada bloque: fecha, hora de totalización, nº de envío y % escrutado. Los partidos van ordenados por escaños, luego votos, luego resultado de 23J — así los grandes salen siempre primero, incluso antes del primer dato. Los `pctVotos` van sobre VÁLIDOS (candidaturas + blanco), que es el criterio del Ministerio y el que publican los medios: con el denominador de solo candidaturas salían ~0,8 % relativo más altos. `escanosAnterior`/`pctVotosAnterior` en null significan 'no comparable' (esa marca no se presentó así en 23J): no los pongas a 0. Este fichero lo regenera scripts/actualizar_29n.sh; si lo editas a mano, la siguiente ejecución se lleva el cambio por delante.",
   "nacional": {
     "fecha": "2026-11-29",
-    "horaTotalizacion": "21:45",
-    "numEnvio": 135,
-    "pctEscrutado": 43.0,
+    "horaTotalizacion": "21:48",
+    "numEnvio": 136,
+    "pctEscrutado": 46.46,
     "mesasTotales": 61033,
-    "censo": 35954580,
-    "votantes": 12251876,
-    "participacionPct": 79.23,
-    "validos": 12119385,
-    "votosCandidaturas": 11964534,
-    "blanco": 154851,
-    "nulos": 132491,
+    "censo": 35955394,
+    "votantes": 13243975,
+    "participacionPct": 79.26,
+    "validos": 13100704,
+    "votosCandidaturas": 12933146,
+    "blanco": 167558,
+    "nulos": 143271,
     "totalEscanos": 350,
     "mayoria": 176,
     "partidos": [
       {
         "nombre": "PARTIDO POPULAR",
         "siglas": "PP",
-        "votos": 3869652,
+        "votos": 4196622,
         "escanos": 135,
         "color": "#0557A1",
         "lado": 2,
-        "pctVotos": 31.93,
+        "pctVotos": 32.03,
         "escanosAnterior": 137,
         "pctVotosAnterior": 33.06
       },
       {
         "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
         "siglas": "PSOE",
-        "votos": 3611922,
-        "escanos": 119,
+        "votos": 3897810,
+        "escanos": 118,
         "color": "#E10819",
         "lado": 1,
-        "pctVotos": 29.8,
+        "pctVotos": 29.75,
         "escanosAnterior": 121,
         "pctVotosAnterior": 31.68
       },
       {
         "nombre": "VOX",
         "siglas": "Vox",
-        "votos": 1861789,
-        "escanos": 49,
+        "votos": 2023477,
+        "escanos": 50,
         "color": "#02C119",
         "lado": 2,
-        "pctVotos": 15.36,
+        "pctVotos": 15.45,
         "escanosAnterior": 33,
         "pctVotosAnterior": 12.38
       },
       {
         "nombre": "ESQUERRA REPUBLICANA DE CATALUNYA",
         "siglas": "ERC",
-        "votos": 373763,
+        "votos": 406554,
         "escanos": 11,
         "color": "#FFB400",
         "lado": 1,
-        "pctVotos": 3.08,
+        "pctVotos": 3.1,
         "escanosAnterior": 7,
         "pctVotosAnterior": 1.89
       },
       {
         "nombre": "FRENTE AMPLIO",
         "siglas": "FA",
-        "votos": 526087,
+        "votos": 575484,
         "escanos": 10,
         "color": "#FF8258",
         "lado": 1,
-        "pctVotos": 4.34,
+        "pctVotos": 4.39,
         "escanosAnterior": null,
         "pctVotosAnterior": null
       },
       {
         "nombre": "EUSKAL HERRIA BILDU",
         "siglas": "EH Bildu",
-        "votos": 401932,
+        "votos": 411376,
         "escanos": 7,
         "color": "#A4CE4E",
         "lado": 1,
-        "pctVotos": 3.32,
+        "pctVotos": 3.14,
         "escanosAnterior": 6,
         "pctVotosAnterior": 1.36
       },
       {
         "nombre": "JUNTS PER CATALUNYA - JUNTS",
         "siglas": "JxCAT - JUNTS",
-        "votos": 191204,
+        "votos": 207512,
         "escanos": 5,
         "color": "#0B8457",
         "lado": 2,
@@ -96,40 +96,40 @@
       {
         "nombre": "Adelante Andalucía",
         "siglas": "ADELANTE ANDALUCÍA",
-        "votos": 223479,
+        "votos": 244359,
         "escanos": 4,
         "color": "#24C87E",
         "lado": 1,
-        "pctVotos": 1.84,
+        "pctVotos": 1.87,
         "escanosAnterior": 0,
         "pctVotosAnterior": 0.04
       },
       {
         "nombre": "EUZKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO",
         "siglas": "EAJ-PNV",
-        "votos": 217768,
+        "votos": 221131,
         "escanos": 3,
         "color": "#00843D",
         "lado": 2,
-        "pctVotos": 1.8,
+        "pctVotos": 1.69,
         "escanosAnterior": 5,
         "pctVotosAnterior": 1.12
       },
       {
         "nombre": "COMPROMÍS, EUPV, PODEM, ERPV",
         "siglas": "Compromís (+3)",
-        "votos": 183514,
+        "votos": 200197,
         "escanos": 3,
         "color": "#F3581F",
         "lado": 1,
-        "pctVotos": 1.51,
+        "pctVotos": 1.53,
         "escanosAnterior": null,
         "pctVotosAnterior": null
       },
       {
         "nombre": "BLOQUE NACIONALISTA GALEGO",
         "siglas": "BNG",
-        "votos": 127492,
+        "votos": 138120,
         "escanos": 2,
         "color": "#5EB5E5",
         "lado": 1,
@@ -140,7 +140,7 @@
       {
         "nombre": "COALICIÓN CANARIA",
         "siglas": "CCa",
-        "votos": 1243,
+        "votos": 1867,
         "escanos": 2,
         "color": "#FFCC00",
         "lado": 2,
@@ -151,18 +151,18 @@
       {
         "nombre": "SE ACABÓ LA FIESTA",
         "siglas": "SALF",
-        "votos": 177801,
+        "votos": 194247,
         "escanos": 0,
         "color": "#7E5A41",
         "lado": 2,
-        "pctVotos": 1.47,
+        "pctVotos": 1.48,
         "escanosAnterior": null,
         "pctVotosAnterior": null
       },
       {
         "nombre": "PODEMOS",
         "siglas": "PODEMOS",
-        "votos": 34699,
+        "votos": 37724,
         "escanos": 0,
         "color": "#6E2585",
         "lado": 1,
@@ -196,8 +196,8 @@
       }
     ],
     "otros": {
-      "votos": 162189,
-      "pctVotos": 1.34,
+      "votos": 176666,
+      "pctVotos": 1.35,
       "numCandidaturas": 33
     },
     "anterior": {
@@ -310,7 +310,7 @@
   "comunidades": {
     "01": {
       "nombre": "Andalucía",
-      "pctEscrutado": 42.76,
+      "pctEscrutado": 46.83,
       "ganador": {
         "siglas": "PP",
         "color": "#0557A1",
@@ -322,9 +322,9 @@
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
-          "votos": 720882,
+          "votos": 792443,
           "escanos": 24,
-          "pctVotos": 33.38,
+          "pctVotos": 33.49,
           "color": "#0557A1",
           "lado": 2,
           "escanosAnterior": 25,
@@ -333,9 +333,9 @@
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
-          "votos": 633615,
-          "escanos": 20,
-          "pctVotos": 29.34,
+          "votos": 691456,
+          "escanos": 19,
+          "pctVotos": 29.22,
           "color": "#E10819",
           "lado": 1,
           "escanosAnterior": 21,
@@ -344,9 +344,9 @@
         {
           "siglas": "Vox",
           "nombre": "VOX",
-          "votos": 427687,
-          "escanos": 12,
-          "pctVotos": 19.8,
+          "votos": 469322,
+          "escanos": 13,
+          "pctVotos": 19.83,
           "color": "#02C119",
           "lado": 2,
           "escanosAnterior": 9,
@@ -355,9 +355,9 @@
         {
           "siglas": "ADELANTE ANDALUCÍA",
           "nombre": "Adelante Andalucía",
-          "votos": 223479,
+          "votos": 244359,
           "escanos": 4,
-          "pctVotos": 10.35,
+          "pctVotos": 10.33,
           "color": "#24C87E",
           "lado": 1,
           "escanosAnterior": 0,
@@ -366,7 +366,7 @@
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
-          "votos": 54109,
+          "votos": 59455,
           "escanos": 0,
           "pctVotos": 2.51,
           "color": "#FF8258",
@@ -377,7 +377,7 @@
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
-          "votos": 52377,
+          "votos": 57461,
           "escanos": 0,
           "pctVotos": 2.43,
           "color": "#7E5A41",
@@ -387,15 +387,15 @@
         }
       ],
       "otros": {
-        "votos": 23545,
-        "pctVotos": 1.09,
+        "votos": 25607,
+        "pctVotos": 1.08,
         "numCandidaturas": 8
       },
       "ultimoEscano": null
     },
     "02": {
       "nombre": "Aragón",
-      "pctEscrutado": 65.58,
+      "pctEscrutado": 68.79,
       "ganador": {
         "siglas": "PP",
         "color": "#0557A1",
@@ -407,9 +407,9 @@
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
-          "votos": 190929,
+          "votos": 200437,
           "escanos": 6,
-          "pctVotos": 36.78,
+          "pctVotos": 36.82,
           "color": "#0557A1",
           "lado": 2,
           "escanosAnterior": 7,
@@ -418,9 +418,9 @@
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
-          "votos": 150068,
+          "votos": 157195,
           "escanos": 4,
-          "pctVotos": 28.91,
+          "pctVotos": 28.88,
           "color": "#E10819",
           "lado": 1,
           "escanosAnterior": 4,
@@ -429,9 +429,9 @@
         {
           "siglas": "Vox",
           "nombre": "VOX",
-          "votos": 95642,
+          "votos": 100472,
           "escanos": 2,
-          "pctVotos": 18.43,
+          "pctVotos": 18.46,
           "color": "#02C119",
           "lado": 2,
           "escanosAnterior": 1,
@@ -440,9 +440,9 @@
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
-          "votos": 54650,
+          "votos": 57092,
           "escanos": 1,
-          "pctVotos": 10.53,
+          "pctVotos": 10.49,
           "color": "#FF8258",
           "lado": 1,
           "escanosAnterior": null,
@@ -451,7 +451,7 @@
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
-          "votos": 7101,
+          "votos": 7450,
           "escanos": 0,
           "pctVotos": 1.37,
           "color": "#7E5A41",
@@ -462,9 +462,9 @@
         {
           "siglas": "¡TERUEL EXISTE!",
           "nombre": "AGRUPACIÓN DE ELECTORES ¡TERUEL EXISTE!",
-          "votos": 4430,
+          "votos": 4744,
           "escanos": 0,
-          "pctVotos": 0.85,
+          "pctVotos": 0.87,
           "color": "#5B8C5A",
           "lado": 1,
           "escanosAnterior": null,
@@ -472,7 +472,7 @@
         }
       ],
       "otros": {
-        "votos": 7423,
+        "votos": 7759,
         "pctVotos": 1.43,
         "numCandidaturas": 7
       },
@@ -480,7 +480,7 @@
     },
     "03": {
       "nombre": "Asturias",
-      "pctEscrutado": 52.53,
+      "pctEscrutado": 56.01,
       "ganador": {
         "siglas": "PP",
         "color": "#0557A1",
@@ -501,9 +501,9 @@
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
-          "votos": 113981,
+          "votos": 121798,
           "escanos": 3,
-          "pctVotos": 33.47,
+          "pctVotos": 33.51,
           "color": "#0557A1",
           "lado": 2,
           "escanosAnterior": 3,
@@ -512,9 +512,9 @@
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
-          "votos": 113434,
+          "votos": 120919,
           "escanos": 3,
-          "pctVotos": 33.31,
+          "pctVotos": 33.27,
           "color": "#E10819",
           "lado": 1,
           "escanosAnterior": 2,
@@ -523,7 +523,7 @@
         {
           "siglas": "Vox",
           "nombre": "VOX",
-          "votos": 60175,
+          "votos": 64245,
           "escanos": 1,
           "pctVotos": 17.67,
           "color": "#02C119",
@@ -534,9 +534,9 @@
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
-          "votos": 37532,
+          "votos": 40118,
           "escanos": 0,
-          "pctVotos": 11.02,
+          "pctVotos": 11.04,
           "color": "#FF8258",
           "lado": 1,
           "escanosAnterior": null,
@@ -545,9 +545,9 @@
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
-          "votos": 3287,
+          "votos": 3500,
           "escanos": 0,
-          "pctVotos": 0.97,
+          "pctVotos": 0.96,
           "color": "#7E5A41",
           "lado": 2,
           "escanosAnterior": null,
@@ -556,7 +556,7 @@
         {
           "siglas": "PODEMOS",
           "nombre": "PODEMOS",
-          "votos": 2172,
+          "votos": 2317,
           "escanos": 0,
           "pctVotos": 0.64,
           "color": "#6E2585",
@@ -566,7 +566,7 @@
         }
       ],
       "otros": {
-        "votos": 4255,
+        "votos": 4542,
         "pctVotos": 1.25,
         "numCandidaturas": 5
       },
@@ -574,7 +574,7 @@
     },
     "04": {
       "nombre": "Illes Balears",
-      "pctEscrutado": 35.61,
+      "pctEscrutado": 39.56,
       "ganador": {
         "siglas": "PP",
         "color": "#0557A1",
@@ -586,9 +586,9 @@
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
-          "votos": 72741,
+          "votos": 80997,
           "escanos": 3,
-          "pctVotos": 34.17,
+          "pctVotos": 34.27,
           "color": "#0557A1",
           "lado": 2,
           "escanosAnterior": 3,
@@ -597,9 +597,9 @@
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
-          "votos": 57758,
+          "votos": 63942,
           "escanos": 2,
-          "pctVotos": 27.13,
+          "pctVotos": 27.05,
           "color": "#E10819",
           "lado": 1,
           "escanosAnterior": 3,
@@ -608,9 +608,9 @@
         {
           "siglas": "Vox",
           "nombre": "VOX",
-          "votos": 44559,
+          "votos": 49628,
           "escanos": 2,
-          "pctVotos": 20.93,
+          "pctVotos": 21.0,
           "color": "#02C119",
           "lado": 2,
           "escanosAnterior": 1,
@@ -619,9 +619,9 @@
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
-          "votos": 26985,
+          "votos": 29711,
           "escanos": 1,
-          "pctVotos": 12.68,
+          "pctVotos": 12.57,
           "color": "#FF8258",
           "lado": 1,
           "escanosAnterior": null,
@@ -630,9 +630,9 @@
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
-          "votos": 5951,
+          "votos": 6659,
           "escanos": 0,
-          "pctVotos": 2.8,
+          "pctVotos": 2.82,
           "color": "#7E5A41",
           "lado": 2,
           "escanosAnterior": null,
@@ -641,7 +641,7 @@
         {
           "siglas": "FO",
           "nombre": "FRENTE OBRERO",
-          "votos": 1125,
+          "votos": 1241,
           "escanos": 0,
           "pctVotos": 0.53,
           "color": "#9AA0A6",
@@ -651,15 +651,15 @@
         }
       ],
       "otros": {
-        "votos": 501,
-        "pctVotos": 0.24,
+        "votos": 553,
+        "pctVotos": 0.23,
         "numCandidaturas": 1
       },
       "ultimoEscano": null
     },
     "05": {
       "nombre": "Canarias",
-      "pctEscrutado": 0.82,
+      "pctEscrutado": 1.27,
       "ganador": {
         "siglas": "PSOE",
         "color": "#E10819",
@@ -671,9 +671,9 @@
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
-          "votos": 2860,
+          "votos": 4432,
           "escanos": 5,
-          "pctVotos": 29.59,
+          "pctVotos": 29.05,
           "color": "#E10819",
           "lado": 1,
           "escanosAnterior": 6,
@@ -682,9 +682,9 @@
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
-          "votos": 2496,
+          "votos": 4171,
           "escanos": 4,
-          "pctVotos": 25.83,
+          "pctVotos": 27.34,
           "color": "#0557A1",
           "lado": 2,
           "escanosAnterior": 6,
@@ -693,9 +693,9 @@
         {
           "siglas": "Vox",
           "nombre": "VOX",
-          "votos": 2041,
+          "votos": 3109,
           "escanos": 4,
-          "pctVotos": 21.12,
+          "pctVotos": 20.38,
           "color": "#02C119",
           "lado": 2,
           "escanosAnterior": 1,
@@ -704,9 +704,9 @@
         {
           "siglas": "CCa",
           "nombre": "COALICIÓN CANARIA",
-          "votos": 1243,
+          "votos": 1867,
           "escanos": 2,
-          "pctVotos": 12.86,
+          "pctVotos": 12.24,
           "color": "#FFCC00",
           "lado": 2,
           "escanosAnterior": 1,
@@ -715,9 +715,9 @@
         {
           "siglas": "NC-BC (+4)",
           "nombre": "NC-BC, PODEMOS, IU, SUMAR",
-          "votos": 520,
+          "votos": 853,
           "escanos": 0,
-          "pctVotos": 5.38,
+          "pctVotos": 5.59,
           "color": "#88B53D",
           "lado": 1,
           "escanosAnterior": null,
@@ -726,9 +726,9 @@
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
-          "votos": 288,
+          "votos": 465,
           "escanos": 0,
-          "pctVotos": 2.98,
+          "pctVotos": 3.05,
           "color": "#7E5A41",
           "lado": 2,
           "escanosAnterior": null,
@@ -736,15 +736,15 @@
         }
       ],
       "otros": {
-        "votos": 136,
-        "pctVotos": 1.41,
+        "votos": 220,
+        "pctVotos": 1.44,
         "numCandidaturas": 9
       },
       "ultimoEscano": null
     },
     "06": {
       "nombre": "Cantabria",
-      "pctEscrutado": 57.29,
+      "pctEscrutado": 60.33,
       "ganador": {
         "siglas": "PP",
         "color": "#0557A1",
@@ -765,9 +765,9 @@
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
-          "votos": 92574,
+          "votos": 97664,
           "escanos": 2,
-          "pctVotos": 42.78,
+          "pctVotos": 42.88,
           "color": "#0557A1",
           "lado": 2,
           "escanosAnterior": 2,
@@ -776,9 +776,9 @@
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
-          "votos": 76165,
+          "votos": 79999,
           "escanos": 2,
-          "pctVotos": 35.2,
+          "pctVotos": 35.12,
           "color": "#E10819",
           "lado": 1,
           "escanosAnterior": 2,
@@ -787,7 +787,7 @@
         {
           "siglas": "Vox",
           "nombre": "VOX",
-          "votos": 35775,
+          "votos": 37643,
           "escanos": 1,
           "pctVotos": 16.53,
           "color": "#02C119",
@@ -798,9 +798,9 @@
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
-          "votos": 5638,
+          "votos": 5889,
           "escanos": 0,
-          "pctVotos": 2.61,
+          "pctVotos": 2.59,
           "color": "#FF8258",
           "lado": 1,
           "escanosAnterior": null,
@@ -809,9 +809,9 @@
         {
           "siglas": "FO",
           "nombre": "FRENTE OBRERO",
-          "votos": 1059,
+          "votos": 1089,
           "escanos": 0,
-          "pctVotos": 0.49,
+          "pctVotos": 0.48,
           "color": "#9AA0A6",
           "lado": 2,
           "escanosAnterior": null,
@@ -820,9 +820,9 @@
         {
           "siglas": "PODEMOS",
           "nombre": "PODEMOS",
-          "votos": 1013,
+          "votos": 1053,
           "escanos": 0,
-          "pctVotos": 0.47,
+          "pctVotos": 0.46,
           "color": "#6E2585",
           "lado": 1,
           "escanosAnterior": null,
@@ -830,7 +830,7 @@
         }
       ],
       "otros": {
-        "votos": 525,
+        "votos": 558,
         "pctVotos": 0.24,
         "numCandidaturas": 1
       },
@@ -838,7 +838,7 @@
     },
     "07": {
       "nombre": "Castilla-La Mancha",
-      "pctEscrutado": 53.32,
+      "pctEscrutado": 56.57,
       "ganador": {
         "siglas": "PP",
         "color": "#0557A1",
@@ -850,9 +850,9 @@
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
-          "votos": 271269,
+          "votos": 287460,
           "escanos": 10,
-          "pctVotos": 40.0,
+          "pctVotos": 39.94,
           "color": "#0557A1",
           "lado": 2,
           "escanosAnterior": 10,
@@ -861,9 +861,9 @@
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
-          "votos": 223144,
+          "votos": 236988,
           "escanos": 7,
-          "pctVotos": 32.9,
+          "pctVotos": 32.92,
           "color": "#E10819",
           "lado": 1,
           "escanosAnterior": 8,
@@ -872,9 +872,9 @@
         {
           "siglas": "Vox",
           "nombre": "VOX",
-          "votos": 142955,
+          "votos": 151874,
           "escanos": 4,
-          "pctVotos": 21.08,
+          "pctVotos": 21.1,
           "color": "#02C119",
           "lado": 2,
           "escanosAnterior": 3,
@@ -883,7 +883,7 @@
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
-          "votos": 16524,
+          "votos": 17584,
           "escanos": 0,
           "pctVotos": 2.44,
           "color": "#FF8258",
@@ -894,9 +894,9 @@
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
-          "votos": 7039,
+          "votos": 7572,
           "escanos": 0,
-          "pctVotos": 1.04,
+          "pctVotos": 1.05,
           "color": "#7E5A41",
           "lado": 2,
           "escanosAnterior": null,
@@ -905,7 +905,7 @@
         {
           "siglas": "PODEMOS",
           "nombre": "PODEMOS",
-          "votos": 2300,
+          "votos": 2444,
           "escanos": 0,
           "pctVotos": 0.34,
           "color": "#6E2585",
@@ -915,7 +915,7 @@
         }
       ],
       "otros": {
-        "votos": 4419,
+        "votos": 4695,
         "pctVotos": 0.65,
         "numCandidaturas": 5
       },
@@ -923,7 +923,7 @@
     },
     "08": {
       "nombre": "Castilla y León",
-      "pctEscrutado": 58.08,
+      "pctEscrutado": 61.21,
       "ganador": {
         "siglas": "PP",
         "color": "#0557A1",
@@ -935,9 +935,9 @@
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
-          "votos": 386525,
+          "votos": 406999,
           "escanos": 17,
-          "pctVotos": 43.37,
+          "pctVotos": 43.33,
           "color": "#0557A1",
           "lado": 2,
           "escanosAnterior": 18,
@@ -946,9 +946,9 @@
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
-          "votos": 295185,
+          "votos": 311548,
           "escanos": 12,
-          "pctVotos": 33.12,
+          "pctVotos": 33.17,
           "color": "#E10819",
           "lado": 1,
           "escanosAnterior": 12,
@@ -957,9 +957,9 @@
         {
           "siglas": "Vox",
           "nombre": "VOX",
-          "votos": 149111,
+          "votos": 157001,
           "escanos": 2,
-          "pctVotos": 16.73,
+          "pctVotos": 16.71,
           "color": "#02C119",
           "lado": 2,
           "escanosAnterior": 1,
@@ -968,9 +968,9 @@
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
-          "votos": 20338,
+          "votos": 21523,
           "escanos": 0,
-          "pctVotos": 2.28,
+          "pctVotos": 2.29,
           "color": "#FF8258",
           "lado": 1,
           "escanosAnterior": null,
@@ -979,9 +979,9 @@
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
-          "votos": 9549,
+          "votos": 10121,
           "escanos": 0,
-          "pctVotos": 1.07,
+          "pctVotos": 1.08,
           "color": "#7E5A41",
           "lado": 2,
           "escanosAnterior": null,
@@ -990,7 +990,7 @@
         {
           "siglas": "PODEMOS",
           "nombre": "PODEMOS",
-          "votos": 3408,
+          "votos": 3596,
           "escanos": 0,
           "pctVotos": 0.38,
           "color": "#6E2585",
@@ -1000,7 +1000,7 @@
         }
       ],
       "otros": {
-        "votos": 12641,
+        "votos": 13371,
         "pctVotos": 1.42,
         "numCandidaturas": 11
       },
@@ -1008,7 +1008,7 @@
     },
     "09": {
       "nombre": "Catalunya",
-      "pctEscrutado": 43.89,
+      "pctEscrutado": 47.69,
       "ganador": {
         "siglas": "PSOE",
         "color": "#E10819",
@@ -1020,9 +1020,9 @@
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
-          "votos": 552625,
+          "votos": 600572,
           "escanos": 15,
-          "pctVotos": 29.6,
+          "pctVotos": 29.58,
           "color": "#E10819",
           "lado": 1,
           "escanosAnterior": 19,
@@ -1031,7 +1031,7 @@
         {
           "siglas": "ERC",
           "nombre": "ESQUERRA REPUBLICANA DE CATALUNYA",
-          "votos": 373763,
+          "votos": 406554,
           "escanos": 11,
           "pctVotos": 20.02,
           "color": "#FFB400",
@@ -1042,9 +1042,9 @@
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
-          "votos": 304052,
+          "votos": 330815,
           "escanos": 9,
-          "pctVotos": 16.28,
+          "pctVotos": 16.29,
           "color": "#0557A1",
           "lado": 2,
           "escanosAnterior": 6,
@@ -1053,9 +1053,9 @@
         {
           "siglas": "Vox",
           "nombre": "VOX",
-          "votos": 203308,
+          "votos": 220848,
           "escanos": 5,
-          "pctVotos": 10.89,
+          "pctVotos": 10.88,
           "color": "#02C119",
           "lado": 2,
           "escanosAnterior": 2,
@@ -1064,9 +1064,9 @@
         {
           "siglas": "JxCAT - JUNTS",
           "nombre": "JUNTS PER CATALUNYA - JUNTS",
-          "votos": 191204,
+          "votos": 207512,
           "escanos": 5,
-          "pctVotos": 10.24,
+          "pctVotos": 10.22,
           "color": "#0B8457",
           "lado": 2,
           "escanosAnterior": 7,
@@ -1075,9 +1075,9 @@
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
-          "votos": 150754,
+          "votos": 164735,
           "escanos": 3,
-          "pctVotos": 8.07,
+          "pctVotos": 8.11,
           "color": "#FF8258",
           "lado": 1,
           "escanosAnterior": null,
@@ -1085,7 +1085,7 @@
         }
       ],
       "otros": {
-        "votos": 68802,
+        "votos": 74725,
         "pctVotos": 3.68,
         "numCandidaturas": 8
       },
@@ -1093,7 +1093,7 @@
     },
     "10": {
       "nombre": "Extremadura",
-      "pctEscrutado": 53.15,
+      "pctEscrutado": 57.47,
       "ganador": {
         "siglas": "PP",
         "color": "#0557A1",
@@ -1114,9 +1114,9 @@
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
-          "votos": 135983,
+          "votos": 147042,
           "escanos": 4,
-          "pctVotos": 38.26,
+          "pctVotos": 38.25,
           "color": "#0557A1",
           "lado": 2,
           "escanosAnterior": 4,
@@ -1125,9 +1125,9 @@
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
-          "votos": 135719,
+          "votos": 146502,
           "escanos": 4,
-          "pctVotos": 38.19,
+          "pctVotos": 38.11,
           "color": "#E10819",
           "lado": 1,
           "escanosAnterior": 4,
@@ -1136,9 +1136,9 @@
         {
           "siglas": "Vox",
           "nombre": "VOX",
-          "votos": 61246,
+          "votos": 66454,
           "escanos": 1,
-          "pctVotos": 17.23,
+          "pctVotos": 17.29,
           "color": "#02C119",
           "lado": 2,
           "escanosAnterior": 1,
@@ -1147,9 +1147,9 @@
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
-          "votos": 7349,
+          "votos": 8047,
           "escanos": 0,
-          "pctVotos": 2.07,
+          "pctVotos": 2.09,
           "color": "#FF8258",
           "lado": 1,
           "escanosAnterior": null,
@@ -1158,9 +1158,9 @@
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
-          "votos": 5106,
+          "votos": 5509,
           "escanos": 0,
-          "pctVotos": 1.44,
+          "pctVotos": 1.43,
           "color": "#7E5A41",
           "lado": 2,
           "escanosAnterior": null,
@@ -1169,9 +1169,9 @@
         {
           "siglas": "NEX",
           "nombre": "NUEVO EXTREMEÑISMO - ADELANTE EXTREMADURA",
-          "votos": 2297,
+          "votos": 2544,
           "escanos": 0,
-          "pctVotos": 0.65,
+          "pctVotos": 0.66,
           "color": "#9AA0A6",
           "lado": 2,
           "escanosAnterior": null,
@@ -1179,7 +1179,7 @@
         }
       ],
       "otros": {
-        "votos": 2745,
+        "votos": 2955,
         "pctVotos": 0.77,
         "numCandidaturas": 4
       },
@@ -1187,7 +1187,7 @@
     },
     "11": {
       "nombre": "Galicia",
-      "pctEscrutado": 48.21,
+      "pctEscrutado": 51.77,
       "ganador": {
         "siglas": "PP",
         "color": "#0557A1",
@@ -1199,9 +1199,9 @@
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
-          "votos": 369953,
+          "votos": 395936,
           "escanos": 13,
-          "pctVotos": 44.33,
+          "pctVotos": 44.15,
           "color": "#0557A1",
           "lado": 2,
           "escanosAnterior": 13,
@@ -1210,9 +1210,9 @@
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
-          "votos": 243162,
+          "votos": 261647,
           "escanos": 8,
-          "pctVotos": 29.13,
+          "pctVotos": 29.17,
           "color": "#E10819",
           "lado": 1,
           "escanosAnterior": 7,
@@ -1221,9 +1221,9 @@
         {
           "siglas": "BNG",
           "nombre": "BLOQUE NACIONALISTA GALEGO",
-          "votos": 127492,
+          "votos": 138120,
           "escanos": 2,
-          "pctVotos": 15.28,
+          "pctVotos": 15.4,
           "color": "#5EB5E5",
           "lado": 1,
           "escanosAnterior": 1,
@@ -1232,9 +1232,9 @@
         {
           "siglas": "Vox",
           "nombre": "VOX",
-          "votos": 60514,
+          "votos": 64969,
           "escanos": 0,
-          "pctVotos": 7.25,
+          "pctVotos": 7.24,
           "color": "#02C119",
           "lado": 2,
           "escanosAnterior": 0,
@@ -1243,9 +1243,9 @@
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
-          "votos": 12135,
+          "votos": 13177,
           "escanos": 0,
-          "pctVotos": 1.45,
+          "pctVotos": 1.47,
           "color": "#FF8258",
           "lado": 1,
           "escanosAnterior": null,
@@ -1254,7 +1254,7 @@
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
-          "votos": 6966,
+          "votos": 7456,
           "escanos": 0,
           "pctVotos": 0.83,
           "color": "#7E5A41",
@@ -1264,7 +1264,7 @@
         }
       ],
       "otros": {
-        "votos": 4569,
+        "votos": 4967,
         "pctVotos": 0.55,
         "numCandidaturas": 5
       },
@@ -1272,7 +1272,7 @@
     },
     "12": {
       "nombre": "Madrid",
-      "pctEscrutado": 18.01,
+      "pctEscrutado": 21.14,
       "ganador": {
         "siglas": "PP",
         "color": "#0557A1",
@@ -1284,9 +1284,9 @@
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
-          "votos": 295839,
+          "votos": 346999,
           "escanos": 16,
-          "pctVotos": 39.91,
+          "pctVotos": 39.87,
           "color": "#0557A1",
           "lado": 2,
           "escanosAnterior": 16,
@@ -1295,9 +1295,9 @@
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
-          "votos": 194020,
+          "votos": 227761,
           "escanos": 11,
-          "pctVotos": 26.18,
+          "pctVotos": 26.17,
           "color": "#E10819",
           "lado": 1,
           "escanosAnterior": 10,
@@ -1306,7 +1306,7 @@
         {
           "siglas": "Vox",
           "nombre": "VOX",
-          "votos": 118365,
+          "votos": 138942,
           "escanos": 6,
           "pctVotos": 15.97,
           "color": "#02C119",
@@ -1317,9 +1317,9 @@
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
-          "votos": 87671,
+          "votos": 103105,
           "escanos": 5,
-          "pctVotos": 11.83,
+          "pctVotos": 11.85,
           "color": "#FF8258",
           "lado": 1,
           "escanosAnterior": null,
@@ -1328,9 +1328,9 @@
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
-          "votos": 11097,
+          "votos": 13010,
           "escanos": 0,
-          "pctVotos": 1.5,
+          "pctVotos": 1.49,
           "color": "#7E5A41",
           "lado": 2,
           "escanosAnterior": null,
@@ -1339,9 +1339,9 @@
         {
           "siglas": "PODEMOS",
           "nombre": "PODEMOS",
-          "votos": 7266,
+          "votos": 8604,
           "escanos": 0,
-          "pctVotos": 0.98,
+          "pctVotos": 0.99,
           "color": "#6E2585",
           "lado": 1,
           "escanosAnterior": null,
@@ -1349,15 +1349,15 @@
         }
       ],
       "otros": {
-        "votos": 17183,
-        "pctVotos": 2.32,
+        "votos": 20261,
+        "pctVotos": 2.33,
         "numCandidaturas": 8
       },
       "ultimoEscano": null
     },
     "13": {
       "nombre": "Navarra",
-      "pctEscrutado": 48.17,
+      "pctEscrutado": 52.49,
       "ganador": {
         "siglas": "PSOE",
         "color": "#E10819",
@@ -1378,9 +1378,9 @@
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
-          "votos": 61370,
+          "votos": 66961,
           "escanos": 2,
-          "pctVotos": 32.39,
+          "pctVotos": 32.41,
           "color": "#E10819",
           "lado": 1,
           "escanosAnterior": 2,
@@ -1389,9 +1389,9 @@
         {
           "siglas": "UPN-PP",
           "nombre": "PARTIDO POPULAR",
-          "votos": 54958,
+          "votos": 60077,
           "escanos": 2,
-          "pctVotos": 29.01,
+          "pctVotos": 29.08,
           "color": "#0557A1",
           "lado": 2,
           "escanosAnterior": 1,
@@ -1400,9 +1400,9 @@
         {
           "siglas": "EH Bildu",
           "nombre": "EUSKAL HERRIA BILDU",
-          "votos": 41477,
+          "votos": 44874,
           "escanos": 1,
-          "pctVotos": 21.89,
+          "pctVotos": 21.72,
           "color": "#A4CE4E",
           "lado": 1,
           "escanosAnterior": 1,
@@ -1411,9 +1411,9 @@
         {
           "siglas": "Vox",
           "nombre": "VOX",
-          "votos": 15321,
+          "votos": 16853,
           "escanos": 0,
-          "pctVotos": 8.09,
+          "pctVotos": 8.16,
           "color": "#02C119",
           "lado": 2,
           "escanosAnterior": 0,
@@ -1422,9 +1422,9 @@
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
-          "votos": 6528,
+          "votos": 7169,
           "escanos": 0,
-          "pctVotos": 3.45,
+          "pctVotos": 3.47,
           "color": "#FF8258",
           "lado": 1,
           "escanosAnterior": null,
@@ -1433,9 +1433,9 @@
         {
           "siglas": "GBAI",
           "nombre": "GEROA BAI",
-          "votos": 2996,
+          "votos": 3218,
           "escanos": 0,
-          "pctVotos": 1.58,
+          "pctVotos": 1.56,
           "color": "#AA44FF",
           "lado": 1,
           "escanosAnterior": 0,
@@ -1443,7 +1443,7 @@
         }
       ],
       "otros": {
-        "votos": 4113,
+        "votos": 4492,
         "pctVotos": 2.17,
         "numCandidaturas": 7
       },
@@ -1451,7 +1451,7 @@
     },
     "14": {
       "nombre": "País Vasco",
-      "pctEscrutado": 84.55,
+      "pctEscrutado": 85.96,
       "ganador": {
         "siglas": "PSOE",
         "color": "#E10819",
@@ -1463,9 +1463,9 @@
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
-          "votos": 319804,
+          "votos": 325234,
           "escanos": 7,
-          "pctVotos": 27.65,
+          "pctVotos": 27.66,
           "color": "#E10819",
           "lado": 1,
           "escanosAnterior": 5,
@@ -1474,7 +1474,7 @@
         {
           "siglas": "EH Bildu",
           "nombre": "EUSKAL HERRIA BILDU",
-          "votos": 360455,
+          "votos": 366502,
           "escanos": 6,
           "pctVotos": 31.17,
           "color": "#A4CE4E",
@@ -1485,9 +1485,9 @@
         {
           "siglas": "EAJ-PNV",
           "nombre": "EUZKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO",
-          "votos": 217768,
+          "votos": 221131,
           "escanos": 3,
-          "pctVotos": 18.83,
+          "pctVotos": 18.81,
           "color": "#00843D",
           "lado": 2,
           "escanosAnterior": 5,
@@ -1496,9 +1496,9 @@
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
-          "votos": 163770,
+          "votos": 166581,
           "escanos": 2,
-          "pctVotos": 14.16,
+          "pctVotos": 14.17,
           "color": "#0557A1",
           "lado": 2,
           "escanosAnterior": 2,
@@ -1507,7 +1507,7 @@
         {
           "siglas": "Vox",
           "nombre": "VOX",
-          "votos": 39886,
+          "votos": 40602,
           "escanos": 0,
           "pctVotos": 3.45,
           "color": "#02C119",
@@ -1518,7 +1518,7 @@
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
-          "votos": 28570,
+          "votos": 29042,
           "escanos": 0,
           "pctVotos": 2.47,
           "color": "#FF8258",
@@ -1528,7 +1528,7 @@
         }
       ],
       "otros": {
-        "votos": 16501,
+        "votos": 16818,
         "pctVotos": 1.43,
         "numCandidaturas": 8
       },
@@ -1536,7 +1536,7 @@
     },
     "15": {
       "nombre": "Murcia",
-      "pctEscrutado": 46.2,
+      "pctEscrutado": 50.26,
       "ganador": {
         "siglas": "PP",
         "color": "#0557A1",
@@ -1548,9 +1548,9 @@
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
-          "votos": 160299,
+          "votos": 175002,
           "escanos": 4,
-          "pctVotos": 40.04,
+          "pctVotos": 40.14,
           "color": "#0557A1",
           "lado": 2,
           "escanosAnterior": 4,
@@ -1559,9 +1559,9 @@
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
-          "votos": 106881,
+          "votos": 115856,
           "escanos": 3,
-          "pctVotos": 26.7,
+          "pctVotos": 26.58,
           "color": "#E10819",
           "lado": 1,
           "escanosAnterior": 3,
@@ -1570,9 +1570,9 @@
         {
           "siglas": "Vox",
           "nombre": "VOX",
-          "votos": 100657,
+          "votos": 109632,
           "escanos": 3,
-          "pctVotos": 25.14,
+          "pctVotos": 25.15,
           "color": "#02C119",
           "lado": 2,
           "escanosAnterior": 2,
@@ -1581,9 +1581,9 @@
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
-          "votos": 14136,
+          "votos": 15457,
           "escanos": 0,
-          "pctVotos": 3.53,
+          "pctVotos": 3.55,
           "color": "#FF8258",
           "lado": 1,
           "escanosAnterior": null,
@@ -1592,9 +1592,9 @@
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
-          "votos": 8569,
+          "votos": 9301,
           "escanos": 0,
-          "pctVotos": 2.14,
+          "pctVotos": 2.13,
           "color": "#7E5A41",
           "lado": 2,
           "escanosAnterior": null,
@@ -1603,7 +1603,7 @@
         {
           "siglas": "ESCAÑOS EN BLANCO",
           "nombre": "ESCAÑOS EN BLANCO PARA DEJAR ESCAÑOS VACÍOS",
-          "votos": 1714,
+          "votos": 1871,
           "escanos": 0,
           "pctVotos": 0.43,
           "color": "#9AA0A6",
@@ -1613,15 +1613,15 @@
         }
       ],
       "otros": {
-        "votos": 3728,
-        "pctVotos": 0.93,
+        "votos": 4027,
+        "pctVotos": 0.92,
         "numCandidaturas": 4
       },
       "ultimoEscano": null
     },
     "16": {
       "nombre": "La Rioja",
-      "pctEscrutado": 71.99,
+      "pctEscrutado": 77.18,
       "ganador": {
         "siglas": "PP",
         "color": "#0557A1",
@@ -1642,9 +1642,9 @@
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
-          "votos": 54560,
+          "votos": 58519,
           "escanos": 2,
-          "pctVotos": 39.32,
+          "pctVotos": 39.37,
           "color": "#0557A1",
           "lado": 2,
           "escanosAnterior": 2,
@@ -1653,9 +1653,9 @@
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
-          "votos": 51184,
+          "votos": 54617,
           "escanos": 2,
-          "pctVotos": 36.89,
+          "pctVotos": 36.74,
           "color": "#E10819",
           "lado": 1,
           "escanosAnterior": 2,
@@ -1664,9 +1664,9 @@
         {
           "siglas": "Vox",
           "nombre": "VOX",
-          "votos": 24289,
+          "votos": 26196,
           "escanos": 0,
-          "pctVotos": 17.5,
+          "pctVotos": 17.62,
           "color": "#02C119",
           "lado": 2,
           "escanosAnterior": 0,
@@ -1675,9 +1675,9 @@
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
-          "votos": 3168,
+          "votos": 3380,
           "escanos": 0,
-          "pctVotos": 2.28,
+          "pctVotos": 2.27,
           "color": "#FF8258",
           "lado": 1,
           "escanosAnterior": null,
@@ -1686,9 +1686,9 @@
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
-          "votos": 1371,
+          "votos": 1459,
           "escanos": 0,
-          "pctVotos": 0.99,
+          "pctVotos": 0.98,
           "color": "#7E5A41",
           "lado": 2,
           "escanosAnterior": null,
@@ -1697,7 +1697,7 @@
         {
           "siglas": "ESCAÑOS EN BLANCO",
           "nombre": "ESCAÑOS EN BLANCO PARA DEJAR ESCAÑOS VACIOS",
-          "votos": 637,
+          "votos": 688,
           "escanos": 0,
           "pctVotos": 0.46,
           "color": "#9AA0A6",
@@ -1707,15 +1707,15 @@
         }
       ],
       "otros": {
-        "votos": 1480,
-        "pctVotos": 1.07,
+        "votos": 1582,
+        "pctVotos": 1.06,
         "numCandidaturas": 4
       },
       "ultimoEscano": null
     },
     "17": {
       "nombre": "Comunitat Valenciana",
-      "pctEscrutado": 46.98,
+      "pctEscrutado": 51.28,
       "ganador": {
         "siglas": "PP",
         "color": "#0557A1",
@@ -1727,9 +1727,9 @@
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
-          "votos": 473064,
+          "votos": 516799,
           "escanos": 13,
-          "pctVotos": 33.92,
+          "pctVotos": 33.94,
           "color": "#0557A1",
           "lado": 2,
           "escanosAnterior": 13,
@@ -1738,9 +1738,9 @@
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
-          "votos": 389773,
+          "votos": 425521,
           "escanos": 11,
-          "pctVotos": 27.94,
+          "pctVotos": 27.95,
           "color": "#E10819",
           "lado": 1,
           "escanosAnterior": 11,
@@ -1749,9 +1749,9 @@
         {
           "siglas": "Vox",
           "nombre": "VOX",
-          "votos": 278213,
+          "votos": 303358,
           "escanos": 6,
-          "pctVotos": 19.95,
+          "pctVotos": 19.92,
           "color": "#02C119",
           "lado": 2,
           "escanosAnterior": 5,
@@ -1760,9 +1760,9 @@
         {
           "siglas": "Compromís (+3)",
           "nombre": "COMPROMÍS, EUPV, PODEM, ERPV",
-          "votos": 183514,
+          "votos": 200197,
           "escanos": 3,
-          "pctVotos": 13.16,
+          "pctVotos": 13.15,
           "color": "#F3581F",
           "lado": 1,
           "escanosAnterior": null,
@@ -1771,9 +1771,9 @@
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
-          "votos": 29380,
+          "votos": 32025,
           "escanos": 0,
-          "pctVotos": 2.11,
+          "pctVotos": 2.1,
           "color": "#7E5A41",
           "lado": 2,
           "escanosAnterior": null,
@@ -1782,7 +1782,7 @@
         {
           "siglas": "PACMA",
           "nombre": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
-          "votos": 8426,
+          "votos": 9202,
           "escanos": 0,
           "pctVotos": 0.6,
           "color": "#9AA0A6",
@@ -1792,7 +1792,7 @@
         }
       ],
       "otros": {
-        "votos": 14501,
+        "votos": 15827,
         "pctVotos": 1.04,
         "numCandidaturas": 8
       },
@@ -1800,7 +1800,7 @@
     },
     "18": {
       "nombre": "Ceuta",
-      "pctEscrutado": 21.2,
+      "pctEscrutado": 25.67,
       "ganador": {
         "siglas": "PP",
         "color": "#0557A1",
@@ -1812,9 +1812,9 @@
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
-          "votos": 4898,
+          "votos": 5657,
           "escanos": 1,
-          "pctVotos": 49.68,
+          "pctVotos": 47.78,
           "color": "#0557A1",
           "lado": 2,
           "escanosAnterior": 1,
@@ -1823,9 +1823,9 @@
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
-          "votos": 2886,
+          "votos": 3881,
           "escanos": 0,
-          "pctVotos": 29.27,
+          "pctVotos": 32.78,
           "color": "#E10819",
           "lado": 1,
           "escanosAnterior": 0,
@@ -1834,9 +1834,9 @@
         {
           "siglas": "Vox",
           "nombre": "VOX",
-          "votos": 1808,
+          "votos": 1994,
           "escanos": 0,
-          "pctVotos": 18.34,
+          "pctVotos": 16.84,
           "color": "#02C119",
           "lado": 2,
           "escanosAnterior": 0,
@@ -1845,9 +1845,9 @@
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
-          "votos": 73,
+          "votos": 80,
           "escanos": 0,
-          "pctVotos": 0.74,
+          "pctVotos": 0.68,
           "color": "#7E5A41",
           "lado": 2,
           "escanosAnterior": null,
@@ -1856,7 +1856,7 @@
         {
           "siglas": "PODEMOS",
           "nombre": "PODEMOS",
-          "votos": 46,
+          "votos": 56,
           "escanos": 0,
           "pctVotos": 0.47,
           "color": "#6E2585",
@@ -1867,9 +1867,9 @@
         {
           "siglas": "FRENTE OBRERO",
           "nombre": "FRENTE OBRERO",
-          "votos": 36,
+          "votos": 47,
           "escanos": 0,
-          "pctVotos": 0.37,
+          "pctVotos": 0.4,
           "color": "#9AA0A6",
           "lado": 2,
           "escanosAnterior": null,
@@ -1885,7 +1885,7 @@
     },
     "19": {
       "nombre": "Melilla",
-      "pctEscrutado": 9.29,
+      "pctEscrutado": 11.7,
       "ganador": {
         "siglas": "PSOE",
         "color": "#E10819",
@@ -1897,9 +1897,9 @@
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
-          "votos": 2269,
+          "votos": 2779,
           "escanos": 1,
-          "pctVotos": 66.0,
+          "pctVotos": 62.86,
           "color": "#E10819",
           "lado": 1,
           "escanosAnterior": 0,
@@ -1908,9 +1908,9 @@
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
-          "votos": 879,
+          "votos": 1226,
           "escanos": 0,
-          "pctVotos": 25.57,
+          "pctVotos": 27.73,
           "color": "#0557A1",
           "lado": 2,
           "escanosAnterior": 1,
@@ -1919,9 +1919,9 @@
         {
           "siglas": "Vox",
           "nombre": "VOX",
-          "votos": 237,
+          "votos": 335,
           "escanos": 0,
-          "pctVotos": 6.89,
+          "pctVotos": 7.58,
           "color": "#02C119",
           "lado": 2,
           "escanosAnterior": 0,
@@ -1930,9 +1930,9 @@
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
-          "votos": 19,
+          "votos": 36,
           "escanos": 0,
-          "pctVotos": 0.55,
+          "pctVotos": 0.81,
           "color": "#7E5A41",
           "lado": 2,
           "escanosAnterior": null,
@@ -1941,9 +1941,9 @@
         {
           "siglas": "FO",
           "nombre": "FRENTE OBRERO",
-          "votos": 4,
+          "votos": 7,
           "escanos": 0,
-          "pctVotos": 0.12,
+          "pctVotos": 0.16,
           "color": "#9AA0A6",
           "lado": 2,
           "escanosAnterior": null,
@@ -1961,7 +1961,7 @@
   "provincias": {
     "01": {
       "nombre": "Araba/Álava",
-      "pctEscrutado": 78.86,
+      "pctEscrutado": 81.98,
       "ganador": {
         "siglas": "PSOE",
         "color": "#E10819",
@@ -1973,9 +1973,9 @@
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
-          "votos": 47730,
+          "votos": 49508,
           "escanos": 2,
-          "pctVotos": 29.65,
+          "pctVotos": 29.57,
           "color": "#E10819",
           "lado": 1,
           "escanosAnterior": 1,
@@ -1984,9 +1984,9 @@
         {
           "siglas": "EH Bildu",
           "nombre": "EUSKAL HERRIA BILDU",
-          "votos": 42155,
+          "votos": 43874,
           "escanos": 1,
-          "pctVotos": 26.19,
+          "pctVotos": 26.21,
           "color": "#A4CE4E",
           "lado": 1,
           "escanosAnterior": 1,
@@ -1995,9 +1995,9 @@
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
-          "votos": 32771,
+          "votos": 34005,
           "escanos": 1,
-          "pctVotos": 20.36,
+          "pctVotos": 20.31,
           "color": "#0557A1",
           "lado": 2,
           "escanosAnterior": 1,
@@ -2006,9 +2006,9 @@
         {
           "siglas": "EAJ-PNV",
           "nombre": "EUZKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO",
-          "votos": 20976,
+          "votos": 21964,
           "escanos": 0,
-          "pctVotos": 13.03,
+          "pctVotos": 13.12,
           "color": "#00843D",
           "lado": 2,
           "escanosAnterior": 1,
@@ -2017,7 +2017,7 @@
         {
           "siglas": "Vox",
           "nombre": "VOX",
-          "votos": 8292,
+          "votos": 8613,
           "escanos": 0,
           "pctVotos": 5.15,
           "color": "#02C119",
@@ -2028,7 +2028,7 @@
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
-          "votos": 3973,
+          "votos": 4142,
           "escanos": 0,
           "pctVotos": 2.47,
           "color": "#FF8258",
@@ -2038,7 +2038,7 @@
         }
       ],
       "otros": {
-        "votos": 3670,
+        "votos": 3822,
         "pctVotos": 2.28,
         "numCandidaturas": 8
       },
@@ -2051,13 +2051,13 @@
           "siglas": "EAJ-PNV",
           "color": "#00843D"
         },
-        "votosFaltantes": 2890,
-        "censoSinEscrutar": 54314
+        "votosFaltantes": 2791,
+        "censoSinEscrutar": 46290
       }
     },
     "02": {
       "nombre": "Albacete",
-      "pctEscrutado": 69.3,
+      "pctEscrutado": 72.97,
       "ganador": {
         "siglas": "PP",
         "color": "#0557A1",
@@ -2069,9 +2069,9 @@
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
-          "votos": 68176,
+          "votos": 71633,
           "escanos": 2,
-          "pctVotos": 40.66,
+          "pctVotos": 40.57,
           "color": "#0557A1",
           "lado": 2,
           "escanosAnterior": 2,
@@ -2080,9 +2080,9 @@
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
-          "votos": 54265,
+          "votos": 57165,
           "escanos": 1,
-          "pctVotos": 32.36,
+          "pctVotos": 32.38,
           "color": "#E10819",
           "lado": 1,
           "escanosAnterior": 2,
@@ -2091,9 +2091,9 @@
         {
           "siglas": "Vox",
           "nombre": "VOX",
-          "votos": 34521,
+          "votos": 36364,
           "escanos": 1,
-          "pctVotos": 20.59,
+          "pctVotos": 20.6,
           "color": "#02C119",
           "lado": 2,
           "escanosAnterior": 0,
@@ -2102,9 +2102,9 @@
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
-          "votos": 3993,
+          "votos": 4264,
           "escanos": 0,
-          "pctVotos": 2.38,
+          "pctVotos": 2.42,
           "color": "#FF8258",
           "lado": 1,
           "escanosAnterior": null,
@@ -2113,9 +2113,9 @@
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
-          "votos": 2177,
+          "votos": 2316,
           "escanos": 0,
-          "pctVotos": 1.3,
+          "pctVotos": 1.31,
           "color": "#7E5A41",
           "lado": 2,
           "escanosAnterior": null,
@@ -2124,7 +2124,7 @@
         {
           "siglas": "PACMA",
           "nombre": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
-          "votos": 689,
+          "votos": 727,
           "escanos": 0,
           "pctVotos": 0.41,
           "color": "#9AA0A6",
@@ -2134,7 +2134,7 @@
         }
       ],
       "otros": {
-        "votos": 1183,
+        "votos": 1257,
         "pctVotos": 0.71,
         "numCandidaturas": 3
       },
@@ -2147,13 +2147,13 @@
           "siglas": "PSOE",
           "color": "#E10819"
         },
-        "votosFaltantes": 13912,
-        "censoSinEscrutar": 91941
+        "votosFaltantes": 14469,
+        "censoSinEscrutar": 80970
       }
     },
     "03": {
       "nombre": "Alacant/Alicante",
-      "pctEscrutado": 44.2,
+      "pctEscrutado": 49.29,
       "ganador": {
         "siglas": "PP",
         "color": "#0557A1",
@@ -2165,9 +2165,9 @@
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
-          "votos": 160548,
+          "votos": 179520,
           "escanos": 5,
-          "pctVotos": 35.65,
+          "pctVotos": 35.74,
           "color": "#0557A1",
           "lado": 2,
           "escanosAnterior": 5,
@@ -2176,9 +2176,9 @@
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
-          "votos": 129079,
+          "votos": 143717,
           "escanos": 4,
-          "pctVotos": 28.67,
+          "pctVotos": 28.61,
           "color": "#E10819",
           "lado": 1,
           "escanosAnterior": 4,
@@ -2187,9 +2187,9 @@
         {
           "siglas": "Vox",
           "nombre": "VOX",
-          "votos": 92625,
+          "votos": 103373,
           "escanos": 2,
-          "pctVotos": 20.57,
+          "pctVotos": 20.58,
           "color": "#02C119",
           "lado": 2,
           "escanosAnterior": 2,
@@ -2198,9 +2198,9 @@
         {
           "siglas": "Compromís (+3)",
           "nombre": "COMPROMÍS, EUPV, PODEM, ERPV",
-          "votos": 45460,
+          "votos": 50551,
           "escanos": 1,
-          "pctVotos": 10.1,
+          "pctVotos": 10.06,
           "color": "#F3581F",
           "lado": 1,
           "escanosAnterior": null,
@@ -2209,9 +2209,9 @@
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
-          "votos": 10077,
+          "votos": 11222,
           "escanos": 0,
-          "pctVotos": 2.24,
+          "pctVotos": 2.23,
           "color": "#7E5A41",
           "lado": 2,
           "escanosAnterior": null,
@@ -2220,7 +2220,7 @@
         {
           "siglas": "PACMA",
           "nombre": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
-          "votos": 2975,
+          "votos": 3302,
           "escanos": 0,
           "pctVotos": 0.66,
           "color": "#9AA0A6",
@@ -2230,8 +2230,8 @@
         }
       ],
       "otros": {
-        "votos": 4048,
-        "pctVotos": 0.9,
+        "votos": 4554,
+        "pctVotos": 0.91,
         "numCandidaturas": 3
       },
       "ultimoEscano": {
@@ -2243,13 +2243,13 @@
           "siglas": "Vox",
           "color": "#02C119"
         },
-        "votosFaltantes": 3704,
-        "censoSinEscrutar": 727276
+        "votosFaltantes": 4340,
+        "censoSinEscrutar": 660987
       }
     },
     "04": {
       "nombre": "Almería",
-      "pctEscrutado": 45.51,
+      "pctEscrutado": 49.82,
       "ganador": {
         "siglas": "PP",
         "color": "#0557A1",
@@ -2261,9 +2261,9 @@
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
-          "votos": 66612,
+          "votos": 73066,
           "escanos": 3,
-          "pctVotos": 39.1,
+          "pctVotos": 39.14,
           "color": "#0557A1",
           "lado": 2,
           "escanosAnterior": 3,
@@ -2272,9 +2272,9 @@
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
-          "votos": 48255,
+          "votos": 52657,
           "escanos": 2,
-          "pctVotos": 28.32,
+          "pctVotos": 28.21,
           "color": "#E10819",
           "lado": 1,
           "escanosAnterior": 2,
@@ -2283,9 +2283,9 @@
         {
           "siglas": "Vox",
           "nombre": "VOX",
-          "votos": 43434,
+          "votos": 47615,
           "escanos": 1,
-          "pctVotos": 25.49,
+          "pctVotos": 25.51,
           "color": "#02C119",
           "lado": 2,
           "escanosAnterior": 1,
@@ -2294,9 +2294,9 @@
         {
           "siglas": "ADELANTE ANDALUCÍA",
           "nombre": "Adelante Andalucía",
-          "votos": 3469,
+          "votos": 3825,
           "escanos": 0,
-          "pctVotos": 2.04,
+          "pctVotos": 2.05,
           "color": "#24C87E",
           "lado": 1,
           "escanosAnterior": null,
@@ -2305,9 +2305,9 @@
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
-          "votos": 3405,
+          "votos": 3754,
           "escanos": 0,
-          "pctVotos": 2.0,
+          "pctVotos": 2.01,
           "color": "#7E5A41",
           "lado": 2,
           "escanosAnterior": null,
@@ -2316,9 +2316,9 @@
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
-          "votos": 2174,
+          "votos": 2413,
           "escanos": 0,
-          "pctVotos": 1.28,
+          "pctVotos": 1.29,
           "color": "#FF8258",
           "lado": 1,
           "escanosAnterior": null,
@@ -2326,8 +2326,8 @@
         }
       ],
       "otros": {
-        "votos": 1610,
-        "pctVotos": 0.94,
+        "votos": 1775,
+        "pctVotos": 0.95,
         "numCandidaturas": 6
       },
       "ultimoEscano": {
@@ -2339,13 +2339,13 @@
           "siglas": "Vox",
           "color": "#02C119"
         },
-        "votosFaltantes": 975,
-        "censoSinEscrutar": 265778
+        "votosFaltantes": 1096,
+        "censoSinEscrutar": 244767
       }
     },
     "05": {
       "nombre": "Ávila",
-      "pctEscrutado": 49.34,
+      "pctEscrutado": 52.6,
       "ganador": {
         "siglas": "PP",
         "color": "#0557A1",
@@ -2357,9 +2357,9 @@
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
-          "votos": 24160,
+          "votos": 25639,
           "escanos": 2,
-          "pctVotos": 47.43,
+          "pctVotos": 47.21,
           "color": "#0557A1",
           "lado": 2,
           "escanosAnterior": 2,
@@ -2368,7 +2368,7 @@
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
-          "votos": 14310,
+          "votos": 15258,
           "escanos": 1,
           "pctVotos": 28.09,
           "color": "#E10819",
@@ -2379,9 +2379,9 @@
         {
           "siglas": "Vox",
           "nombre": "VOX",
-          "votos": 9750,
+          "votos": 10477,
           "escanos": 0,
-          "pctVotos": 19.14,
+          "pctVotos": 19.29,
           "color": "#02C119",
           "lado": 2,
           "escanosAnterior": 0,
@@ -2390,9 +2390,9 @@
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
-          "votos": 856,
+          "votos": 917,
           "escanos": 0,
-          "pctVotos": 1.68,
+          "pctVotos": 1.69,
           "color": "#FF8258",
           "lado": 1,
           "escanosAnterior": null,
@@ -2401,9 +2401,9 @@
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
-          "votos": 527,
+          "votos": 583,
           "escanos": 0,
-          "pctVotos": 1.03,
+          "pctVotos": 1.07,
           "color": "#7E5A41",
           "lado": 2,
           "escanosAnterior": null,
@@ -2412,7 +2412,7 @@
         {
           "siglas": "PODEMOS",
           "nombre": "PODEMOS",
-          "votos": 193,
+          "votos": 209,
           "escanos": 0,
           "pctVotos": 0.38,
           "color": "#6E2585",
@@ -2422,8 +2422,8 @@
         }
       ],
       "otros": {
-        "votos": 398,
-        "pctVotos": 0.78,
+        "votos": 420,
+        "pctVotos": 0.77,
         "numCandidaturas": 4
       },
       "ultimoEscano": {
@@ -2435,13 +2435,13 @@
           "siglas": "Vox",
           "color": "#02C119"
         },
-        "votosFaltantes": 2331,
-        "censoSinEscrutar": 64340
+        "votosFaltantes": 2343,
+        "censoSinEscrutar": 60192
       }
     },
     "06": {
       "nombre": "Badajoz",
-      "pctEscrutado": 58.26,
+      "pctEscrutado": 61.59,
       "ganador": {
         "siglas": "PP",
         "color": "#0557A1",
@@ -2462,7 +2462,7 @@
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
-          "votos": 94556,
+          "votos": 99968,
           "escanos": 2,
           "pctVotos": 38.66,
           "color": "#0557A1",
@@ -2473,9 +2473,9 @@
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
-          "votos": 92741,
+          "votos": 97982,
           "escanos": 2,
-          "pctVotos": 37.92,
+          "pctVotos": 37.89,
           "color": "#E10819",
           "lado": 1,
           "escanosAnterior": 2,
@@ -2484,9 +2484,9 @@
         {
           "siglas": "Vox",
           "nombre": "VOX",
-          "votos": 41643,
+          "votos": 44100,
           "escanos": 1,
-          "pctVotos": 17.03,
+          "pctVotos": 17.05,
           "color": "#02C119",
           "lado": 2,
           "escanosAnterior": 1,
@@ -2495,9 +2495,9 @@
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
-          "votos": 5195,
+          "votos": 5509,
           "escanos": 0,
-          "pctVotos": 2.12,
+          "pctVotos": 2.13,
           "color": "#FF8258",
           "lado": 1,
           "escanosAnterior": null,
@@ -2506,7 +2506,7 @@
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
-          "votos": 3673,
+          "votos": 3874,
           "escanos": 0,
           "pctVotos": 1.5,
           "color": "#7E5A41",
@@ -2517,7 +2517,7 @@
         {
           "siglas": "NEX",
           "nombre": "NUEVO EXTREMEÑISMO - ADELANTE EXTREMADURA",
-          "votos": 1493,
+          "votos": 1577,
           "escanos": 0,
           "pctVotos": 0.61,
           "color": "#9AA0A6",
@@ -2527,8 +2527,8 @@
         }
       ],
       "otros": {
-        "votos": 1814,
-        "pctVotos": 0.74,
+        "votos": 1932,
+        "pctVotos": 0.75,
         "numCandidaturas": 3
       },
       "ultimoEscano": {
@@ -2540,13 +2540,13 @@
           "siglas": "PP",
           "color": "#0557A1"
         },
-        "votosFaltantes": 30374,
-        "censoSinEscrutar": 224918
+        "votosFaltantes": 32333,
+        "censoSinEscrutar": 206986
       }
     },
     "07": {
       "nombre": "Illes Balears",
-      "pctEscrutado": 35.61,
+      "pctEscrutado": 39.56,
       "ganador": {
         "siglas": "PP",
         "color": "#0557A1",
@@ -2558,9 +2558,9 @@
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
-          "votos": 72741,
+          "votos": 80997,
           "escanos": 3,
-          "pctVotos": 34.17,
+          "pctVotos": 34.27,
           "color": "#0557A1",
           "lado": 2,
           "escanosAnterior": 3,
@@ -2569,9 +2569,9 @@
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
-          "votos": 57758,
+          "votos": 63942,
           "escanos": 2,
-          "pctVotos": 27.13,
+          "pctVotos": 27.05,
           "color": "#E10819",
           "lado": 1,
           "escanosAnterior": 3,
@@ -2580,9 +2580,9 @@
         {
           "siglas": "Vox",
           "nombre": "VOX",
-          "votos": 44559,
+          "votos": 49628,
           "escanos": 2,
-          "pctVotos": 20.93,
+          "pctVotos": 21.0,
           "color": "#02C119",
           "lado": 2,
           "escanosAnterior": 1,
@@ -2591,9 +2591,9 @@
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
-          "votos": 26985,
+          "votos": 29711,
           "escanos": 1,
-          "pctVotos": 12.68,
+          "pctVotos": 12.57,
           "color": "#FF8258",
           "lado": 1,
           "escanosAnterior": null,
@@ -2602,9 +2602,9 @@
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
-          "votos": 5951,
+          "votos": 6659,
           "escanos": 0,
-          "pctVotos": 2.8,
+          "pctVotos": 2.82,
           "color": "#7E5A41",
           "lado": 2,
           "escanosAnterior": null,
@@ -2613,7 +2613,7 @@
         {
           "siglas": "FO",
           "nombre": "FRENTE OBRERO",
-          "votos": 1125,
+          "votos": 1241,
           "escanos": 0,
           "pctVotos": 0.53,
           "color": "#9AA0A6",
@@ -2623,8 +2623,8 @@
         }
       ],
       "otros": {
-        "votos": 501,
-        "pctVotos": 0.24,
+        "votos": 553,
+        "pctVotos": 0.23,
         "numCandidaturas": 1
       },
       "ultimoEscano": {
@@ -2636,13 +2636,13 @@
           "siglas": "PSOE",
           "color": "#E10819"
         },
-        "votosFaltantes": 9081,
-        "censoSinEscrutar": 533442
+        "votosFaltantes": 10501,
+        "censoSinEscrutar": 500706
       }
     },
     "08": {
       "nombre": "Barcelona",
-      "pctEscrutado": 42.13,
+      "pctEscrutado": 46.06,
       "ganador": {
         "siglas": "PSOE",
         "color": "#E10819",
@@ -2654,9 +2654,9 @@
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
-          "votos": 402626,
+          "votos": 439987,
           "escanos": 10,
-          "pctVotos": 29.91,
+          "pctVotos": 29.87,
           "color": "#E10819",
           "lado": 1,
           "escanosAnterior": 13,
@@ -2665,9 +2665,9 @@
         {
           "siglas": "ERC",
           "nombre": "ESQUERRA REPUBLICANA DE CATALUNYA",
-          "votos": 259238,
+          "votos": 284134,
           "escanos": 7,
-          "pctVotos": 19.26,
+          "pctVotos": 19.29,
           "color": "#FFB400",
           "lado": 1,
           "escanosAnterior": 4,
@@ -2676,9 +2676,9 @@
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
-          "votos": 230458,
+          "votos": 252054,
           "escanos": 6,
-          "pctVotos": 17.12,
+          "pctVotos": 17.11,
           "color": "#0557A1",
           "lado": 2,
           "escanosAnterior": 5,
@@ -2687,7 +2687,7 @@
         {
           "siglas": "Vox",
           "nombre": "VOX",
-          "votos": 137115,
+          "votos": 149942,
           "escanos": 3,
           "pctVotos": 10.18,
           "color": "#02C119",
@@ -2698,9 +2698,9 @@
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
-          "votos": 130598,
+          "votos": 143131,
           "escanos": 3,
-          "pctVotos": 9.7,
+          "pctVotos": 9.72,
           "color": "#FF8258",
           "lado": 1,
           "escanosAnterior": null,
@@ -2709,7 +2709,7 @@
         {
           "siglas": "JxCAT - JUNTS",
           "nombre": "JUNTS PER CATALUNYA - JUNTS",
-          "votos": 118970,
+          "votos": 130159,
           "escanos": 3,
           "pctVotos": 8.84,
           "color": "#0B8457",
@@ -2719,8 +2719,8 @@
         }
       ],
       "otros": {
-        "votos": 50988,
-        "pctVotos": 3.79,
+        "votos": 55630,
+        "pctVotos": 3.78,
         "numCandidaturas": 5
       },
       "ultimoEscano": {
@@ -2732,13 +2732,13 @@
           "siglas": "PSOE",
           "color": "#E10819"
         },
-        "votosFaltantes": 4749,
-        "censoSinEscrutar": 2391195
+        "votosFaltantes": 6510,
+        "censoSinEscrutar": 2229121
       }
     },
     "09": {
       "nombre": "Burgos",
-      "pctEscrutado": 70.8,
+      "pctEscrutado": 73.44,
       "ganador": {
         "siglas": "PP",
         "color": "#0557A1",
@@ -2759,9 +2759,9 @@
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
-          "votos": 63144,
+          "votos": 65577,
           "escanos": 2,
-          "pctVotos": 40.45,
+          "pctVotos": 40.47,
           "color": "#0557A1",
           "lado": 2,
           "escanosAnterior": 2,
@@ -2770,9 +2770,9 @@
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
-          "votos": 54308,
+          "votos": 56500,
           "escanos": 2,
-          "pctVotos": 34.79,
+          "pctVotos": 34.87,
           "color": "#E10819",
           "lado": 1,
           "escanosAnterior": 2,
@@ -2781,9 +2781,9 @@
         {
           "siglas": "Vox",
           "nombre": "VOX",
-          "votos": 26797,
+          "votos": 27667,
           "escanos": 0,
-          "pctVotos": 17.17,
+          "pctVotos": 17.07,
           "color": "#02C119",
           "lado": 2,
           "escanosAnterior": 0,
@@ -2792,9 +2792,9 @@
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
-          "votos": 4484,
+          "votos": 4683,
           "escanos": 0,
-          "pctVotos": 2.87,
+          "pctVotos": 2.89,
           "color": "#FF8258",
           "lado": 1,
           "escanosAnterior": null,
@@ -2803,18 +2803,18 @@
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
-          "votos": 1957,
+          "votos": 2015,
           "escanos": 0,
-          "pctVotos": 1.25,
+          "pctVotos": 1.24,
           "color": "#7E5A41",
           "lado": 2,
           "escanosAnterior": null,
           "pctVotosAnterior": null
         },
         {
-          "siglas": "FO",
-          "nombre": "FRENTE OBRERO",
-          "votos": 725,
+          "siglas": "MUNDO+JUSTO",
+          "nombre": "POR UN MUNDO MAS JUSTO",
+          "votos": 753,
           "escanos": 0,
           "pctVotos": 0.46,
           "color": "#9AA0A6",
@@ -2824,8 +2824,8 @@
         }
       ],
       "otros": {
-        "votos": 1758,
-        "pctVotos": 1.13,
+        "votos": 1819,
+        "pctVotos": 1.12,
         "numCandidaturas": 3
       },
       "ultimoEscano": {
@@ -2837,13 +2837,13 @@
           "siglas": "Vox",
           "color": "#02C119"
         },
-        "votosFaltantes": 358,
-        "censoSinEscrutar": 81235
+        "votosFaltantes": 584,
+        "censoSinEscrutar": 73886
       }
     },
     "10": {
       "nombre": "Cáceres",
-      "pctEscrutado": 44.56,
+      "pctEscrutado": 50.54,
       "ganador": {
         "siglas": "PSOE",
         "color": "#E10819",
@@ -2864,9 +2864,9 @@
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
-          "votos": 42978,
+          "votos": 48520,
           "escanos": 2,
-          "pctVotos": 38.79,
+          "pctVotos": 38.58,
           "color": "#E10819",
           "lado": 1,
           "escanosAnterior": 2,
@@ -2875,9 +2875,9 @@
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
-          "votos": 41427,
+          "votos": 47074,
           "escanos": 2,
-          "pctVotos": 37.39,
+          "pctVotos": 37.43,
           "color": "#0557A1",
           "lado": 2,
           "escanosAnterior": 2,
@@ -2886,9 +2886,9 @@
         {
           "siglas": "Vox",
           "nombre": "VOX",
-          "votos": 19603,
+          "votos": 22354,
           "escanos": 0,
-          "pctVotos": 17.69,
+          "pctVotos": 17.77,
           "color": "#02C119",
           "lado": 2,
           "escanosAnterior": 0,
@@ -2897,9 +2897,9 @@
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
-          "votos": 2154,
+          "votos": 2538,
           "escanos": 0,
-          "pctVotos": 1.94,
+          "pctVotos": 2.02,
           "color": "#FF8258",
           "lado": 1,
           "escanosAnterior": null,
@@ -2908,9 +2908,9 @@
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
-          "votos": 1433,
+          "votos": 1635,
           "escanos": 0,
-          "pctVotos": 1.29,
+          "pctVotos": 1.3,
           "color": "#7E5A41",
           "lado": 2,
           "escanosAnterior": null,
@@ -2919,9 +2919,9 @@
         {
           "siglas": "NEX",
           "nombre": "NUEVO EXTREMEÑISMO - ADELANTE EXTREMADURA",
-          "votos": 804,
+          "votos": 967,
           "escanos": 0,
-          "pctVotos": 0.73,
+          "pctVotos": 0.77,
           "color": "#9AA0A6",
           "lado": 2,
           "escanosAnterior": null,
@@ -2929,8 +2929,8 @@
         }
       ],
       "otros": {
-        "votos": 931,
-        "pctVotos": 0.84,
+        "votos": 1023,
+        "pctVotos": 0.81,
         "numCandidaturas": 3
       },
       "ultimoEscano": {
@@ -2942,13 +2942,13 @@
           "siglas": "Vox",
           "color": "#02C119"
         },
-        "votosFaltantes": 1111,
-        "censoSinEscrutar": 177961
+        "votosFaltantes": 1184,
+        "censoSinEscrutar": 158760
       }
     },
     "11": {
       "nombre": "Cádiz",
-      "pctEscrutado": 42.11,
+      "pctEscrutado": 46.13,
       "ganador": {
         "siglas": "PP",
         "color": "#0557A1",
@@ -2960,9 +2960,9 @@
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
-          "votos": 96116,
+          "votos": 105295,
           "escanos": 3,
-          "pctVotos": 30.54,
+          "pctVotos": 30.57,
           "color": "#0557A1",
           "lado": 2,
           "escanosAnterior": 4,
@@ -2971,9 +2971,9 @@
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
-          "votos": 86023,
+          "votos": 93614,
           "escanos": 2,
-          "pctVotos": 27.33,
+          "pctVotos": 27.18,
           "color": "#E10819",
           "lado": 1,
           "escanosAnterior": 3,
@@ -2982,9 +2982,9 @@
         {
           "siglas": "Vox",
           "nombre": "VOX",
-          "votos": 62159,
+          "votos": 68256,
           "escanos": 2,
-          "pctVotos": 19.75,
+          "pctVotos": 19.81,
           "color": "#02C119",
           "lado": 2,
           "escanosAnterior": 1,
@@ -2993,9 +2993,9 @@
         {
           "siglas": "ADELANTE ANDALUCÍA",
           "nombre": "Adelante Andalucía",
-          "votos": 47961,
+          "votos": 52471,
           "escanos": 1,
-          "pctVotos": 15.24,
+          "pctVotos": 15.23,
           "color": "#24C87E",
           "lado": 1,
           "escanosAnterior": 0,
@@ -3004,9 +3004,9 @@
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
-          "votos": 8919,
+          "votos": 9803,
           "escanos": 0,
-          "pctVotos": 2.83,
+          "pctVotos": 2.85,
           "color": "#7E5A41",
           "lado": 2,
           "escanosAnterior": null,
@@ -3015,9 +3015,9 @@
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
-          "votos": 6607,
+          "votos": 7446,
           "escanos": 0,
-          "pctVotos": 2.1,
+          "pctVotos": 2.16,
           "color": "#FF8258",
           "lado": 1,
           "escanosAnterior": null,
@@ -3025,8 +3025,8 @@
         }
       ],
       "otros": {
-        "votos": 3256,
-        "pctVotos": 1.03,
+        "votos": 3578,
+        "pctVotos": 1.04,
         "numCandidaturas": 5
       },
       "ultimoEscano": {
@@ -3038,13 +3038,13 @@
           "siglas": "PSOE",
           "color": "#E10819"
         },
-        "votosFaltantes": 7216,
-        "censoSinEscrutar": 582901
+        "votosFaltantes": 8771,
+        "censoSinEscrutar": 542484
       }
     },
     "12": {
       "nombre": "Castelló/Castellón",
-      "pctEscrutado": 62.87,
+      "pctEscrutado": 67.17,
       "ganador": {
         "siglas": "PP",
         "color": "#0557A1",
@@ -3065,9 +3065,9 @@
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
-          "votos": 73210,
+          "votos": 78275,
           "escanos": 2,
-          "pctVotos": 33.43,
+          "pctVotos": 33.47,
           "color": "#0557A1",
           "lado": 2,
           "escanosAnterior": 2,
@@ -3076,9 +3076,9 @@
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
-          "votos": 64994,
+          "votos": 69394,
           "escanos": 2,
-          "pctVotos": 29.68,
+          "pctVotos": 29.67,
           "color": "#E10819",
           "lado": 1,
           "escanosAnterior": 2,
@@ -3087,9 +3087,9 @@
         {
           "siglas": "Vox",
           "nombre": "VOX",
-          "votos": 45292,
+          "votos": 48266,
           "escanos": 1,
-          "pctVotos": 20.68,
+          "pctVotos": 20.64,
           "color": "#02C119",
           "lado": 2,
           "escanosAnterior": 1,
@@ -3098,7 +3098,7 @@
         {
           "siglas": "Compromís (+3)",
           "nombre": "COMPROMÍS, EUPV, PODEM, ERPV",
-          "votos": 25055,
+          "votos": 26759,
           "escanos": 0,
           "pctVotos": 11.44,
           "color": "#F3581F",
@@ -3109,9 +3109,9 @@
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
-          "votos": 4669,
+          "votos": 5007,
           "escanos": 0,
-          "pctVotos": 2.13,
+          "pctVotos": 2.14,
           "color": "#7E5A41",
           "lado": 2,
           "escanosAnterior": null,
@@ -3120,7 +3120,7 @@
         {
           "siglas": "PACMA",
           "nombre": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
-          "votos": 1069,
+          "votos": 1147,
           "escanos": 0,
           "pctVotos": 0.49,
           "color": "#9AA0A6",
@@ -3130,8 +3130,8 @@
         }
       ],
       "otros": {
-        "votos": 1781,
-        "pctVotos": 0.81,
+        "votos": 1913,
+        "pctVotos": 0.82,
         "numCandidaturas": 4
       },
       "ultimoEscano": {
@@ -3143,13 +3143,13 @@
           "siglas": "Compromís (+3)",
           "color": "#F3581F"
         },
-        "votosFaltantes": 7443,
-        "censoSinEscrutar": 161492
+        "votosFaltantes": 7939,
+        "censoSinEscrutar": 142807
       }
     },
     "13": {
       "nombre": "Ciudad Real",
-      "pctEscrutado": 70.71,
+      "pctEscrutado": 73.52,
       "ganador": {
         "siglas": "PP",
         "color": "#0557A1",
@@ -3170,9 +3170,9 @@
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
-          "votos": 91616,
+          "votos": 95233,
           "escanos": 2,
-          "pctVotos": 42.35,
+          "pctVotos": 42.32,
           "color": "#0557A1",
           "lado": 2,
           "escanosAnterior": 2,
@@ -3181,9 +3181,9 @@
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
-          "votos": 71892,
+          "votos": 74801,
           "escanos": 2,
-          "pctVotos": 33.23,
+          "pctVotos": 33.24,
           "color": "#E10819",
           "lado": 1,
           "escanosAnterior": 2,
@@ -3192,9 +3192,9 @@
         {
           "siglas": "Vox",
           "nombre": "VOX",
-          "votos": 42659,
+          "votos": 44445,
           "escanos": 1,
-          "pctVotos": 19.72,
+          "pctVotos": 19.75,
           "color": "#02C119",
           "lado": 2,
           "escanosAnterior": 1,
@@ -3203,9 +3203,9 @@
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
-          "votos": 4928,
+          "votos": 5092,
           "escanos": 0,
-          "pctVotos": 2.28,
+          "pctVotos": 2.26,
           "color": "#FF8258",
           "lado": 1,
           "escanosAnterior": null,
@@ -3214,7 +3214,7 @@
         {
           "siglas": "FO",
           "nombre": "FRENTE OBRERO",
-          "votos": 933,
+          "votos": 967,
           "escanos": 0,
           "pctVotos": 0.43,
           "color": "#9AA0A6",
@@ -3225,7 +3225,7 @@
         {
           "siglas": "PODEMOS",
           "nombre": "PODEMOS",
-          "votos": 670,
+          "votos": 692,
           "escanos": 0,
           "pctVotos": 0.31,
           "color": "#6E2585",
@@ -3248,13 +3248,13 @@
           "siglas": "PP",
           "color": "#0557A1"
         },
-        "votosFaltantes": 16223,
-        "censoSinEscrutar": 112920
+        "votosFaltantes": 16969,
+        "censoSinEscrutar": 102074
       }
     },
     "14": {
       "nombre": "Córdoba",
-      "pctEscrutado": 47.08,
+      "pctEscrutado": 51.21,
       "ganador": {
         "siglas": "PP",
         "color": "#0557A1",
@@ -3266,9 +3266,9 @@
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
-          "votos": 82354,
+          "votos": 90475,
           "escanos": 3,
-          "pctVotos": 35.31,
+          "pctVotos": 35.61,
           "color": "#0557A1",
           "lado": 2,
           "escanosAnterior": 2,
@@ -3277,9 +3277,9 @@
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
-          "votos": 67082,
+          "votos": 72784,
           "escanos": 2,
-          "pctVotos": 28.76,
+          "pctVotos": 28.65,
           "color": "#E10819",
           "lado": 1,
           "escanosAnterior": 2,
@@ -3288,9 +3288,9 @@
         {
           "siglas": "Vox",
           "nombre": "VOX",
-          "votos": 42597,
+          "votos": 46201,
           "escanos": 1,
-          "pctVotos": 18.26,
+          "pctVotos": 18.19,
           "color": "#02C119",
           "lado": 2,
           "escanosAnterior": 1,
@@ -3299,9 +3299,9 @@
         {
           "siglas": "ADELANTE ANDALUCÍA",
           "nombre": "Adelante Andalucía",
-          "votos": 22574,
+          "votos": 24433,
           "escanos": 0,
-          "pctVotos": 9.68,
+          "pctVotos": 9.62,
           "color": "#24C87E",
           "lado": 1,
           "escanosAnterior": null,
@@ -3310,9 +3310,9 @@
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
-          "votos": 8101,
+          "votos": 8753,
           "escanos": 0,
-          "pctVotos": 3.47,
+          "pctVotos": 3.45,
           "color": "#FF8258",
           "lado": 1,
           "escanosAnterior": null,
@@ -3321,9 +3321,9 @@
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
-          "votos": 5178,
+          "votos": 5573,
           "escanos": 0,
-          "pctVotos": 2.22,
+          "pctVotos": 2.19,
           "color": "#7E5A41",
           "lado": 2,
           "escanosAnterior": null,
@@ -3331,8 +3331,8 @@
         }
       ],
       "otros": {
-        "votos": 2676,
-        "pctVotos": 1.15,
+        "votos": 2890,
+        "pctVotos": 1.14,
         "numCandidaturas": 6
       },
       "ultimoEscano": {
@@ -3344,13 +3344,13 @@
           "siglas": "ADELANTE ANDALUCÍA",
           "color": "#24C87E"
         },
-        "votosFaltantes": 4878,
-        "censoSinEscrutar": 332251
+        "votosFaltantes": 5726,
+        "censoSinEscrutar": 306296
       }
     },
     "15": {
       "nombre": "A Coruña",
-      "pctEscrutado": 43.76,
+      "pctEscrutado": 47.18,
       "ganador": {
         "siglas": "PP",
         "color": "#0557A1",
@@ -3362,9 +3362,9 @@
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
-          "votos": 135740,
+          "votos": 146386,
           "escanos": 4,
-          "pctVotos": 42.82,
+          "pctVotos": 42.76,
           "color": "#0557A1",
           "lado": 2,
           "escanosAnterior": 4,
@@ -3373,9 +3373,9 @@
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
-          "votos": 86036,
+          "votos": 92870,
           "escanos": 3,
-          "pctVotos": 27.14,
+          "pctVotos": 27.13,
           "color": "#E10819",
           "lado": 1,
           "escanosAnterior": 2,
@@ -3384,9 +3384,9 @@
         {
           "siglas": "BNG",
           "nombre": "BLOQUE NACIONALISTA GALEGO",
-          "votos": 55200,
+          "votos": 59993,
           "escanos": 1,
-          "pctVotos": 17.41,
+          "pctVotos": 17.52,
           "color": "#5EB5E5",
           "lado": 1,
           "escanosAnterior": 1,
@@ -3395,9 +3395,9 @@
         {
           "siglas": "Vox",
           "nombre": "VOX",
-          "votos": 27040,
+          "votos": 29056,
           "escanos": 0,
-          "pctVotos": 8.53,
+          "pctVotos": 8.49,
           "color": "#02C119",
           "lado": 2,
           "escanosAnterior": 0,
@@ -3406,9 +3406,9 @@
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
-          "votos": 4827,
+          "votos": 5235,
           "escanos": 0,
-          "pctVotos": 1.52,
+          "pctVotos": 1.53,
           "color": "#FF8258",
           "lado": 1,
           "escanosAnterior": null,
@@ -3417,9 +3417,9 @@
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
-          "votos": 2682,
+          "votos": 2850,
           "escanos": 0,
-          "pctVotos": 0.85,
+          "pctVotos": 0.83,
           "color": "#7E5A41",
           "lado": 2,
           "escanosAnterior": null,
@@ -3427,7 +3427,7 @@
         }
       ],
       "otros": {
-        "votos": 1475,
+        "votos": 1606,
         "pctVotos": 0.47,
         "numCandidaturas": 3
       },
@@ -3440,13 +3440,13 @@
           "siglas": "Vox",
           "color": "#02C119"
         },
-        "votosFaltantes": 1639,
-        "censoSinEscrutar": 521920
+        "votosFaltantes": 1901,
+        "censoSinEscrutar": 490146
       }
     },
     "16": {
       "nombre": "Cuenca",
-      "pctEscrutado": 47.37,
+      "pctEscrutado": 49.97,
       "ganador": {
         "siglas": "PP",
         "color": "#0557A1",
@@ -3458,9 +3458,9 @@
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
-          "votos": 22505,
+          "votos": 23599,
           "escanos": 2,
-          "pctVotos": 39.72,
+          "pctVotos": 39.49,
           "color": "#0557A1",
           "lado": 2,
           "escanosAnterior": 2,
@@ -3469,9 +3469,9 @@
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
-          "votos": 20081,
+          "votos": 21308,
           "escanos": 1,
-          "pctVotos": 35.44,
+          "pctVotos": 35.66,
           "color": "#E10819",
           "lado": 1,
           "escanosAnterior": 1,
@@ -3480,7 +3480,7 @@
         {
           "siglas": "Vox",
           "nombre": "VOX",
-          "votos": 11160,
+          "votos": 11771,
           "escanos": 0,
           "pctVotos": 19.7,
           "color": "#02C119",
@@ -3491,9 +3491,9 @@
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
-          "votos": 932,
+          "votos": 966,
           "escanos": 0,
-          "pctVotos": 1.64,
+          "pctVotos": 1.62,
           "color": "#FF8258",
           "lado": 1,
           "escanosAnterior": null,
@@ -3502,9 +3502,9 @@
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
-          "votos": 564,
+          "votos": 608,
           "escanos": 0,
-          "pctVotos": 1.0,
+          "pctVotos": 1.02,
           "color": "#7E5A41",
           "lado": 2,
           "escanosAnterior": null,
@@ -3513,9 +3513,9 @@
         {
           "siglas": "PACMA",
           "nombre": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
-          "votos": 173,
+          "votos": 178,
           "escanos": 0,
-          "pctVotos": 0.31,
+          "pctVotos": 0.3,
           "color": "#9AA0A6",
           "lado": 2,
           "escanosAnterior": null,
@@ -3523,8 +3523,8 @@
         }
       ],
       "otros": {
-        "votos": 374,
-        "pctVotos": 0.66,
+        "votos": 402,
+        "pctVotos": 0.67,
         "numCandidaturas": 4
       },
       "ultimoEscano": {
@@ -3536,13 +3536,13 @@
           "siglas": "Vox",
           "color": "#02C119"
         },
-        "votosFaltantes": 93,
-        "censoSinEscrutar": 77743
+        "votosFaltantes": 29,
+        "censoSinEscrutar": 73897
       }
     },
     "17": {
       "nombre": "Girona",
-      "pctEscrutado": 43.01,
+      "pctEscrutado": 46.29,
       "ganador": {
         "siglas": "PSOE",
         "color": "#E10819",
@@ -3554,9 +3554,9 @@
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
-          "votos": 48556,
+          "votos": 52420,
           "escanos": 2,
-          "pctVotos": 28.26,
+          "pctVotos": 28.37,
           "color": "#E10819",
           "lado": 1,
           "escanosAnterior": 2,
@@ -3565,9 +3565,9 @@
         {
           "siglas": "ERC",
           "nombre": "ESQUERRA REPUBLICANA DE CATALUNYA",
-          "votos": 36083,
+          "votos": 38575,
           "escanos": 1,
-          "pctVotos": 21.0,
+          "pctVotos": 20.88,
           "color": "#FFB400",
           "lado": 1,
           "escanosAnterior": 1,
@@ -3576,9 +3576,9 @@
         {
           "siglas": "JxCAT - JUNTS",
           "nombre": "JUNTS PER CATALUNYA - JUNTS",
-          "votos": 32232,
+          "votos": 34505,
           "escanos": 1,
-          "pctVotos": 18.76,
+          "pctVotos": 18.67,
           "color": "#0B8457",
           "lado": 2,
           "escanosAnterior": 2,
@@ -3587,9 +3587,9 @@
         {
           "siglas": "Vox",
           "nombre": "VOX",
-          "votos": 20266,
+          "votos": 21872,
           "escanos": 1,
-          "pctVotos": 11.79,
+          "pctVotos": 11.84,
           "color": "#02C119",
           "lado": 2,
           "escanosAnterior": 0,
@@ -3598,9 +3598,9 @@
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
-          "votos": 19784,
+          "votos": 21394,
           "escanos": 1,
-          "pctVotos": 11.51,
+          "pctVotos": 11.58,
           "color": "#0557A1",
           "lado": 2,
           "escanosAnterior": 0,
@@ -3609,7 +3609,7 @@
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
-          "votos": 7255,
+          "votos": 7799,
           "escanos": 0,
           "pctVotos": 4.22,
           "color": "#FF8258",
@@ -3619,8 +3619,8 @@
         }
       ],
       "otros": {
-        "votos": 5517,
-        "pctVotos": 3.21,
+        "votos": 5941,
+        "pctVotos": 3.22,
         "numCandidaturas": 4
       },
       "ultimoEscano": {
@@ -3632,36 +3632,27 @@
           "siglas": "ERC",
           "color": "#FFB400"
         },
-        "votosFaltantes": 3486,
-        "censoSinEscrutar": 310586
+        "votosFaltantes": 4214,
+        "censoSinEscrutar": 292712
       }
     },
     "18": {
       "nombre": "Granada",
-      "pctEscrutado": 36.39,
+      "pctEscrutado": 40.24,
       "ganador": {
         "siglas": "PP",
         "color": "#0557A1",
         "escanos": 3,
-        "estado": "empate",
-        "empatados": [
-          {
-            "siglas": "PP",
-            "color": "#0557A1"
-          },
-          {
-            "siglas": "PSOE",
-            "color": "#E10819"
-          }
-        ]
+        "estado": "claro",
+        "empatados": []
       },
       "principales": [
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
-          "votos": 70153,
+          "votos": 77819,
           "escanos": 3,
-          "pctVotos": 33.76,
+          "pctVotos": 33.86,
           "color": "#0557A1",
           "lado": 2,
           "escanosAnterior": 3,
@@ -3670,9 +3661,9 @@
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
-          "votos": 65766,
-          "escanos": 3,
-          "pctVotos": 31.65,
+          "votos": 72352,
+          "escanos": 2,
+          "pctVotos": 31.48,
           "color": "#E10819",
           "lado": 1,
           "escanosAnterior": 2,
@@ -3681,9 +3672,9 @@
         {
           "siglas": "Vox",
           "nombre": "VOX",
-          "votos": 43619,
-          "escanos": 1,
-          "pctVotos": 20.99,
+          "votos": 48360,
+          "escanos": 2,
+          "pctVotos": 21.04,
           "color": "#02C119",
           "lado": 2,
           "escanosAnterior": 1,
@@ -3692,9 +3683,9 @@
         {
           "siglas": "ADELANTE ANDALUCÍA",
           "nombre": "Adelante Andalucía",
-          "votos": 15262,
+          "votos": 17006,
           "escanos": 0,
-          "pctVotos": 7.34,
+          "pctVotos": 7.4,
           "color": "#24C87E",
           "lado": 1,
           "escanosAnterior": null,
@@ -3703,9 +3694,9 @@
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
-          "votos": 4656,
+          "votos": 5077,
           "escanos": 0,
-          "pctVotos": 2.24,
+          "pctVotos": 2.21,
           "color": "#FF8258",
           "lado": 1,
           "escanosAnterior": null,
@@ -3714,7 +3705,7 @@
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
-          "votos": 4191,
+          "votos": 4649,
           "escanos": 0,
           "pctVotos": 2.02,
           "color": "#7E5A41",
@@ -3724,26 +3715,26 @@
         }
       ],
       "otros": {
-        "votos": 1992,
-        "pctVotos": 0.96,
+        "votos": 2193,
+        "pctVotos": 0.95,
         "numCandidaturas": 5
       },
       "ultimoEscano": {
         "tiene": {
-          "siglas": "PSOE",
-          "color": "#E10819"
-        },
-        "aspirante": {
           "siglas": "Vox",
           "color": "#02C119"
         },
-        "votosFaltantes": 226,
-        "censoSinEscrutar": 463407
+        "aspirante": {
+          "siglas": "PSOE",
+          "color": "#E10819"
+        },
+        "votosFaltantes": 189,
+        "censoSinEscrutar": 435370
       }
     },
     "19": {
       "nombre": "Guadalajara",
-      "pctEscrutado": 41.1,
+      "pctEscrutado": 42.99,
       "ganador": {
         "siglas": "PP",
         "color": "#0557A1",
@@ -3768,9 +3759,9 @@
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
-          "votos": 25068,
+          "votos": 26408,
           "escanos": 1,
-          "pctVotos": 37.1,
+          "pctVotos": 37.34,
           "color": "#0557A1",
           "lado": 2,
           "escanosAnterior": 1,
@@ -3779,9 +3770,9 @@
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
-          "votos": 22035,
+          "votos": 22998,
           "escanos": 1,
-          "pctVotos": 32.61,
+          "pctVotos": 32.52,
           "color": "#E10819",
           "lado": 1,
           "escanosAnterior": 1,
@@ -3790,9 +3781,9 @@
         {
           "siglas": "Vox",
           "nombre": "VOX",
-          "votos": 14678,
+          "votos": 15289,
           "escanos": 1,
-          "pctVotos": 21.72,
+          "pctVotos": 21.62,
           "color": "#02C119",
           "lado": 2,
           "escanosAnterior": 1,
@@ -3801,9 +3792,9 @@
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
-          "votos": 2330,
+          "votos": 2425,
           "escanos": 0,
-          "pctVotos": 3.45,
+          "pctVotos": 3.43,
           "color": "#FF8258",
           "lado": 1,
           "escanosAnterior": null,
@@ -3812,9 +3803,9 @@
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
-          "votos": 1311,
+          "votos": 1368,
           "escanos": 0,
-          "pctVotos": 1.94,
+          "pctVotos": 1.93,
           "color": "#7E5A41",
           "lado": 2,
           "escanosAnterior": null,
@@ -3823,9 +3814,9 @@
         {
           "siglas": "PODEMOS",
           "nombre": "PODEMOS",
-          "votos": 360,
+          "votos": 368,
           "escanos": 0,
-          "pctVotos": 0.53,
+          "pctVotos": 0.52,
           "color": "#6E2585",
           "lado": 1,
           "escanosAnterior": null,
@@ -3833,8 +3824,8 @@
         }
       ],
       "otros": {
-        "votos": 659,
-        "pctVotos": 0.98,
+        "votos": 688,
+        "pctVotos": 0.97,
         "numCandidaturas": 4
       },
       "ultimoEscano": {
@@ -3846,13 +3837,13 @@
           "siglas": "PP",
           "color": "#0557A1"
         },
-        "votosFaltantes": 4289,
-        "censoSinEscrutar": 119275
+        "votosFaltantes": 4171,
+        "censoSinEscrutar": 115456
       }
     },
     "20": {
       "nombre": "Gipuzkoa",
-      "pctEscrutado": 82.54,
+      "pctEscrutado": 84.0,
       "ganador": {
         "siglas": "EH Bildu",
         "color": "#A4CE4E",
@@ -3864,9 +3855,9 @@
         {
           "siglas": "EH Bildu",
           "nombre": "EUSKAL HERRIA BILDU",
-          "votos": 141826,
+          "votos": 144304,
           "escanos": 3,
-          "pctVotos": 38.89,
+          "pctVotos": 38.88,
           "color": "#A4CE4E",
           "lado": 1,
           "escanosAnterior": 2,
@@ -3875,7 +3866,7 @@
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
-          "votos": 92013,
+          "votos": 93638,
           "escanos": 2,
           "pctVotos": 25.23,
           "color": "#E10819",
@@ -3886,9 +3877,9 @@
         {
           "siglas": "EAJ-PNV",
           "nombre": "EUZKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO",
-          "votos": 66342,
+          "votos": 67468,
           "escanos": 1,
-          "pctVotos": 18.19,
+          "pctVotos": 18.18,
           "color": "#00843D",
           "lado": 2,
           "escanosAnterior": 2,
@@ -3897,9 +3888,9 @@
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
-          "votos": 39161,
+          "votos": 40012,
           "escanos": 0,
-          "pctVotos": 10.74,
+          "pctVotos": 10.78,
           "color": "#0557A1",
           "lado": 2,
           "escanosAnterior": 0,
@@ -3908,9 +3899,9 @@
         {
           "siglas": "Vox",
           "nombre": "VOX",
-          "votos": 9572,
+          "votos": 9698,
           "escanos": 0,
-          "pctVotos": 2.62,
+          "pctVotos": 2.61,
           "color": "#02C119",
           "lado": 2,
           "escanosAnterior": 0,
@@ -3919,9 +3910,9 @@
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
-          "votos": 7756,
+          "votos": 7881,
           "escanos": 0,
-          "pctVotos": 2.13,
+          "pctVotos": 2.12,
           "color": "#FF8258",
           "lado": 1,
           "escanosAnterior": null,
@@ -3929,8 +3920,8 @@
         }
       ],
       "otros": {
-        "votos": 5157,
-        "pctVotos": 1.41,
+        "votos": 5252,
+        "pctVotos": 1.42,
         "numCandidaturas": 5
       },
       "ultimoEscano": {
@@ -3942,13 +3933,13 @@
           "siglas": "PP",
           "color": "#0557A1"
         },
-        "votosFaltantes": 6846,
-        "censoSinEscrutar": 98055
+        "votosFaltantes": 6808,
+        "censoSinEscrutar": 89866
       }
     },
     "21": {
       "nombre": "Huelva",
-      "pctEscrutado": 35.32,
+      "pctEscrutado": 38.79,
       "ganador": {
         "siglas": "PP",
         "color": "#0557A1",
@@ -3969,9 +3960,9 @@
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
-          "votos": 35418,
+          "votos": 38979,
           "escanos": 2,
-          "pctVotos": 33.27,
+          "pctVotos": 33.32,
           "color": "#0557A1",
           "lado": 2,
           "escanosAnterior": 2,
@@ -3980,9 +3971,9 @@
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
-          "votos": 34926,
+          "votos": 38299,
           "escanos": 2,
-          "pctVotos": 32.81,
+          "pctVotos": 32.74,
           "color": "#E10819",
           "lado": 1,
           "escanosAnterior": 2,
@@ -3991,9 +3982,9 @@
         {
           "siglas": "Vox",
           "nombre": "VOX",
-          "votos": 22122,
+          "votos": 24219,
           "escanos": 1,
-          "pctVotos": 20.78,
+          "pctVotos": 20.7,
           "color": "#02C119",
           "lado": 2,
           "escanosAnterior": 1,
@@ -4002,9 +3993,9 @@
         {
           "siglas": "ADELANTE ANDALUCÍA",
           "nombre": "Adelante Andalucía",
-          "votos": 7447,
+          "votos": 8281,
           "escanos": 0,
-          "pctVotos": 7.0,
+          "pctVotos": 7.08,
           "color": "#24C87E",
           "lado": 1,
           "escanosAnterior": null,
@@ -4013,9 +4004,9 @@
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
-          "votos": 2657,
+          "votos": 2944,
           "escanos": 0,
-          "pctVotos": 2.5,
+          "pctVotos": 2.52,
           "color": "#7E5A41",
           "lado": 2,
           "escanosAnterior": null,
@@ -4024,9 +4015,9 @@
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
-          "votos": 1747,
+          "votos": 1929,
           "escanos": 0,
-          "pctVotos": 1.64,
+          "pctVotos": 1.65,
           "color": "#FF8258",
           "lado": 1,
           "escanosAnterior": null,
@@ -4034,7 +4025,7 @@
         }
       ],
       "otros": {
-        "votos": 838,
+        "votos": 921,
         "pctVotos": 0.79,
         "numCandidaturas": 4
       },
@@ -4047,13 +4038,13 @@
           "siglas": "ADELANTE ANDALUCÍA",
           "color": "#24C87E"
         },
-        "votosFaltantes": 10017,
-        "censoSinEscrutar": 258489
+        "votosFaltantes": 10869,
+        "censoSinEscrutar": 244631
       }
     },
     "22": {
       "nombre": "Huesca",
-      "pctEscrutado": 62.25,
+      "pctEscrutado": 63.66,
       "ganador": {
         "siglas": "PP",
         "color": "#0557A1",
@@ -4065,9 +4056,9 @@
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
-          "votos": 30228,
+          "votos": 30886,
           "escanos": 2,
-          "pctVotos": 37.8,
+          "pctVotos": 37.75,
           "color": "#0557A1",
           "lado": 2,
           "escanosAnterior": 2,
@@ -4076,9 +4067,9 @@
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
-          "votos": 27411,
+          "votos": 28061,
           "escanos": 1,
-          "pctVotos": 34.28,
+          "pctVotos": 34.3,
           "color": "#E10819",
           "lado": 1,
           "escanosAnterior": 1,
@@ -4087,9 +4078,9 @@
         {
           "siglas": "Vox",
           "nombre": "VOX",
-          "votos": 13948,
+          "votos": 14306,
           "escanos": 0,
-          "pctVotos": 17.44,
+          "pctVotos": 17.49,
           "color": "#02C119",
           "lado": 2,
           "escanosAnterior": 0,
@@ -4098,7 +4089,7 @@
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
-          "votos": 4632,
+          "votos": 4734,
           "escanos": 0,
           "pctVotos": 5.79,
           "color": "#FF8258",
@@ -4109,7 +4100,7 @@
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
-          "votos": 1055,
+          "votos": 1083,
           "escanos": 0,
           "pctVotos": 1.32,
           "color": "#7E5A41",
@@ -4118,20 +4109,20 @@
           "pctVotosAnterior": null
         },
         {
-          "siglas": "PODEMOS",
-          "nombre": "PODEMOS",
-          "votos": 314,
+          "siglas": "FO",
+          "nombre": "FRENTE OBRERO",
+          "votos": 321,
           "escanos": 0,
           "pctVotos": 0.39,
-          "color": "#6E2585",
-          "lado": 1,
+          "color": "#9AA0A6",
+          "lado": 2,
           "escanosAnterior": null,
           "pctVotosAnterior": null
         }
       ],
       "otros": {
-        "votos": 980,
-        "pctVotos": 1.23,
+        "votos": 1002,
+        "pctVotos": 1.22,
         "numCandidaturas": 5
       },
       "ultimoEscano": {
@@ -4143,13 +4134,13 @@
           "siglas": "Vox",
           "color": "#02C119"
         },
-        "votosFaltantes": 1167,
-        "censoSinEscrutar": 62748
+        "votosFaltantes": 1138,
+        "censoSinEscrutar": 60402
       }
     },
     "23": {
       "nombre": "Jaén",
-      "pctEscrutado": 56.86,
+      "pctEscrutado": 62.29,
       "ganador": {
         "siglas": "PP",
         "color": "#0557A1",
@@ -4170,9 +4161,9 @@
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
-          "votos": 79945,
+          "votos": 88135,
           "escanos": 2,
-          "pctVotos": 35.4,
+          "pctVotos": 35.58,
           "color": "#0557A1",
           "lado": 2,
           "escanosAnterior": 2,
@@ -4181,9 +4172,9 @@
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
-          "votos": 78867,
+          "votos": 85966,
           "escanos": 2,
-          "pctVotos": 34.92,
+          "pctVotos": 34.71,
           "color": "#E10819",
           "lado": 1,
           "escanosAnterior": 2,
@@ -4192,9 +4183,9 @@
         {
           "siglas": "Vox",
           "nombre": "VOX",
-          "votos": 45722,
+          "votos": 50386,
           "escanos": 1,
-          "pctVotos": 20.24,
+          "pctVotos": 20.34,
           "color": "#02C119",
           "lado": 2,
           "escanosAnterior": 1,
@@ -4203,9 +4194,9 @@
         {
           "siglas": "ADELANTE ANDALUCÍA",
           "nombre": "Adelante Andalucía",
-          "votos": 8334,
+          "votos": 9117,
           "escanos": 0,
-          "pctVotos": 3.69,
+          "pctVotos": 3.68,
           "color": "#24C87E",
           "lado": 1,
           "escanosAnterior": null,
@@ -4214,9 +4205,9 @@
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
-          "votos": 4634,
+          "votos": 4957,
           "escanos": 0,
-          "pctVotos": 2.05,
+          "pctVotos": 2.0,
           "color": "#FF8258",
           "lado": 1,
           "escanosAnterior": null,
@@ -4225,7 +4216,7 @@
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
-          "votos": 3680,
+          "votos": 4045,
           "escanos": 0,
           "pctVotos": 1.63,
           "color": "#7E5A41",
@@ -4235,8 +4226,8 @@
         }
       ],
       "otros": {
-        "votos": 2238,
-        "pctVotos": 0.99,
+        "votos": 2412,
+        "pctVotos": 0.97,
         "numCandidaturas": 5
       },
       "ultimoEscano": {
@@ -4248,13 +4239,13 @@
           "siglas": "ADELANTE ANDALUCÍA",
           "color": "#24C87E"
         },
-        "votosFaltantes": 31100,
-        "censoSinEscrutar": 215874
+        "votosFaltantes": 33867,
+        "censoSinEscrutar": 188706
       }
     },
     "24": {
       "nombre": "León",
-      "pctEscrutado": 43.6,
+      "pctEscrutado": 46.63,
       "ganador": {
         "siglas": "PP",
         "color": "#0557A1",
@@ -4275,9 +4266,9 @@
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
-          "votos": 49910,
+          "votos": 53343,
           "escanos": 2,
-          "pctVotos": 39.58,
+          "pctVotos": 39.56,
           "color": "#0557A1",
           "lado": 2,
           "escanosAnterior": 2,
@@ -4286,9 +4277,9 @@
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
-          "votos": 46377,
+          "votos": 49589,
           "escanos": 2,
-          "pctVotos": 36.77,
+          "pctVotos": 36.78,
           "color": "#E10819",
           "lado": 1,
           "escanosAnterior": 2,
@@ -4297,9 +4288,9 @@
         {
           "siglas": "Vox",
           "nombre": "VOX",
-          "votos": 21341,
+          "votos": 22763,
           "escanos": 0,
-          "pctVotos": 16.92,
+          "pctVotos": 16.88,
           "color": "#02C119",
           "lado": 2,
           "escanosAnterior": 0,
@@ -4308,9 +4299,9 @@
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
-          "votos": 2539,
+          "votos": 2755,
           "escanos": 0,
-          "pctVotos": 2.01,
+          "pctVotos": 2.04,
           "color": "#FF8258",
           "lado": 1,
           "escanosAnterior": null,
@@ -4319,9 +4310,9 @@
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
-          "votos": 1356,
+          "votos": 1470,
           "escanos": 0,
-          "pctVotos": 1.08,
+          "pctVotos": 1.09,
           "color": "#7E5A41",
           "lado": 2,
           "escanosAnterior": null,
@@ -4330,9 +4321,9 @@
         {
           "siglas": "PREPAL",
           "nombre": "PARTIDO REGIONALISTA DEL PAÍS LEONÉS",
-          "votos": 695,
+          "votos": 750,
           "escanos": 0,
-          "pctVotos": 0.55,
+          "pctVotos": 0.56,
           "color": "#A81B4E",
           "lado": 1,
           "escanosAnterior": 0,
@@ -4340,7 +4331,7 @@
         }
       ],
       "otros": {
-        "votos": 1938,
+        "votos": 2073,
         "pctVotos": 1.54,
         "numCandidaturas": 6
       },
@@ -4353,13 +4344,13 @@
           "siglas": "Vox",
           "color": "#02C119"
         },
-        "votosFaltantes": 1848,
-        "censoSinEscrutar": 209163
+        "votosFaltantes": 2032,
+        "censoSinEscrutar": 197902
       }
     },
     "25": {
       "nombre": "Lleida",
-      "pctEscrutado": 47.04,
+      "pctEscrutado": 50.45,
       "ganador": {
         "siglas": "PSOE",
         "color": "#E10819",
@@ -4388,9 +4379,9 @@
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
-          "votos": 27779,
+          "votos": 29837,
           "escanos": 1,
-          "pctVotos": 26.98,
+          "pctVotos": 27.0,
           "color": "#E10819",
           "lado": 1,
           "escanosAnterior": 2,
@@ -4399,9 +4390,9 @@
         {
           "siglas": "ERC",
           "nombre": "ESQUERRA REPUBLICANA DE CATALUNYA",
-          "votos": 24535,
+          "votos": 26284,
           "escanos": 1,
-          "pctVotos": 23.83,
+          "pctVotos": 23.78,
           "color": "#FFB400",
           "lado": 1,
           "escanosAnterior": 1,
@@ -4410,9 +4401,9 @@
         {
           "siglas": "JxCAT - JUNTS",
           "nombre": "JUNTS PER CATALUNYA - JUNTS",
-          "votos": 17514,
+          "votos": 18854,
           "escanos": 1,
-          "pctVotos": 17.01,
+          "pctVotos": 17.06,
           "color": "#0B8457",
           "lado": 2,
           "escanosAnterior": 1,
@@ -4421,9 +4412,9 @@
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
-          "votos": 16659,
+          "votos": 17979,
           "escanos": 1,
-          "pctVotos": 16.18,
+          "pctVotos": 16.27,
           "color": "#0557A1",
           "lado": 2,
           "escanosAnterior": 0,
@@ -4432,9 +4423,9 @@
         {
           "siglas": "Vox",
           "nombre": "VOX",
-          "votos": 10247,
+          "votos": 10899,
           "escanos": 0,
-          "pctVotos": 9.95,
+          "pctVotos": 9.86,
           "color": "#02C119",
           "lado": 2,
           "escanosAnterior": 0,
@@ -4443,9 +4434,9 @@
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
-          "votos": 2464,
+          "votos": 2633,
           "escanos": 0,
-          "pctVotos": 2.39,
+          "pctVotos": 2.38,
           "color": "#FF8258",
           "lado": 1,
           "escanosAnterior": null,
@@ -4453,8 +4444,8 @@
         }
       ],
       "otros": {
-        "votos": 2363,
-        "pctVotos": 2.29,
+        "votos": 2537,
+        "pctVotos": 2.3,
         "numCandidaturas": 4
       },
       "ultimoEscano": {
@@ -4466,13 +4457,13 @@
           "siglas": "PSOE",
           "color": "#E10819"
         },
-        "votosFaltantes": 5540,
-        "censoSinEscrutar": 161167
+        "votosFaltantes": 6122,
+        "censoSinEscrutar": 150782
       }
     },
     "26": {
       "nombre": "La Rioja",
-      "pctEscrutado": 71.99,
+      "pctEscrutado": 77.18,
       "ganador": {
         "siglas": "PP",
         "color": "#0557A1",
@@ -4493,9 +4484,9 @@
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
-          "votos": 54560,
+          "votos": 58519,
           "escanos": 2,
-          "pctVotos": 39.32,
+          "pctVotos": 39.37,
           "color": "#0557A1",
           "lado": 2,
           "escanosAnterior": 2,
@@ -4504,9 +4495,9 @@
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
-          "votos": 51184,
+          "votos": 54617,
           "escanos": 2,
-          "pctVotos": 36.89,
+          "pctVotos": 36.74,
           "color": "#E10819",
           "lado": 1,
           "escanosAnterior": 2,
@@ -4515,9 +4506,9 @@
         {
           "siglas": "Vox",
           "nombre": "VOX",
-          "votos": 24289,
+          "votos": 26196,
           "escanos": 0,
-          "pctVotos": 17.5,
+          "pctVotos": 17.62,
           "color": "#02C119",
           "lado": 2,
           "escanosAnterior": 0,
@@ -4526,9 +4517,9 @@
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
-          "votos": 3168,
+          "votos": 3380,
           "escanos": 0,
-          "pctVotos": 2.28,
+          "pctVotos": 2.27,
           "color": "#FF8258",
           "lado": 1,
           "escanosAnterior": null,
@@ -4537,9 +4528,9 @@
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
-          "votos": 1371,
+          "votos": 1459,
           "escanos": 0,
-          "pctVotos": 0.99,
+          "pctVotos": 0.98,
           "color": "#7E5A41",
           "lado": 2,
           "escanosAnterior": null,
@@ -4548,7 +4539,7 @@
         {
           "siglas": "ESCAÑOS EN BLANCO",
           "nombre": "ESCAÑOS EN BLANCO PARA DEJAR ESCAÑOS VACIOS",
-          "votos": 637,
+          "votos": 688,
           "escanos": 0,
           "pctVotos": 0.46,
           "color": "#9AA0A6",
@@ -4558,8 +4549,8 @@
         }
       ],
       "otros": {
-        "votos": 1480,
-        "pctVotos": 1.07,
+        "votos": 1582,
+        "pctVotos": 1.06,
         "numCandidaturas": 4
       },
       "ultimoEscano": {
@@ -4571,13 +4562,13 @@
           "siglas": "Vox",
           "color": "#02C119"
         },
-        "votosFaltantes": 1304,
-        "censoSinEscrutar": 66774
+        "votosFaltantes": 1113,
+        "censoSinEscrutar": 54424
       }
     },
     "27": {
       "nombre": "Lugo",
-      "pctEscrutado": 59.07,
+      "pctEscrutado": 62.78,
       "ganador": {
         "siglas": "PP",
         "color": "#0557A1",
@@ -4589,9 +4580,9 @@
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
-          "votos": 62252,
+          "votos": 66046,
           "escanos": 3,
-          "pctVotos": 51.37,
+          "pctVotos": 51.28,
           "color": "#0557A1",
           "lado": 2,
           "escanosAnterior": 3,
@@ -4600,7 +4591,7 @@
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
-          "votos": 35084,
+          "votos": 37291,
           "escanos": 1,
           "pctVotos": 28.95,
           "color": "#E10819",
@@ -4611,9 +4602,9 @@
         {
           "siglas": "BNG",
           "nombre": "BLOQUE NACIONALISTA GALEGO",
-          "votos": 13402,
+          "votos": 14312,
           "escanos": 0,
-          "pctVotos": 11.06,
+          "pctVotos": 11.11,
           "color": "#5EB5E5",
           "lado": 1,
           "escanosAnterior": 0,
@@ -4622,9 +4613,9 @@
         {
           "siglas": "Vox",
           "nombre": "VOX",
-          "votos": 6988,
+          "votos": 7477,
           "escanos": 0,
-          "pctVotos": 5.77,
+          "pctVotos": 5.81,
           "color": "#02C119",
           "lado": 2,
           "escanosAnterior": 0,
@@ -4633,9 +4624,9 @@
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
-          "votos": 879,
+          "votos": 925,
           "escanos": 0,
-          "pctVotos": 0.73,
+          "pctVotos": 0.72,
           "color": "#FF8258",
           "lado": 1,
           "escanosAnterior": null,
@@ -4644,9 +4635,9 @@
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
-          "votos": 751,
+          "votos": 806,
           "escanos": 0,
-          "pctVotos": 0.62,
+          "pctVotos": 0.63,
           "color": "#7E5A41",
           "lado": 2,
           "escanosAnterior": null,
@@ -4654,7 +4645,7 @@
         }
       ],
       "otros": {
-        "votos": 390,
+        "votos": 418,
         "pctVotos": 0.32,
         "numCandidaturas": 2
       },
@@ -4667,13 +4658,13 @@
           "siglas": "PSOE",
           "color": "#E10819"
         },
-        "votosFaltantes": 6418,
-        "censoSinEscrutar": 108067
+        "votosFaltantes": 6740,
+        "censoSinEscrutar": 98281
       }
     },
     "28": {
       "nombre": "Madrid",
-      "pctEscrutado": 18.01,
+      "pctEscrutado": 21.14,
       "ganador": {
         "siglas": "PP",
         "color": "#0557A1",
@@ -4685,9 +4676,9 @@
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
-          "votos": 295839,
+          "votos": 346999,
           "escanos": 16,
-          "pctVotos": 39.91,
+          "pctVotos": 39.87,
           "color": "#0557A1",
           "lado": 2,
           "escanosAnterior": 16,
@@ -4696,9 +4687,9 @@
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
-          "votos": 194020,
+          "votos": 227761,
           "escanos": 11,
-          "pctVotos": 26.18,
+          "pctVotos": 26.17,
           "color": "#E10819",
           "lado": 1,
           "escanosAnterior": 10,
@@ -4707,7 +4698,7 @@
         {
           "siglas": "Vox",
           "nombre": "VOX",
-          "votos": 118365,
+          "votos": 138942,
           "escanos": 6,
           "pctVotos": 15.97,
           "color": "#02C119",
@@ -4718,9 +4709,9 @@
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
-          "votos": 87671,
+          "votos": 103105,
           "escanos": 5,
-          "pctVotos": 11.83,
+          "pctVotos": 11.85,
           "color": "#FF8258",
           "lado": 1,
           "escanosAnterior": null,
@@ -4729,9 +4720,9 @@
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
-          "votos": 11097,
+          "votos": 13010,
           "escanos": 0,
-          "pctVotos": 1.5,
+          "pctVotos": 1.49,
           "color": "#7E5A41",
           "lado": 2,
           "escanosAnterior": null,
@@ -4740,9 +4731,9 @@
         {
           "siglas": "PODEMOS",
           "nombre": "PODEMOS",
-          "votos": 7266,
+          "votos": 8604,
           "escanos": 0,
-          "pctVotos": 0.98,
+          "pctVotos": 0.99,
           "color": "#6E2585",
           "lado": 1,
           "escanosAnterior": null,
@@ -4750,8 +4741,8 @@
         }
       ],
       "otros": {
-        "votos": 17183,
-        "pctVotos": 2.32,
+        "votos": 20261,
+        "pctVotos": 2.33,
         "numCandidaturas": 8
       },
       "ultimoEscano": {
@@ -4763,13 +4754,13 @@
           "siglas": "PP",
           "color": "#0557A1"
         },
-        "votosFaltantes": 2243,
-        "censoSinEscrutar": 4129426
+        "votosFaltantes": 3559,
+        "censoSinEscrutar": 3971563
       }
     },
     "29": {
       "nombre": "Málaga",
-      "pctEscrutado": 36.15,
+      "pctEscrutado": 39.92,
       "ganador": {
         "siglas": "PP",
         "color": "#0557A1",
@@ -4781,9 +4772,9 @@
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
-          "votos": 117172,
+          "votos": 129547,
           "escanos": 4,
-          "pctVotos": 35.2,
+          "pctVotos": 35.19,
           "color": "#0557A1",
           "lado": 2,
           "escanosAnterior": 5,
@@ -4792,9 +4783,9 @@
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
-          "votos": 79786,
+          "votos": 88149,
           "escanos": 3,
-          "pctVotos": 23.97,
+          "pctVotos": 23.94,
           "color": "#E10819",
           "lado": 1,
           "escanosAnterior": 3,
@@ -4803,9 +4794,9 @@
         {
           "siglas": "Vox",
           "nombre": "VOX",
-          "votos": 74217,
+          "votos": 82115,
           "escanos": 3,
-          "pctVotos": 22.29,
+          "pctVotos": 22.31,
           "color": "#02C119",
           "lado": 2,
           "escanosAnterior": 2,
@@ -4814,9 +4805,9 @@
         {
           "siglas": "ADELANTE ANDALUCÍA",
           "nombre": "Adelante Andalucía",
-          "votos": 36135,
+          "votos": 39824,
           "escanos": 1,
-          "pctVotos": 10.85,
+          "pctVotos": 10.82,
           "color": "#24C87E",
           "lado": 1,
           "escanosAnterior": null,
@@ -4825,7 +4816,7 @@
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
-          "votos": 9378,
+          "votos": 10379,
           "escanos": 0,
           "pctVotos": 2.82,
           "color": "#7E5A41",
@@ -4836,9 +4827,9 @@
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
-          "votos": 8675,
+          "votos": 9786,
           "escanos": 0,
-          "pctVotos": 2.61,
+          "pctVotos": 2.66,
           "color": "#FF8258",
           "lado": 1,
           "escanosAnterior": null,
@@ -4846,7 +4837,7 @@
         }
       ],
       "otros": {
-        "votos": 3928,
+        "votos": 4326,
         "pctVotos": 1.18,
         "numCandidaturas": 5
       },
@@ -4859,13 +4850,13 @@
           "siglas": "PP",
           "color": "#0557A1"
         },
-        "votosFaltantes": 6524,
-        "censoSinEscrutar": 778143
+        "votosFaltantes": 7312,
+        "censoSinEscrutar": 732266
       }
     },
     "30": {
       "nombre": "Murcia",
-      "pctEscrutado": 46.2,
+      "pctEscrutado": 50.26,
       "ganador": {
         "siglas": "PP",
         "color": "#0557A1",
@@ -4877,9 +4868,9 @@
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
-          "votos": 160299,
+          "votos": 175002,
           "escanos": 4,
-          "pctVotos": 40.04,
+          "pctVotos": 40.14,
           "color": "#0557A1",
           "lado": 2,
           "escanosAnterior": 4,
@@ -4888,9 +4879,9 @@
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
-          "votos": 106881,
+          "votos": 115856,
           "escanos": 3,
-          "pctVotos": 26.7,
+          "pctVotos": 26.58,
           "color": "#E10819",
           "lado": 1,
           "escanosAnterior": 3,
@@ -4899,9 +4890,9 @@
         {
           "siglas": "Vox",
           "nombre": "VOX",
-          "votos": 100657,
+          "votos": 109632,
           "escanos": 3,
-          "pctVotos": 25.14,
+          "pctVotos": 25.15,
           "color": "#02C119",
           "lado": 2,
           "escanosAnterior": 2,
@@ -4910,9 +4901,9 @@
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
-          "votos": 14136,
+          "votos": 15457,
           "escanos": 0,
-          "pctVotos": 3.53,
+          "pctVotos": 3.55,
           "color": "#FF8258",
           "lado": 1,
           "escanosAnterior": null,
@@ -4921,9 +4912,9 @@
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
-          "votos": 8569,
+          "votos": 9301,
           "escanos": 0,
-          "pctVotos": 2.14,
+          "pctVotos": 2.13,
           "color": "#7E5A41",
           "lado": 2,
           "escanosAnterior": null,
@@ -4932,7 +4923,7 @@
         {
           "siglas": "ESCAÑOS EN BLANCO",
           "nombre": "ESCAÑOS EN BLANCO PARA DEJAR ESCAÑOS VACÍOS",
-          "votos": 1714,
+          "votos": 1871,
           "escanos": 0,
           "pctVotos": 0.43,
           "color": "#9AA0A6",
@@ -4942,8 +4933,8 @@
         }
       ],
       "otros": {
-        "votos": 3728,
-        "pctVotos": 0.93,
+        "votos": 4027,
+        "pctVotos": 0.92,
         "numCandidaturas": 4
       },
       "ultimoEscano": {
@@ -4955,13 +4946,13 @@
           "siglas": "PP",
           "color": "#0557A1"
         },
-        "votosFaltantes": 7463,
-        "censoSinEscrutar": 591554
+        "votosFaltantes": 7719,
+        "censoSinEscrutar": 546944
       }
     },
     "31": {
       "nombre": "Navarra",
-      "pctEscrutado": 48.17,
+      "pctEscrutado": 52.49,
       "ganador": {
         "siglas": "PSOE",
         "color": "#E10819",
@@ -4982,9 +4973,9 @@
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
-          "votos": 61370,
+          "votos": 66961,
           "escanos": 2,
-          "pctVotos": 32.39,
+          "pctVotos": 32.41,
           "color": "#E10819",
           "lado": 1,
           "escanosAnterior": 2,
@@ -4993,9 +4984,9 @@
         {
           "siglas": "UPN-PP",
           "nombre": "PARTIDO POPULAR",
-          "votos": 54958,
+          "votos": 60077,
           "escanos": 2,
-          "pctVotos": 29.01,
+          "pctVotos": 29.08,
           "color": "#0557A1",
           "lado": 2,
           "escanosAnterior": 1,
@@ -5004,9 +4995,9 @@
         {
           "siglas": "EH Bildu",
           "nombre": "EUSKAL HERRIA BILDU",
-          "votos": 41477,
+          "votos": 44874,
           "escanos": 1,
-          "pctVotos": 21.89,
+          "pctVotos": 21.72,
           "color": "#A4CE4E",
           "lado": 1,
           "escanosAnterior": 1,
@@ -5015,9 +5006,9 @@
         {
           "siglas": "Vox",
           "nombre": "VOX",
-          "votos": 15321,
+          "votos": 16853,
           "escanos": 0,
-          "pctVotos": 8.09,
+          "pctVotos": 8.16,
           "color": "#02C119",
           "lado": 2,
           "escanosAnterior": 0,
@@ -5026,9 +5017,9 @@
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
-          "votos": 6528,
+          "votos": 7169,
           "escanos": 0,
-          "pctVotos": 3.45,
+          "pctVotos": 3.47,
           "color": "#FF8258",
           "lado": 1,
           "escanosAnterior": null,
@@ -5037,9 +5028,9 @@
         {
           "siglas": "GBAI",
           "nombre": "GEROA BAI",
-          "votos": 2996,
+          "votos": 3218,
           "escanos": 0,
-          "pctVotos": 1.58,
+          "pctVotos": 1.56,
           "color": "#AA44FF",
           "lado": 1,
           "escanosAnterior": 0,
@@ -5047,7 +5038,7 @@
         }
       ],
       "otros": {
-        "votos": 4113,
+        "votos": 4492,
         "pctVotos": 2.17,
         "numCandidaturas": 7
       },
@@ -5060,13 +5051,13 @@
           "siglas": "Vox",
           "color": "#02C119"
         },
-        "votosFaltantes": 12159,
-        "censoSinEscrutar": 259277
+        "votosFaltantes": 13186,
+        "censoSinEscrutar": 237682
       }
     },
     "32": {
       "nombre": "Ourense",
-      "pctEscrutado": 63.56,
+      "pctEscrutado": 66.31,
       "ganador": {
         "siglas": "PP",
         "color": "#0557A1",
@@ -5078,9 +5069,9 @@
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
-          "votos": 62365,
+          "votos": 65031,
           "escanos": 3,
-          "pctVotos": 51.21,
+          "pctVotos": 51.22,
           "color": "#0557A1",
           "lado": 2,
           "escanosAnterior": 3,
@@ -5089,9 +5080,9 @@
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
-          "votos": 35250,
+          "votos": 36845,
           "escanos": 1,
-          "pctVotos": 28.95,
+          "pctVotos": 29.02,
           "color": "#E10819",
           "lado": 1,
           "escanosAnterior": 1,
@@ -5100,9 +5091,9 @@
         {
           "siglas": "BNG",
           "nombre": "BLOQUE NACIONALISTA GALEGO",
-          "votos": 13628,
+          "votos": 14139,
           "escanos": 0,
-          "pctVotos": 11.19,
+          "pctVotos": 11.14,
           "color": "#5EB5E5",
           "lado": 1,
           "escanosAnterior": 0,
@@ -5111,9 +5102,9 @@
         {
           "siglas": "Vox",
           "nombre": "VOX",
-          "votos": 7004,
+          "votos": 7286,
           "escanos": 0,
-          "pctVotos": 5.75,
+          "pctVotos": 5.74,
           "color": "#02C119",
           "lado": 2,
           "escanosAnterior": 0,
@@ -5122,9 +5113,9 @@
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
-          "votos": 796,
+          "votos": 818,
           "escanos": 0,
-          "pctVotos": 0.65,
+          "pctVotos": 0.64,
           "color": "#FF8258",
           "lado": 1,
           "escanosAnterior": null,
@@ -5133,7 +5124,7 @@
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
-          "votos": 782,
+          "votos": 810,
           "escanos": 0,
           "pctVotos": 0.64,
           "color": "#7E5A41",
@@ -5143,8 +5134,8 @@
         }
       ],
       "otros": {
-        "votos": 520,
-        "pctVotos": 0.43,
+        "votos": 537,
+        "pctVotos": 0.42,
         "numCandidaturas": 4
       },
       "ultimoEscano": {
@@ -5156,13 +5147,13 @@
           "siglas": "PSOE",
           "color": "#E10819"
         },
-        "votosFaltantes": 6327,
-        "censoSinEscrutar": 90756
+        "votosFaltantes": 6510,
+        "censoSinEscrutar": 83916
       }
     },
     "33": {
       "nombre": "Asturias",
-      "pctEscrutado": 52.53,
+      "pctEscrutado": 56.01,
       "ganador": {
         "siglas": "PP",
         "color": "#0557A1",
@@ -5183,9 +5174,9 @@
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
-          "votos": 113981,
+          "votos": 121798,
           "escanos": 3,
-          "pctVotos": 33.47,
+          "pctVotos": 33.51,
           "color": "#0557A1",
           "lado": 2,
           "escanosAnterior": 3,
@@ -5194,9 +5185,9 @@
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
-          "votos": 113434,
+          "votos": 120919,
           "escanos": 3,
-          "pctVotos": 33.31,
+          "pctVotos": 33.27,
           "color": "#E10819",
           "lado": 1,
           "escanosAnterior": 2,
@@ -5205,7 +5196,7 @@
         {
           "siglas": "Vox",
           "nombre": "VOX",
-          "votos": 60175,
+          "votos": 64245,
           "escanos": 1,
           "pctVotos": 17.67,
           "color": "#02C119",
@@ -5216,9 +5207,9 @@
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
-          "votos": 37532,
+          "votos": 40118,
           "escanos": 0,
-          "pctVotos": 11.02,
+          "pctVotos": 11.04,
           "color": "#FF8258",
           "lado": 1,
           "escanosAnterior": null,
@@ -5227,9 +5218,9 @@
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
-          "votos": 3287,
+          "votos": 3500,
           "escanos": 0,
-          "pctVotos": 0.97,
+          "pctVotos": 0.96,
           "color": "#7E5A41",
           "lado": 2,
           "escanosAnterior": null,
@@ -5238,7 +5229,7 @@
         {
           "siglas": "PODEMOS",
           "nombre": "PODEMOS",
-          "votos": 2172,
+          "votos": 2317,
           "escanos": 0,
           "pctVotos": 0.64,
           "color": "#6E2585",
@@ -5248,7 +5239,7 @@
         }
       ],
       "otros": {
-        "votos": 4255,
+        "votos": 4542,
         "pctVotos": 1.25,
         "numCandidaturas": 5
       },
@@ -5261,13 +5252,13 @@
           "siglas": "FA",
           "color": "#FF8258"
         },
-        "votosFaltantes": 280,
-        "censoSinEscrutar": 396488
+        "votosFaltantes": 189,
+        "censoSinEscrutar": 367466
       }
     },
     "34": {
       "nombre": "Palencia",
-      "pctEscrutado": 68.13,
+      "pctEscrutado": 73.27,
       "ganador": {
         "siglas": "PP",
         "color": "#0557A1",
@@ -5279,9 +5270,9 @@
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
-          "votos": 30343,
+          "votos": 32407,
           "escanos": 2,
-          "pctVotos": 42.96,
+          "pctVotos": 42.72,
           "color": "#0557A1",
           "lado": 2,
           "escanosAnterior": 2,
@@ -5290,9 +5281,9 @@
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
-          "votos": 24164,
+          "votos": 26161,
           "escanos": 1,
-          "pctVotos": 34.22,
+          "pctVotos": 34.49,
           "color": "#E10819",
           "lado": 1,
           "escanosAnterior": 1,
@@ -5301,9 +5292,9 @@
         {
           "siglas": "Vox",
           "nombre": "VOX",
-          "votos": 11715,
+          "votos": 12619,
           "escanos": 0,
-          "pctVotos": 16.59,
+          "pctVotos": 16.64,
           "color": "#02C119",
           "lado": 2,
           "escanosAnterior": 0,
@@ -5312,9 +5303,9 @@
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
-          "votos": 1411,
+          "votos": 1477,
           "escanos": 0,
-          "pctVotos": 2.0,
+          "pctVotos": 1.95,
           "color": "#FF8258",
           "lado": 1,
           "escanosAnterior": null,
@@ -5323,9 +5314,9 @@
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
-          "votos": 744,
+          "votos": 805,
           "escanos": 0,
-          "pctVotos": 1.05,
+          "pctVotos": 1.06,
           "color": "#7E5A41",
           "lado": 2,
           "escanosAnterior": null,
@@ -5334,7 +5325,7 @@
         {
           "siglas": "ESCAÑOS EN BLANCO",
           "nombre": "ESCAÑOS EN BLANCO PARA DEJAR ESCAÑOS VACÍOS",
-          "votos": 257,
+          "votos": 270,
           "escanos": 0,
           "pctVotos": 0.36,
           "color": "#9AA0A6",
@@ -5344,7 +5335,7 @@
         }
       ],
       "otros": {
-        "votos": 738,
+        "votos": 790,
         "pctVotos": 1.04,
         "numCandidaturas": 5
       },
@@ -5357,13 +5348,13 @@
           "siglas": "Vox",
           "color": "#02C119"
         },
-        "votosFaltantes": 3457,
-        "censoSinEscrutar": 41015
+        "votosFaltantes": 3585,
+        "censoSinEscrutar": 34393
       }
     },
     "35": {
       "nombre": "Las Palmas",
-      "pctEscrutado": 1.13,
+      "pctEscrutado": 1.73,
       "ganador": {
         "siglas": "PSOE",
         "color": "#E10819",
@@ -5375,9 +5366,9 @@
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
-          "votos": 2086,
+          "votos": 3129,
           "escanos": 3,
-          "pctVotos": 31.01,
+          "pctVotos": 29.6,
           "color": "#E10819",
           "lado": 1,
           "escanosAnterior": 3,
@@ -5386,9 +5377,9 @@
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
-          "votos": 1672,
+          "votos": 2818,
           "escanos": 2,
-          "pctVotos": 24.86,
+          "pctVotos": 26.66,
           "color": "#0557A1",
           "lado": 2,
           "escanosAnterior": 3,
@@ -5397,9 +5388,9 @@
         {
           "siglas": "Vox",
           "nombre": "VOX",
-          "votos": 1414,
+          "votos": 2160,
           "escanos": 2,
-          "pctVotos": 21.02,
+          "pctVotos": 20.43,
           "color": "#02C119",
           "lado": 2,
           "escanosAnterior": 1,
@@ -5408,7 +5399,7 @@
         {
           "siglas": "CCa",
           "nombre": "COALICIÓN CANARIA",
-          "votos": 738,
+          "votos": 1160,
           "escanos": 1,
           "pctVotos": 10.97,
           "color": "#FFCC00",
@@ -5419,9 +5410,9 @@
         {
           "siglas": "NC-BC (+4)",
           "nombre": "NC-BC, PODEMOS, IU, SUMAR",
-          "votos": 424,
+          "votos": 693,
           "escanos": 0,
-          "pctVotos": 6.3,
+          "pctVotos": 6.56,
           "color": "#88B53D",
           "lado": 1,
           "escanosAnterior": null,
@@ -5430,9 +5421,9 @@
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
-          "votos": 225,
+          "votos": 341,
           "escanos": 0,
-          "pctVotos": 3.35,
+          "pctVotos": 3.23,
           "color": "#7E5A41",
           "lado": 2,
           "escanosAnterior": null,
@@ -5440,8 +5431,8 @@
         }
       ],
       "otros": {
-        "votos": 109,
-        "pctVotos": 1.62,
+        "votos": 179,
+        "pctVotos": 1.69,
         "numCandidaturas": 8
       },
       "ultimoEscano": {
@@ -5450,16 +5441,16 @@
           "color": "#E10819"
         },
         "aspirante": {
-          "siglas": "NC-BC (+4)",
-          "color": "#88B53D"
+          "siglas": "PP",
+          "color": "#0557A1"
         },
-        "votosFaltantes": 272,
-        "censoSinEscrutar": 863001
+        "votosFaltantes": 312,
+        "censoSinEscrutar": 857762
       }
     },
     "36": {
       "nombre": "Pontevedra",
-      "pctEscrutado": 44.92,
+      "pctEscrutado": 48.85,
       "ganador": {
         "siglas": "PP",
         "color": "#0557A1",
@@ -5480,9 +5471,9 @@
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
-          "votos": 109596,
+          "votos": 118473,
           "escanos": 3,
-          "pctVotos": 39.9,
+          "pctVotos": 39.66,
           "color": "#0557A1",
           "lado": 2,
           "escanosAnterior": 3,
@@ -5491,9 +5482,9 @@
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
-          "votos": 86792,
+          "votos": 94641,
           "escanos": 3,
-          "pctVotos": 31.6,
+          "pctVotos": 31.68,
           "color": "#E10819",
           "lado": 1,
           "escanosAnterior": 3,
@@ -5502,9 +5493,9 @@
         {
           "siglas": "BNG",
           "nombre": "BLOQUE NACIONALISTA GALEGO",
-          "votos": 45262,
+          "votos": 49676,
           "escanos": 1,
-          "pctVotos": 16.48,
+          "pctVotos": 16.63,
           "color": "#5EB5E5",
           "lado": 1,
           "escanosAnterior": 0,
@@ -5513,9 +5504,9 @@
         {
           "siglas": "Vox",
           "nombre": "VOX",
-          "votos": 19482,
+          "votos": 21150,
           "escanos": 0,
-          "pctVotos": 7.09,
+          "pctVotos": 7.08,
           "color": "#02C119",
           "lado": 2,
           "escanosAnterior": 0,
@@ -5524,9 +5515,9 @@
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
-          "votos": 5633,
+          "votos": 6199,
           "escanos": 0,
-          "pctVotos": 2.05,
+          "pctVotos": 2.07,
           "color": "#FF8258",
           "lado": 1,
           "escanosAnterior": null,
@@ -5535,7 +5526,7 @@
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
-          "votos": 2751,
+          "votos": 2990,
           "escanos": 0,
           "pctVotos": 1.0,
           "color": "#7E5A41",
@@ -5545,8 +5536,8 @@
         }
       ],
       "otros": {
-        "votos": 2184,
-        "pctVotos": 0.8,
+        "votos": 2406,
+        "pctVotos": 0.81,
         "numCandidaturas": 4
       },
       "ultimoEscano": {
@@ -5558,13 +5549,13 @@
           "siglas": "PP",
           "color": "#0557A1"
         },
-        "votosFaltantes": 6127,
-        "censoSinEscrutar": 427452
+        "votosFaltantes": 7716,
+        "censoSinEscrutar": 396996
       }
     },
     "37": {
       "nombre": "Salamanca",
-      "pctEscrutado": 51.13,
+      "pctEscrutado": 54.19,
       "ganador": {
         "siglas": "PP",
         "color": "#0557A1",
@@ -5576,9 +5567,9 @@
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
-          "votos": 52286,
+          "votos": 55417,
           "escanos": 2,
-          "pctVotos": 48.03,
+          "pctVotos": 48.04,
           "color": "#0557A1",
           "lado": 2,
           "escanosAnterior": 3,
@@ -5587,7 +5578,7 @@
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
-          "votos": 32635,
+          "votos": 34587,
           "escanos": 1,
           "pctVotos": 29.98,
           "color": "#E10819",
@@ -5598,9 +5589,9 @@
         {
           "siglas": "Vox",
           "nombre": "VOX",
-          "votos": 18416,
+          "votos": 19466,
           "escanos": 1,
-          "pctVotos": 16.92,
+          "pctVotos": 16.87,
           "color": "#02C119",
           "lado": 2,
           "escanosAnterior": 0,
@@ -5609,9 +5600,9 @@
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
-          "votos": 1785,
+          "votos": 1922,
           "escanos": 0,
-          "pctVotos": 1.64,
+          "pctVotos": 1.67,
           "color": "#FF8258",
           "lado": 1,
           "escanosAnterior": null,
@@ -5620,7 +5611,7 @@
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
-          "votos": 1011,
+          "votos": 1076,
           "escanos": 0,
           "pctVotos": 0.93,
           "color": "#7E5A41",
@@ -5631,7 +5622,7 @@
         {
           "siglas": "PREPAL",
           "nombre": "PARTIDO REGIONALISTA DEL PAÍS LEONÉS",
-          "votos": 361,
+          "votos": 382,
           "escanos": 0,
           "pctVotos": 0.33,
           "color": "#A81B4E",
@@ -5641,8 +5632,8 @@
         }
       ],
       "otros": {
-        "votos": 683,
-        "pctVotos": 0.63,
+        "votos": 737,
+        "pctVotos": 0.64,
         "numCandidaturas": 3
       },
       "ultimoEscano": {
@@ -5654,13 +5645,13 @@
           "siglas": "PP",
           "color": "#0557A1"
         },
-        "votosFaltantes": 2963,
-        "censoSinEscrutar": 131025
+        "votosFaltantes": 2982,
+        "censoSinEscrutar": 122829
       }
     },
     "38": {
       "nombre": "Santa Cruz de Tenerife",
-      "pctEscrutado": 0.48,
+      "pctEscrutado": 0.77,
       "ganador": {
         "siglas": "PP",
         "color": "#0557A1",
@@ -5685,9 +5676,9 @@
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
-          "votos": 824,
+          "votos": 1353,
           "escanos": 2,
-          "pctVotos": 28.04,
+          "pctVotos": 28.87,
           "color": "#0557A1",
           "lado": 2,
           "escanosAnterior": 3,
@@ -5696,9 +5687,9 @@
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
-          "votos": 774,
+          "votos": 1303,
           "escanos": 2,
-          "pctVotos": 26.34,
+          "pctVotos": 27.81,
           "color": "#E10819",
           "lado": 1,
           "escanosAnterior": 3,
@@ -5707,9 +5698,9 @@
         {
           "siglas": "Vox",
           "nombre": "VOX",
-          "votos": 627,
+          "votos": 949,
           "escanos": 2,
-          "pctVotos": 21.33,
+          "pctVotos": 20.25,
           "color": "#02C119",
           "lado": 2,
           "escanosAnterior": null,
@@ -5718,9 +5709,9 @@
         {
           "siglas": "CCa",
           "nombre": "COALICIÓN CANARIA",
-          "votos": 505,
+          "votos": 707,
           "escanos": 1,
-          "pctVotos": 17.18,
+          "pctVotos": 15.09,
           "color": "#FFCC00",
           "lado": 2,
           "escanosAnterior": 1,
@@ -5729,9 +5720,9 @@
         {
           "siglas": "NC-BC (+4)",
           "nombre": "NC-BC, PODEMOS, IU, SUMAR",
-          "votos": 96,
+          "votos": 160,
           "escanos": 0,
-          "pctVotos": 3.27,
+          "pctVotos": 3.41,
           "color": "#88B53D",
           "lado": 1,
           "escanosAnterior": null,
@@ -5740,9 +5731,9 @@
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
-          "votos": 63,
+          "votos": 124,
           "escanos": 0,
-          "pctVotos": 2.14,
+          "pctVotos": 2.65,
           "color": "#7E5A41",
           "lado": 2,
           "escanosAnterior": null,
@@ -5750,8 +5741,8 @@
         }
       ],
       "otros": {
-        "votos": 27,
-        "pctVotos": 0.92,
+        "votos": 41,
+        "pctVotos": 0.87,
         "numCandidaturas": 6
       },
       "ultimoEscano": {
@@ -5763,13 +5754,13 @@
           "siglas": "PP",
           "color": "#0557A1"
         },
-        "votosFaltantes": 117,
-        "censoSinEscrutar": 798081
+        "votosFaltantes": 71,
+        "censoSinEscrutar": 795709
       }
     },
     "39": {
       "nombre": "Cantabria",
-      "pctEscrutado": 57.29,
+      "pctEscrutado": 60.33,
       "ganador": {
         "siglas": "PP",
         "color": "#0557A1",
@@ -5790,9 +5781,9 @@
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
-          "votos": 92574,
+          "votos": 97664,
           "escanos": 2,
-          "pctVotos": 42.78,
+          "pctVotos": 42.88,
           "color": "#0557A1",
           "lado": 2,
           "escanosAnterior": 2,
@@ -5801,9 +5792,9 @@
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
-          "votos": 76165,
+          "votos": 79999,
           "escanos": 2,
-          "pctVotos": 35.2,
+          "pctVotos": 35.12,
           "color": "#E10819",
           "lado": 1,
           "escanosAnterior": 2,
@@ -5812,7 +5803,7 @@
         {
           "siglas": "Vox",
           "nombre": "VOX",
-          "votos": 35775,
+          "votos": 37643,
           "escanos": 1,
           "pctVotos": 16.53,
           "color": "#02C119",
@@ -5823,9 +5814,9 @@
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
-          "votos": 5638,
+          "votos": 5889,
           "escanos": 0,
-          "pctVotos": 2.61,
+          "pctVotos": 2.59,
           "color": "#FF8258",
           "lado": 1,
           "escanosAnterior": null,
@@ -5834,9 +5825,9 @@
         {
           "siglas": "FO",
           "nombre": "FRENTE OBRERO",
-          "votos": 1059,
+          "votos": 1089,
           "escanos": 0,
-          "pctVotos": 0.49,
+          "pctVotos": 0.48,
           "color": "#9AA0A6",
           "lado": 2,
           "escanosAnterior": null,
@@ -5845,9 +5836,9 @@
         {
           "siglas": "PODEMOS",
           "nombre": "PODEMOS",
-          "votos": 1013,
+          "votos": 1053,
           "escanos": 0,
-          "pctVotos": 0.47,
+          "pctVotos": 0.46,
           "color": "#6E2585",
           "lado": 1,
           "escanosAnterior": null,
@@ -5855,7 +5846,7 @@
         }
       ],
       "otros": {
-        "votos": 525,
+        "votos": 558,
         "pctVotos": 0.24,
         "numCandidaturas": 1
       },
@@ -5868,13 +5859,13 @@
           "siglas": "PP",
           "color": "#0557A1"
         },
-        "votosFaltantes": 14752,
-        "censoSinEscrutar": 202082
+        "votosFaltantes": 15266,
+        "censoSinEscrutar": 187697
       }
     },
     "40": {
       "nombre": "Segovia",
-      "pctEscrutado": 46.31,
+      "pctEscrutado": 52.05,
       "ganador": {
         "siglas": "PP",
         "color": "#0557A1",
@@ -5886,9 +5877,9 @@
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
-          "votos": 19797,
+          "votos": 22047,
           "escanos": 2,
-          "pctVotos": 44.86,
+          "pctVotos": 44.46,
           "color": "#0557A1",
           "lado": 2,
           "escanosAnterior": 2,
@@ -5897,9 +5888,9 @@
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
-          "votos": 13742,
+          "votos": 15521,
           "escanos": 1,
-          "pctVotos": 31.14,
+          "pctVotos": 31.3,
           "color": "#E10819",
           "lado": 1,
           "escanosAnterior": 1,
@@ -5908,9 +5899,9 @@
         {
           "siglas": "Vox",
           "nombre": "VOX",
-          "votos": 7637,
+          "votos": 8653,
           "escanos": 0,
-          "pctVotos": 17.31,
+          "pctVotos": 17.45,
           "color": "#02C119",
           "lado": 2,
           "escanosAnterior": 0,
@@ -5919,9 +5910,9 @@
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
-          "votos": 1195,
+          "votos": 1347,
           "escanos": 0,
-          "pctVotos": 2.71,
+          "pctVotos": 2.72,
           "color": "#FF8258",
           "lado": 1,
           "escanosAnterior": null,
@@ -5930,9 +5921,9 @@
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
-          "votos": 465,
+          "votos": 551,
           "escanos": 0,
-          "pctVotos": 1.05,
+          "pctVotos": 1.11,
           "color": "#7E5A41",
           "lado": 2,
           "escanosAnterior": null,
@@ -5941,9 +5932,9 @@
         {
           "siglas": "PODEMOS",
           "nombre": "PODEMOS",
-          "votos": 179,
+          "votos": 212,
           "escanos": 0,
-          "pctVotos": 0.41,
+          "pctVotos": 0.43,
           "color": "#6E2585",
           "lado": 1,
           "escanosAnterior": null,
@@ -5951,7 +5942,7 @@
         }
       ],
       "otros": {
-        "votos": 393,
+        "votos": 440,
         "pctVotos": 0.89,
         "numCandidaturas": 4
       },
@@ -5964,13 +5955,13 @@
           "siglas": "Vox",
           "color": "#02C119"
         },
-        "votosFaltantes": 2262,
-        "censoSinEscrutar": 62951
+        "votosFaltantes": 2371,
+        "censoSinEscrutar": 56220
       }
     },
     "41": {
       "nombre": "Sevilla",
-      "pctEscrutado": 46.11,
+      "pctEscrutado": 50.15,
       "ganador": {
         "siglas": "PP",
         "color": "#0557A1",
@@ -5991,9 +5982,9 @@
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
-          "votos": 173112,
+          "votos": 189127,
           "escanos": 4,
-          "pctVotos": 30.46,
+          "pctVotos": 30.58,
           "color": "#0557A1",
           "lado": 2,
           "escanosAnterior": 4,
@@ -6002,9 +5993,9 @@
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
-          "votos": 172910,
+          "votos": 187635,
           "escanos": 4,
-          "pctVotos": 30.43,
+          "pctVotos": 30.34,
           "color": "#E10819",
           "lado": 1,
           "escanosAnterior": 5,
@@ -6013,9 +6004,9 @@
         {
           "siglas": "Vox",
           "nombre": "VOX",
-          "votos": 93817,
+          "votos": 102170,
           "escanos": 2,
-          "pctVotos": 16.51,
+          "pctVotos": 16.52,
           "color": "#02C119",
           "lado": 2,
           "escanosAnterior": 1,
@@ -6024,9 +6015,9 @@
         {
           "siglas": "ADELANTE ANDALUCÍA",
           "nombre": "Adelante Andalucía",
-          "votos": 82297,
+          "votos": 89402,
           "escanos": 2,
-          "pctVotos": 14.48,
+          "pctVotos": 14.45,
           "color": "#24C87E",
           "lado": 1,
           "escanosAnterior": null,
@@ -6035,9 +6026,9 @@
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
-          "votos": 17515,
+          "votos": 19094,
           "escanos": 0,
-          "pctVotos": 3.08,
+          "pctVotos": 3.09,
           "color": "#FF8258",
           "lado": 1,
           "escanosAnterior": null,
@@ -6046,9 +6037,9 @@
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
-          "votos": 14969,
+          "votos": 16314,
           "escanos": 0,
-          "pctVotos": 2.63,
+          "pctVotos": 2.64,
           "color": "#7E5A41",
           "lado": 2,
           "escanosAnterior": null,
@@ -6056,8 +6047,8 @@
         }
       ],
       "otros": {
-        "votos": 7007,
-        "pctVotos": 1.23,
+        "votos": 7512,
+        "pctVotos": 1.21,
         "numCandidaturas": 5
       },
       "ultimoEscano": {
@@ -6069,13 +6060,13 @@
           "siglas": "FA",
           "color": "#FF8258"
         },
-        "votosFaltantes": 23634,
-        "censoSinEscrutar": 842306
+        "votosFaltantes": 25608,
+        "censoSinEscrutar": 779275
       }
     },
     "42": {
       "nombre": "Soria",
-      "pctEscrutado": 49.05,
+      "pctEscrutado": 51.65,
       "ganador": {
         "siglas": "PP",
         "color": "#0557A1",
@@ -6096,9 +6087,9 @@
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
-          "votos": 12174,
+          "votos": 12728,
           "escanos": 1,
-          "pctVotos": 45.97,
+          "pctVotos": 45.67,
           "color": "#0557A1",
           "lado": 2,
           "escanosAnterior": 1,
@@ -6107,9 +6098,9 @@
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
-          "votos": 8212,
+          "votos": 8688,
           "escanos": 1,
-          "pctVotos": 31.01,
+          "pctVotos": 31.17,
           "color": "#E10819",
           "lado": 1,
           "escanosAnterior": 1,
@@ -6118,9 +6109,9 @@
         {
           "siglas": "Vox",
           "nombre": "VOX",
-          "votos": 3046,
+          "votos": 3187,
           "escanos": 0,
-          "pctVotos": 11.5,
+          "pctVotos": 11.44,
           "color": "#02C119",
           "lado": 2,
           "escanosAnterior": 0,
@@ -6129,9 +6120,9 @@
         {
           "siglas": "SORIA ¡YA!",
           "nombre": "SORIA ¡YA!",
-          "votos": 1927,
+          "votos": 2082,
           "escanos": 0,
-          "pctVotos": 7.28,
+          "pctVotos": 7.47,
           "color": "#111111",
           "lado": 1,
           "escanosAnterior": 0,
@@ -6140,9 +6131,9 @@
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
-          "votos": 382,
+          "votos": 406,
           "escanos": 0,
-          "pctVotos": 1.44,
+          "pctVotos": 1.46,
           "color": "#FF8258",
           "lado": 1,
           "escanosAnterior": null,
@@ -6151,7 +6142,7 @@
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
-          "votos": 167,
+          "votos": 176,
           "escanos": 0,
           "pctVotos": 0.63,
           "color": "#7E5A41",
@@ -6161,8 +6152,8 @@
         }
       ],
       "otros": {
-        "votos": 210,
-        "pctVotos": 0.79,
+        "votos": 223,
+        "pctVotos": 0.8,
         "numCandidaturas": 5
       },
       "ultimoEscano": {
@@ -6174,13 +6165,13 @@
           "siglas": "PP",
           "color": "#0557A1"
         },
-        "votosFaltantes": 4251,
-        "censoSinEscrutar": 34651
+        "votosFaltantes": 4649,
+        "censoSinEscrutar": 32882
       }
     },
     "43": {
       "nombre": "Tarragona",
-      "pctEscrutado": 55.16,
+      "pctEscrutado": 58.82,
       "ganador": {
         "siglas": "PSOE",
         "color": "#E10819",
@@ -6201,9 +6192,9 @@
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
-          "votos": 73664,
+          "votos": 78328,
           "escanos": 2,
-          "pctVotos": 29.93,
+          "pctVotos": 29.87,
           "color": "#E10819",
           "lado": 1,
           "escanosAnterior": 2,
@@ -6212,9 +6203,9 @@
         {
           "siglas": "ERC",
           "nombre": "ESQUERRA REPUBLICANA DE CATALUNYA",
-          "votos": 53907,
+          "votos": 57561,
           "escanos": 2,
-          "pctVotos": 21.9,
+          "pctVotos": 21.95,
           "color": "#FFB400",
           "lado": 1,
           "escanosAnterior": 1,
@@ -6223,9 +6214,9 @@
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
-          "votos": 37151,
+          "votos": 39388,
           "escanos": 1,
-          "pctVotos": 15.09,
+          "pctVotos": 15.02,
           "color": "#0557A1",
           "lado": 2,
           "escanosAnterior": 1,
@@ -6234,9 +6225,9 @@
         {
           "siglas": "Vox",
           "nombre": "VOX",
-          "votos": 35680,
+          "votos": 38135,
           "escanos": 1,
-          "pctVotos": 14.5,
+          "pctVotos": 14.54,
           "color": "#02C119",
           "lado": 2,
           "escanosAnterior": 0,
@@ -6245,9 +6236,9 @@
         {
           "siglas": "JxCAT - JUNTS",
           "nombre": "JUNTS PER CATALUNYA - JUNTS",
-          "votos": 22488,
+          "votos": 23994,
           "escanos": 0,
-          "pctVotos": 9.14,
+          "pctVotos": 9.15,
           "color": "#0B8457",
           "lado": 2,
           "escanosAnterior": 1,
@@ -6256,9 +6247,9 @@
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
-          "votos": 10437,
+          "votos": 11172,
           "escanos": 0,
-          "pctVotos": 4.24,
+          "pctVotos": 4.26,
           "color": "#FF8258",
           "lado": 1,
           "escanosAnterior": null,
@@ -6266,8 +6257,8 @@
         }
       ],
       "otros": {
-        "votos": 9934,
-        "pctVotos": 4.04,
+        "votos": 10617,
+        "pctVotos": 4.05,
         "numCandidaturas": 7
       },
       "ultimoEscano": {
@@ -6279,13 +6270,13 @@
           "siglas": "JxCAT - JUNTS",
           "color": "#0B8457"
         },
-        "votosFaltantes": 4466,
-        "censoSinEscrutar": 268779
+        "votosFaltantes": 4787,
+        "censoSinEscrutar": 246854
       }
     },
     "44": {
       "nombre": "Teruel",
-      "pctEscrutado": 67.61,
+      "pctEscrutado": 72.42,
       "ganador": {
         "siglas": "PP",
         "color": "#0557A1",
@@ -6310,9 +6301,9 @@
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
-          "votos": 19631,
+          "votos": 21076,
           "escanos": 1,
-          "pctVotos": 36.3,
+          "pctVotos": 36.37,
           "color": "#0557A1",
           "lado": 2,
           "escanosAnterior": 2,
@@ -6321,9 +6312,9 @@
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
-          "votos": 17777,
+          "votos": 19053,
           "escanos": 1,
-          "pctVotos": 32.87,
+          "pctVotos": 32.88,
           "color": "#E10819",
           "lado": 1,
           "escanosAnterior": 1,
@@ -6332,9 +6323,9 @@
         {
           "siglas": "Vox",
           "nombre": "VOX",
-          "votos": 10219,
+          "votos": 10919,
           "escanos": 1,
-          "pctVotos": 18.9,
+          "pctVotos": 18.84,
           "color": "#02C119",
           "lado": 2,
           "escanosAnterior": 0,
@@ -6343,7 +6334,7 @@
         {
           "siglas": "¡TERUEL EXISTE!",
           "nombre": "AGRUPACIÓN DE ELECTORES ¡TERUEL EXISTE!",
-          "votos": 4430,
+          "votos": 4744,
           "escanos": 0,
           "pctVotos": 8.19,
           "color": "#5B8C5A",
@@ -6354,9 +6345,9 @@
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
-          "votos": 648,
+          "votos": 700,
           "escanos": 0,
-          "pctVotos": 1.2,
+          "pctVotos": 1.21,
           "color": "#7E5A41",
           "lado": 2,
           "escanosAnterior": null,
@@ -6365,7 +6356,7 @@
         {
           "siglas": "PODEMOS",
           "nombre": "PODEMOS",
-          "votos": 258,
+          "votos": 276,
           "escanos": 0,
           "pctVotos": 0.48,
           "color": "#6E2585",
@@ -6375,7 +6366,7 @@
         }
       ],
       "otros": {
-        "votos": 459,
+        "votos": 492,
         "pctVotos": 0.85,
         "numCandidaturas": 4
       },
@@ -6388,13 +6379,13 @@
           "siglas": "PP",
           "color": "#0557A1"
         },
-        "votosFaltantes": 808,
-        "censoSinEscrutar": 32496
+        "votosFaltantes": 763,
+        "censoSinEscrutar": 27674
       }
     },
     "45": {
       "nombre": "Toledo",
-      "pctEscrutado": 38.63,
+      "pctEscrutado": 42.62,
       "ganador": {
         "siglas": "PP",
         "color": "#0557A1",
@@ -6406,7 +6397,7 @@
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
-          "votos": 63904,
+          "votos": 70587,
           "escanos": 3,
           "pctVotos": 37.6,
           "color": "#0557A1",
@@ -6417,9 +6408,9 @@
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
-          "votos": 54871,
+          "votos": 60716,
           "escanos": 2,
-          "pctVotos": 32.29,
+          "pctVotos": 32.34,
           "color": "#E10819",
           "lado": 1,
           "escanosAnterior": 2,
@@ -6428,9 +6419,9 @@
         {
           "siglas": "Vox",
           "nombre": "VOX",
-          "votos": 39937,
+          "votos": 44005,
           "escanos": 1,
-          "pctVotos": 23.5,
+          "pctVotos": 23.44,
           "color": "#02C119",
           "lado": 2,
           "escanosAnterior": 1,
@@ -6439,9 +6430,9 @@
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
-          "votos": 4341,
+          "votos": 4837,
           "escanos": 0,
-          "pctVotos": 2.55,
+          "pctVotos": 2.58,
           "color": "#FF8258",
           "lado": 1,
           "escanosAnterior": null,
@@ -6450,9 +6441,9 @@
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
-          "votos": 2987,
+          "votos": 3280,
           "escanos": 0,
-          "pctVotos": 1.76,
+          "pctVotos": 1.75,
           "color": "#7E5A41",
           "lado": 2,
           "escanosAnterior": null,
@@ -6461,9 +6452,9 @@
         {
           "siglas": "PODEMOS",
           "nombre": "PODEMOS",
-          "votos": 653,
+          "votos": 729,
           "escanos": 0,
-          "pctVotos": 0.38,
+          "pctVotos": 0.39,
           "color": "#6E2585",
           "lado": 1,
           "escanosAnterior": null,
@@ -6471,7 +6462,7 @@
         }
       ],
       "otros": {
-        "votos": 1025,
+        "votos": 1131,
         "pctVotos": 0.6,
         "numCandidaturas": 3
       },
@@ -6484,13 +6475,13 @@
           "siglas": "Vox",
           "color": "#02C119"
         },
-        "votosFaltantes": 2666,
-        "censoSinEscrutar": 339892
+        "votosFaltantes": 3054,
+        "censoSinEscrutar": 317794
       }
     },
     "46": {
       "nombre": "València/Valencia",
-      "pctEscrutado": 45.31,
+      "pctEscrutado": 49.1,
       "ganador": {
         "siglas": "PP",
         "color": "#0557A1",
@@ -6502,9 +6493,9 @@
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
-          "votos": 239306,
+          "votos": 259004,
           "escanos": 6,
-          "pctVotos": 32.98,
+          "pctVotos": 32.94,
           "color": "#0557A1",
           "lado": 2,
           "escanosAnterior": 6,
@@ -6513,9 +6504,9 @@
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
-          "votos": 195700,
+          "votos": 212410,
           "escanos": 5,
-          "pctVotos": 26.97,
+          "pctVotos": 27.01,
           "color": "#E10819",
           "lado": 1,
           "escanosAnterior": 5,
@@ -6524,9 +6515,9 @@
         {
           "siglas": "Vox",
           "nombre": "VOX",
-          "votos": 140296,
+          "votos": 151719,
           "escanos": 3,
-          "pctVotos": 19.34,
+          "pctVotos": 19.29,
           "color": "#02C119",
           "lado": 2,
           "escanosAnterior": 2,
@@ -6535,9 +6526,9 @@
         {
           "siglas": "Compromís (+3)",
           "nombre": "COMPROMÍS, EUPV, PODEM, ERPV",
-          "votos": 112999,
+          "votos": 122887,
           "escanos": 2,
-          "pctVotos": 15.57,
+          "pctVotos": 15.63,
           "color": "#F3581F",
           "lado": 1,
           "escanosAnterior": null,
@@ -6546,9 +6537,9 @@
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
-          "votos": 14634,
+          "votos": 15796,
           "escanos": 0,
-          "pctVotos": 2.02,
+          "pctVotos": 2.01,
           "color": "#7E5A41",
           "lado": 2,
           "escanosAnterior": null,
@@ -6557,7 +6548,7 @@
         {
           "siglas": "PACMA",
           "nombre": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
-          "votos": 4382,
+          "votos": 4753,
           "escanos": 0,
           "pctVotos": 0.6,
           "color": "#9AA0A6",
@@ -6567,8 +6558,8 @@
         }
       ],
       "otros": {
-        "votos": 8672,
-        "pctVotos": 1.2,
+        "votos": 9360,
+        "pctVotos": 1.19,
         "numCandidaturas": 7
       },
       "ultimoEscano": {
@@ -6580,13 +6571,13 @@
           "siglas": "Compromís (+3)",
           "color": "#F3581F"
         },
-        "votosFaltantes": 4422,
-        "censoSinEscrutar": 1085044
+        "votosFaltantes": 4560,
+        "censoSinEscrutar": 1010272
       }
     },
     "47": {
       "nombre": "Valladolid",
-      "pctEscrutado": 70.9,
+      "pctEscrutado": 73.71,
       "ganador": {
         "siglas": "PP",
         "color": "#0557A1",
@@ -6607,7 +6598,7 @@
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
-          "votos": 107081,
+          "votos": 111440,
           "escanos": 2,
           "pctVotos": 43.68,
           "color": "#0557A1",
@@ -6618,9 +6609,9 @@
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
-          "votos": 80789,
+          "votos": 84143,
           "escanos": 2,
-          "pctVotos": 32.95,
+          "pctVotos": 32.98,
           "color": "#E10819",
           "lado": 1,
           "escanosAnterior": 2,
@@ -6629,9 +6620,9 @@
         {
           "siglas": "Vox",
           "nombre": "VOX",
-          "votos": 39410,
+          "votos": 40896,
           "escanos": 1,
-          "pctVotos": 16.08,
+          "pctVotos": 16.03,
           "color": "#02C119",
           "lado": 2,
           "escanosAnterior": 1,
@@ -6640,9 +6631,9 @@
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
-          "votos": 6632,
+          "votos": 6940,
           "escanos": 0,
-          "pctVotos": 2.71,
+          "pctVotos": 2.72,
           "color": "#FF8258",
           "lado": 1,
           "escanosAnterior": null,
@@ -6651,9 +6642,9 @@
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
-          "votos": 2644,
+          "votos": 2738,
           "escanos": 0,
-          "pctVotos": 1.08,
+          "pctVotos": 1.07,
           "color": "#7E5A41",
           "lado": 2,
           "escanosAnterior": null,
@@ -6662,7 +6653,7 @@
         {
           "siglas": "PODEMOS",
           "nombre": "PODEMOS",
-          "votos": 988,
+          "votos": 1025,
           "escanos": 0,
           "pctVotos": 0.4,
           "color": "#6E2585",
@@ -6672,7 +6663,7 @@
         }
       ],
       "otros": {
-        "votos": 3739,
+        "votos": 3893,
         "pctVotos": 1.53,
         "numCandidaturas": 7
       },
@@ -6685,13 +6676,13 @@
           "siglas": "PP",
           "color": "#0557A1"
         },
-        "votosFaltantes": 11150,
-        "censoSinEscrutar": 122920
+        "votosFaltantes": 11249,
+        "censoSinEscrutar": 111028
       }
     },
     "48": {
       "nombre": "Bizkaia",
-      "pctEscrutado": 87.4,
+      "pctEscrutado": 88.29,
       "ganador": {
         "siglas": "PSOE",
         "color": "#E10819",
@@ -6703,9 +6694,9 @@
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
-          "votos": 180061,
+          "votos": 182088,
           "escanos": 3,
-          "pctVotos": 28.54,
+          "pctVotos": 28.57,
           "color": "#E10819",
           "lado": 1,
           "escanosAnterior": 2,
@@ -6714,9 +6705,9 @@
         {
           "siglas": "EH Bildu",
           "nombre": "EUSKAL HERRIA BILDU",
-          "votos": 176474,
+          "votos": 178324,
           "escanos": 2,
-          "pctVotos": 27.97,
+          "pctVotos": 27.98,
           "color": "#A4CE4E",
           "lado": 1,
           "escanosAnterior": 2,
@@ -6725,9 +6716,9 @@
         {
           "siglas": "EAJ-PNV",
           "nombre": "EUZKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO",
-          "votos": 130450,
+          "votos": 131699,
           "escanos": 2,
-          "pctVotos": 20.68,
+          "pctVotos": 20.66,
           "color": "#00843D",
           "lado": 2,
           "escanosAnterior": 2,
@@ -6736,9 +6727,9 @@
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
-          "votos": 91838,
+          "votos": 92564,
           "escanos": 1,
-          "pctVotos": 14.56,
+          "pctVotos": 14.52,
           "color": "#0557A1",
           "lado": 2,
           "escanosAnterior": 1,
@@ -6747,9 +6738,9 @@
         {
           "siglas": "Vox",
           "nombre": "VOX",
-          "votos": 22022,
+          "votos": 22291,
           "escanos": 0,
-          "pctVotos": 3.49,
+          "pctVotos": 3.5,
           "color": "#02C119",
           "lado": 2,
           "escanosAnterior": 0,
@@ -6758,7 +6749,7 @@
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
-          "votos": 16841,
+          "votos": 17019,
           "escanos": 0,
           "pctVotos": 2.67,
           "color": "#FF8258",
@@ -6768,7 +6759,7 @@
         }
       ],
       "otros": {
-        "votos": 7674,
+        "votos": 7744,
         "pctVotos": 1.22,
         "numCandidaturas": 5
       },
@@ -6781,13 +6772,13 @@
           "siglas": "EH Bildu",
           "color": "#A4CE4E"
         },
-        "votosFaltantes": 3588,
-        "censoSinEscrutar": 114505
+        "votosFaltantes": 3765,
+        "censoSinEscrutar": 106401
       }
     },
     "49": {
       "nombre": "Zamora",
-      "pctEscrutado": 58.79,
+      "pctEscrutado": 60.3,
       "ganador": {
         "siglas": "PP",
         "color": "#0557A1",
@@ -6799,9 +6790,9 @@
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
-          "votos": 27630,
+          "votos": 28401,
           "escanos": 2,
-          "pctVotos": 43.98,
+          "pctVotos": 44.09,
           "color": "#0557A1",
           "lado": 2,
           "escanosAnterior": 2,
@@ -6810,9 +6801,9 @@
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
-          "votos": 20648,
+          "votos": 21101,
           "escanos": 1,
-          "pctVotos": 32.87,
+          "pctVotos": 32.76,
           "color": "#E10819",
           "lado": 1,
           "escanosAnterior": 1,
@@ -6821,9 +6812,9 @@
         {
           "siglas": "Vox",
           "nombre": "VOX",
-          "votos": 10999,
+          "votos": 11273,
           "escanos": 0,
-          "pctVotos": 17.51,
+          "pctVotos": 17.5,
           "color": "#02C119",
           "lado": 2,
           "escanosAnterior": 0,
@@ -6832,9 +6823,9 @@
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
-          "votos": 1054,
+          "votos": 1076,
           "escanos": 0,
-          "pctVotos": 1.68,
+          "pctVotos": 1.67,
           "color": "#FF8258",
           "lado": 1,
           "escanosAnterior": null,
@@ -6843,9 +6834,9 @@
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
-          "votos": 678,
+          "votos": 707,
           "escanos": 0,
-          "pctVotos": 1.08,
+          "pctVotos": 1.1,
           "color": "#7E5A41",
           "lado": 2,
           "escanosAnterior": null,
@@ -6854,9 +6845,9 @@
         {
           "siglas": "PREPAL",
           "nombre": "PARTIDO REGIONALISTA DEL PAÍS LEONÉS",
-          "votos": 355,
+          "votos": 362,
           "escanos": 0,
-          "pctVotos": 0.57,
+          "pctVotos": 0.56,
           "color": "#A81B4E",
           "lado": 1,
           "escanosAnterior": 0,
@@ -6864,7 +6855,7 @@
         }
       ],
       "otros": {
-        "votos": 512,
+        "votos": 527,
         "pctVotos": 0.82,
         "numCandidaturas": 3
       },
@@ -6877,13 +6868,13 @@
           "siglas": "Vox",
           "color": "#02C119"
         },
-        "votosFaltantes": 2817,
-        "censoSinEscrutar": 56924
+        "votosFaltantes": 2928,
+        "censoSinEscrutar": 54836
       }
     },
     "50": {
       "nombre": "Zaragoza",
-      "pctEscrutado": 66.05,
+      "pctEscrutado": 69.46,
       "ganador": {
         "siglas": "PP",
         "color": "#0557A1",
@@ -6895,9 +6886,9 @@
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
-          "votos": 141070,
+          "votos": 148475,
           "escanos": 3,
-          "pctVotos": 36.64,
+          "pctVotos": 36.69,
           "color": "#0557A1",
           "lado": 2,
           "escanosAnterior": 3,
@@ -6906,9 +6897,9 @@
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
-          "votos": 104880,
+          "votos": 110081,
           "escanos": 2,
-          "pctVotos": 27.24,
+          "pctVotos": 27.21,
           "color": "#E10819",
           "lado": 1,
           "escanosAnterior": 2,
@@ -6917,9 +6908,9 @@
         {
           "siglas": "Vox",
           "nombre": "VOX",
-          "votos": 71475,
+          "votos": 75247,
           "escanos": 1,
-          "pctVotos": 18.56,
+          "pctVotos": 18.6,
           "color": "#02C119",
           "lado": 2,
           "escanosAnterior": 1,
@@ -6928,9 +6919,9 @@
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
-          "votos": 50018,
+          "votos": 52358,
           "escanos": 1,
-          "pctVotos": 12.99,
+          "pctVotos": 12.94,
           "color": "#FF8258",
           "lado": 1,
           "escanosAnterior": null,
@@ -6939,7 +6930,7 @@
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
-          "votos": 5398,
+          "votos": 5667,
           "escanos": 0,
           "pctVotos": 1.4,
           "color": "#7E5A41",
@@ -6950,9 +6941,9 @@
         {
           "siglas": "FO",
           "nombre": "FRENTE OBRERO",
-          "votos": 1987,
+          "votos": 2083,
           "escanos": 0,
-          "pctVotos": 0.52,
+          "pctVotos": 0.51,
           "color": "#9AA0A6",
           "lado": 2,
           "escanosAnterior": null,
@@ -6960,7 +6951,7 @@
         }
       ],
       "otros": {
-        "votos": 3425,
+        "votos": 3585,
         "pctVotos": 0.89,
         "numCandidaturas": 4
       },
@@ -6973,13 +6964,13 @@
           "siglas": "Vox",
           "color": "#02C119"
         },
-        "votosFaltantes": 22572,
-        "censoSinEscrutar": 247761
+        "votosFaltantes": 23737,
+        "censoSinEscrutar": 222931
       }
     },
     "51": {
       "nombre": "Ceuta",
-      "pctEscrutado": 21.2,
+      "pctEscrutado": 25.67,
       "ganador": {
         "siglas": "PP",
         "color": "#0557A1",
@@ -6991,9 +6982,9 @@
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
-          "votos": 4898,
+          "votos": 5657,
           "escanos": 1,
-          "pctVotos": 49.68,
+          "pctVotos": 47.78,
           "color": "#0557A1",
           "lado": 2,
           "escanosAnterior": 1,
@@ -7002,9 +6993,9 @@
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
-          "votos": 2886,
+          "votos": 3881,
           "escanos": 0,
-          "pctVotos": 29.27,
+          "pctVotos": 32.78,
           "color": "#E10819",
           "lado": 1,
           "escanosAnterior": 0,
@@ -7013,9 +7004,9 @@
         {
           "siglas": "Vox",
           "nombre": "VOX",
-          "votos": 1808,
+          "votos": 1994,
           "escanos": 0,
-          "pctVotos": 18.34,
+          "pctVotos": 16.84,
           "color": "#02C119",
           "lado": 2,
           "escanosAnterior": 0,
@@ -7024,9 +7015,9 @@
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
-          "votos": 73,
+          "votos": 80,
           "escanos": 0,
-          "pctVotos": 0.74,
+          "pctVotos": 0.68,
           "color": "#7E5A41",
           "lado": 2,
           "escanosAnterior": null,
@@ -7035,7 +7026,7 @@
         {
           "siglas": "PODEMOS",
           "nombre": "PODEMOS",
-          "votos": 46,
+          "votos": 56,
           "escanos": 0,
           "pctVotos": 0.47,
           "color": "#6E2585",
@@ -7046,9 +7037,9 @@
         {
           "siglas": "FRENTE OBRERO",
           "nombre": "FRENTE OBRERO",
-          "votos": 36,
+          "votos": 47,
           "escanos": 0,
-          "pctVotos": 0.37,
+          "pctVotos": 0.4,
           "color": "#9AA0A6",
           "lado": 2,
           "escanosAnterior": null,
@@ -7069,13 +7060,13 @@
           "siglas": "PSOE",
           "color": "#E10819"
         },
-        "votosFaltantes": 2013,
-        "censoSinEscrutar": 49037
+        "votosFaltantes": 1777,
+        "censoSinEscrutar": 46254
       }
     },
     "52": {
       "nombre": "Melilla",
-      "pctEscrutado": 9.29,
+      "pctEscrutado": 11.7,
       "ganador": {
         "siglas": "PSOE",
         "color": "#E10819",
@@ -7087,9 +7078,9 @@
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
-          "votos": 2269,
+          "votos": 2779,
           "escanos": 1,
-          "pctVotos": 66.0,
+          "pctVotos": 62.86,
           "color": "#E10819",
           "lado": 1,
           "escanosAnterior": 0,
@@ -7098,9 +7089,9 @@
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
-          "votos": 879,
+          "votos": 1226,
           "escanos": 0,
-          "pctVotos": 25.57,
+          "pctVotos": 27.73,
           "color": "#0557A1",
           "lado": 2,
           "escanosAnterior": 1,
@@ -7109,9 +7100,9 @@
         {
           "siglas": "Vox",
           "nombre": "VOX",
-          "votos": 237,
+          "votos": 335,
           "escanos": 0,
-          "pctVotos": 6.89,
+          "pctVotos": 7.58,
           "color": "#02C119",
           "lado": 2,
           "escanosAnterior": 0,
@@ -7120,9 +7111,9 @@
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
-          "votos": 19,
+          "votos": 36,
           "escanos": 0,
-          "pctVotos": 0.55,
+          "pctVotos": 0.81,
           "color": "#7E5A41",
           "lado": 2,
           "escanosAnterior": null,
@@ -7131,9 +7122,9 @@
         {
           "siglas": "FO",
           "nombre": "FRENTE OBRERO",
-          "votos": 4,
+          "votos": 7,
           "escanos": 0,
-          "pctVotos": 0.12,
+          "pctVotos": 0.16,
           "color": "#9AA0A6",
           "lado": 2,
           "escanosAnterior": null,
@@ -7154,8 +7145,8 @@
           "siglas": "PP",
           "color": "#0557A1"
         },
-        "votosFaltantes": 1391,
-        "censoSinEscrutar": 51782
+        "votosFaltantes": 1554,
+        "censoSinEscrutar": 50410
       }
     }
   }
