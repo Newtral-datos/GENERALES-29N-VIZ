@@ -1,0 +1,3024 @@
+{
+  "_guia": "Participación 29N. Tres cortes por ámbito: 14:00, 18:00 y cierre. Un corte con `participacionPct` en null es un corte PENDIENTE, no un 0 % — si lo pones a 0 el panel lo pinta como dato real. El % de cierre se calcula sobre censo escrutado, no sobre el censo total (si no, empieza la noche muy bajo y parece que la participación baja); el crudo sobre censo total va aparte en `pctSobreCensoTotal`. Los `participacionPctAnterior` salen de referencia/avances-23j.json, porque la API no publica avances de la convocatoria anterior. Un corte con `corregidoAMano` lleva un porcentaje puesto a mano en referencia/correcciones-participacion.json y el calculado queda en `participacionPctCalculado`.",
+  "nacional": {
+    "fecha": "2026-11-29",
+    "horaTotalizacion": "14:01",
+    "censo": 35953542,
+    "votantes": null,
+    "participacionPct": null,
+    "pctSobreCensoTotal": null,
+    "pctEscrutado": null,
+    "censoAnterior": 35141198,
+    "votantesAnterior": 24744222,
+    "participacionPctAnterior": 70.41,
+    "censoAnteriorConCera": 37469458,
+    "participacionPctAnteriorConCera": 66.59,
+    "mesas": 61033,
+    "mesasConstituidas": 61033,
+    "avances": [
+      {
+        "hora": "14:00",
+        "etiqueta": "Primer avance",
+        "votantes": 809305,
+        "participacionPct": 45.03,
+        "pctSobreCensoTotal": 2.25,
+        "pctMesasNotificadas": 5.17,
+        "mesasNotificadas": 3153,
+        "participacionPctAnterior": 40.48
+      },
+      {
+        "hora": "18:00",
+        "etiqueta": "Segundo avance",
+        "votantes": null,
+        "participacionPct": null,
+        "pctSobreCensoTotal": null,
+        "pctMesasNotificadas": null,
+        "mesasNotificadas": null,
+        "participacionPctAnterior": 53.13,
+        "arrastrado": {
+          "hora": "14:00",
+          "etiqueta": "Primer avance",
+          "votantes": 809305,
+          "participacionPct": 45.03
+        }
+      },
+      {
+        "hora": "Cierre",
+        "etiqueta": "Cierre de la jornada",
+        "votantes": null,
+        "participacionPct": null,
+        "pctSobreCensoTotal": null,
+        "pctEscrutado": null,
+        "pctMesasNotificadas": null,
+        "mesasNotificadas": null,
+        "participacionPctAnterior": 70.41
+      }
+    ]
+  },
+  "provincias": {
+    "01": {
+      "fecha": "2026-11-29",
+      "horaTotalizacion": "14:01",
+      "censo": 256960,
+      "votantes": null,
+      "participacionPct": null,
+      "pctSobreCensoTotal": null,
+      "pctEscrutado": null,
+      "censoAnterior": 252058,
+      "votantesAnterior": 169441,
+      "participacionPctAnterior": 67.22,
+      "censoAnteriorConCera": 260214,
+      "participacionPctAnteriorConCera": 65.54,
+      "mesas": 422,
+      "mesasConstituidas": 422,
+      "avances": [
+        {
+          "hora": "14:00",
+          "etiqueta": "Primer avance",
+          "votantes": 6992,
+          "participacionPct": 46.13,
+          "pctSobreCensoTotal": 2.72,
+          "pctMesasNotificadas": 5.92,
+          "mesasNotificadas": 25,
+          "participacionPctAnterior": 36.23
+        },
+        {
+          "hora": "18:00",
+          "etiqueta": "Segundo avance",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 48.17,
+          "arrastrado": {
+            "hora": "14:00",
+            "etiqueta": "Primer avance",
+            "votantes": 6992,
+            "participacionPct": 46.13
+          }
+        },
+        {
+          "hora": "Cierre",
+          "etiqueta": "Cierre de la jornada",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctEscrutado": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 67.22
+        }
+      ],
+      "nombre": "Araba/Álava",
+      "poblacion": 334412
+    },
+    "02": {
+      "fecha": "2026-11-29",
+      "horaTotalizacion": "14:01",
+      "censo": 299550,
+      "votantes": null,
+      "participacionPct": null,
+      "pctSobreCensoTotal": null,
+      "pctEscrutado": null,
+      "censoAnterior": 299924,
+      "votantesAnterior": 223057,
+      "participacionPctAnterior": 74.37,
+      "censoAnteriorConCera": 307988,
+      "participacionPctAnteriorConCera": 72.7,
+      "mesas": 527,
+      "mesasConstituidas": 527,
+      "avances": [
+        {
+          "hora": "14:00",
+          "etiqueta": "Primer avance",
+          "votantes": 7114,
+          "participacionPct": 46.13,
+          "pctSobreCensoTotal": 2.37,
+          "pctMesasNotificadas": 5.31,
+          "mesasNotificadas": 28,
+          "participacionPctAnterior": 44.57
+        },
+        {
+          "hora": "18:00",
+          "etiqueta": "Segundo avance",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 54.68,
+          "arrastrado": {
+            "hora": "14:00",
+            "etiqueta": "Primer avance",
+            "votantes": 7114,
+            "participacionPct": 46.13
+          }
+        },
+        {
+          "hora": "Cierre",
+          "etiqueta": "Cierre de la jornada",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctEscrutado": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 74.37
+        }
+      ],
+      "nombre": "Albacete",
+      "poblacion": 385727
+    },
+    "03": {
+      "fecha": "2026-11-29",
+      "horaTotalizacion": "14:01",
+      "censo": 1303575,
+      "votantes": null,
+      "participacionPct": null,
+      "pctSobreCensoTotal": null,
+      "pctEscrutado": null,
+      "censoAnterior": 1261010,
+      "votantesAnterior": 904381,
+      "participacionPctAnterior": 71.72,
+      "censoAnteriorConCera": 1306311,
+      "participacionPctAnteriorConCera": 69.57,
+      "mesas": 2234,
+      "mesasConstituidas": 2234,
+      "avances": [
+        {
+          "hora": "14:00",
+          "etiqueta": "Primer avance",
+          "votantes": 30120,
+          "participacionPct": 49.8,
+          "pctSobreCensoTotal": 2.31,
+          "pctMesasNotificadas": 4.79,
+          "mesasNotificadas": 107,
+          "participacionPctAnterior": 45.36
+        },
+        {
+          "hora": "18:00",
+          "etiqueta": "Segundo avance",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 56.72,
+          "arrastrado": {
+            "hora": "14:00",
+            "etiqueta": "Primer avance",
+            "votantes": 30120,
+            "participacionPct": 49.8
+          }
+        },
+        {
+          "hora": "Cierre",
+          "etiqueta": "Cierre de la jornada",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctEscrutado": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 71.72
+        }
+      ],
+      "nombre": "Alacant/Alicante",
+      "poblacion": 1901594
+    },
+    "04": {
+      "fecha": "2026-11-29",
+      "horaTotalizacion": "14:01",
+      "censo": 487775,
+      "votantes": null,
+      "participacionPct": null,
+      "pctSobreCensoTotal": null,
+      "pctEscrutado": null,
+      "censoAnterior": 471427,
+      "votantesAnterior": 321424,
+      "participacionPctAnterior": 68.18,
+      "censoAnteriorConCera": 516114,
+      "participacionPctAnteriorConCera": 62.86,
+      "mesas": 850,
+      "mesasConstituidas": 850,
+      "avances": [
+        {
+          "hora": "14:00",
+          "etiqueta": "Primer avance",
+          "votantes": 21174,
+          "participacionPct": 45.21,
+          "pctSobreCensoTotal": 4.34,
+          "pctMesasNotificadas": 9.88,
+          "mesasNotificadas": 84,
+          "participacionPctAnterior": 40.94
+        },
+        {
+          "hora": "18:00",
+          "etiqueta": "Segundo avance",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 52.37,
+          "arrastrado": {
+            "hora": "14:00",
+            "etiqueta": "Primer avance",
+            "votantes": 21174,
+            "participacionPct": 45.21
+          }
+        },
+        {
+          "hora": "Cierre",
+          "etiqueta": "Cierre de la jornada",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctEscrutado": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 68.18
+        }
+      ],
+      "nombre": "Almería",
+      "poblacion": 740534
+    },
+    "05": {
+      "fecha": "2026-11-29",
+      "horaTotalizacion": "14:01",
+      "censo": 127004,
+      "votantes": null,
+      "participacionPct": null,
+      "pctSobreCensoTotal": null,
+      "pctEscrutado": null,
+      "censoAnterior": 128300,
+      "votantesAnterior": 98237,
+      "participacionPctAnterior": 76.57,
+      "censoAnteriorConCera": 136669,
+      "participacionPctAnteriorConCera": 72.53,
+      "mesas": 354,
+      "mesasConstituidas": 354,
+      "avances": [
+        {
+          "hora": "14:00",
+          "etiqueta": "Primer avance",
+          "votantes": 5054,
+          "participacionPct": 44.59,
+          "pctSobreCensoTotal": 3.98,
+          "pctMesasNotificadas": 8.19,
+          "mesasNotificadas": 29,
+          "participacionPctAnterior": 43.25
+        },
+        {
+          "hora": "18:00",
+          "etiqueta": "Segundo avance",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 58.39,
+          "arrastrado": {
+            "hora": "14:00",
+            "etiqueta": "Primer avance",
+            "votantes": 5054,
+            "participacionPct": 44.59
+          }
+        },
+        {
+          "hora": "Cierre",
+          "etiqueta": "Cierre de la jornada",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctEscrutado": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 76.57
+        }
+      ],
+      "nombre": "Ávila",
+      "poblacion": 158140
+    },
+    "06": {
+      "fecha": "2026-11-29",
+      "horaTotalizacion": "14:01",
+      "censo": 538937,
+      "votantes": null,
+      "participacionPct": null,
+      "pctSobreCensoTotal": null,
+      "pctEscrutado": null,
+      "censoAnterior": 538574,
+      "votantesAnterior": 396721,
+      "participacionPctAnterior": 73.66,
+      "censoAnteriorConCera": 550702,
+      "participacionPctAnteriorConCera": 72.31,
+      "mesas": 904,
+      "mesasConstituidas": 904,
+      "avances": [
+        {
+          "hora": "14:00",
+          "etiqueta": "Primer avance",
+          "votantes": 13323,
+          "participacionPct": 45.39,
+          "pctSobreCensoTotal": 2.47,
+          "pctMesasNotificadas": 5.86,
+          "mesasNotificadas": 53,
+          "participacionPctAnterior": 44.9
+        },
+        {
+          "hora": "18:00",
+          "etiqueta": "Segundo avance",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 55.41,
+          "arrastrado": {
+            "hora": "14:00",
+            "etiqueta": "Primer avance",
+            "votantes": 13323,
+            "participacionPct": 45.39
+          }
+        },
+        {
+          "hora": "Cierre",
+          "etiqueta": "Cierre de la jornada",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctEscrutado": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 73.66
+        }
+      ],
+      "nombre": "Badajoz",
+      "poblacion": 666971
+    },
+    "07": {
+      "fecha": "2026-11-29",
+      "horaTotalizacion": "14:01",
+      "censo": 828523,
+      "votantes": null,
+      "participacionPct": null,
+      "pctSobreCensoTotal": null,
+      "pctEscrutado": null,
+      "censoAnterior": 795915,
+      "votantesAnterior": 505851,
+      "participacionPctAnterior": 63.56,
+      "censoAnteriorConCera": 828755,
+      "participacionPctAnteriorConCera": 61.32,
+      "mesas": 1275,
+      "mesasConstituidas": 1275,
+      "avances": [
+        {
+          "hora": "14:00",
+          "etiqueta": "Primer avance",
+          "votantes": 16641,
+          "participacionPct": 44.73,
+          "pctSobreCensoTotal": 2.01,
+          "pctMesasNotificadas": 4.71,
+          "mesasNotificadas": 60,
+          "participacionPctAnterior": 37.27
+        },
+        {
+          "hora": "18:00",
+          "etiqueta": "Segundo avance",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 48.58,
+          "arrastrado": {
+            "hora": "14:00",
+            "etiqueta": "Primer avance",
+            "votantes": 16641,
+            "participacionPct": 44.73
+          }
+        },
+        {
+          "hora": "Cierre",
+          "etiqueta": "Cierre de la jornada",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctEscrutado": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 63.56
+        }
+      ],
+      "nombre": "Illes Balears",
+      "poblacion": 1176659
+    },
+    "08": {
+      "fecha": "2026-11-29",
+      "horaTotalizacion": "14:01",
+      "censo": 4132494,
+      "votantes": null,
+      "participacionPct": null,
+      "pctSobreCensoTotal": null,
+      "pctEscrutado": null,
+      "censoAnterior": 4025818,
+      "votantesAnterior": 2667286,
+      "participacionPctAnterior": 66.25,
+      "censoAnteriorConCera": 4243500,
+      "participacionPctAnteriorConCera": 63.36,
+      "mesas": 6548,
+      "mesasConstituidas": 6548,
+      "avances": [
+        {
+          "hora": "14:00",
+          "etiqueta": "Primer avance",
+          "votantes": 71606,
+          "participacionPct": 45.72,
+          "pctSobreCensoTotal": 1.73,
+          "pctMesasNotificadas": 3.86,
+          "mesasNotificadas": 253,
+          "participacionPctAnterior": 37.08
+        },
+        {
+          "hora": "18:00",
+          "etiqueta": "Segundo avance",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 49.2,
+          "arrastrado": {
+            "hora": "14:00",
+            "etiqueta": "Primer avance",
+            "votantes": 71606,
+            "participacionPct": 45.72
+          }
+        },
+        {
+          "hora": "Cierre",
+          "etiqueta": "Cierre de la jornada",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctEscrutado": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 66.25
+        }
+      ],
+      "nombre": "Barcelona",
+      "poblacion": 5727615
+    },
+    "09": {
+      "fecha": "2026-11-29",
+      "horaTotalizacion": "14:01",
+      "censo": 278214,
+      "votantes": null,
+      "participacionPct": null,
+      "pctSobreCensoTotal": null,
+      "pctEscrutado": null,
+      "censoAnterior": 277537,
+      "votantesAnterior": 202740,
+      "participacionPctAnterior": 73.05,
+      "censoAnteriorConCera": 296401,
+      "participacionPctAnteriorConCera": 69.12,
+      "mesas": 753,
+      "mesasConstituidas": 753,
+      "avances": [
+        {
+          "hora": "14:00",
+          "etiqueta": "Primer avance",
+          "votantes": 9938,
+          "participacionPct": 45.71,
+          "pctSobreCensoTotal": 3.57,
+          "pctMesasNotificadas": 6.64,
+          "mesasNotificadas": 50,
+          "participacionPctAnterior": 40.27
+        },
+        {
+          "hora": "18:00",
+          "etiqueta": "Segundo avance",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 52.29,
+          "arrastrado": {
+            "hora": "14:00",
+            "etiqueta": "Primer avance",
+            "votantes": 9938,
+            "participacionPct": 45.71
+          }
+        },
+        {
+          "hora": "Cierre",
+          "etiqueta": "Cierre de la jornada",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctEscrutado": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 73.05
+        }
+      ],
+      "nombre": "Burgos",
+      "poblacion": 355045
+    },
+    "10": {
+      "fecha": "2026-11-29",
+      "horaTotalizacion": "14:01",
+      "censo": 321039,
+      "votantes": null,
+      "participacionPct": null,
+      "pctSobreCensoTotal": null,
+      "pctEscrutado": null,
+      "censoAnterior": 322765,
+      "votantesAnterior": 238211,
+      "participacionPctAnterior": 73.8,
+      "censoAnteriorConCera": 339491,
+      "participacionPctAnteriorConCera": 70.62,
+      "mesas": 513,
+      "mesasConstituidas": 513,
+      "avances": [
+        {
+          "hora": "14:00",
+          "etiqueta": "Primer avance",
+          "votantes": 9458,
+          "participacionPct": 44.37,
+          "pctSobreCensoTotal": 2.95,
+          "pctMesasNotificadas": 5.85,
+          "mesasNotificadas": 30,
+          "participacionPctAnterior": 45.6
+        },
+        {
+          "hora": "18:00",
+          "etiqueta": "Segundo avance",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 56.5,
+          "arrastrado": {
+            "hora": "14:00",
+            "etiqueta": "Primer avance",
+            "votantes": 9458,
+            "participacionPct": 44.37
+          }
+        },
+        {
+          "hora": "Cierre",
+          "etiqueta": "Cierre de la jornada",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctEscrutado": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 73.8
+        }
+      ],
+      "nombre": "Cáceres",
+      "poblacion": 387805
+    },
+    "11": {
+      "fecha": "2026-11-29",
+      "horaTotalizacion": "14:01",
+      "censo": 1007030,
+      "votantes": null,
+      "participacionPct": null,
+      "pctSobreCensoTotal": null,
+      "pctEscrutado": null,
+      "censoAnterior": 986857,
+      "votantesAnterior": 641933,
+      "participacionPctAnterior": 65.05,
+      "censoAnteriorConCera": 1017958,
+      "participacionPctAnteriorConCera": 63.34,
+      "mesas": 1617,
+      "mesasConstituidas": 1617,
+      "avances": [
+        {
+          "hora": "14:00",
+          "etiqueta": "Primer avance",
+          "votantes": 22381,
+          "participacionPct": 42.63,
+          "pctSobreCensoTotal": 2.22,
+          "pctMesasNotificadas": 5.5,
+          "mesasNotificadas": 89,
+          "participacionPctAnterior": 39.33
+        },
+        {
+          "hora": "18:00",
+          "etiqueta": "Segundo avance",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 51.59,
+          "arrastrado": {
+            "hora": "14:00",
+            "etiqueta": "Primer avance",
+            "votantes": 22381,
+            "participacionPct": 42.63
+          }
+        },
+        {
+          "hora": "Cierre",
+          "etiqueta": "Cierre de la jornada",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctEscrutado": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 65.05
+        }
+      ],
+      "nombre": "Cádiz",
+      "poblacion": 1246781
+    },
+    "12": {
+      "fecha": "2026-11-29",
+      "horaTotalizacion": "14:01",
+      "censo": 435013,
+      "votantes": null,
+      "participacionPct": null,
+      "pctSobreCensoTotal": null,
+      "pctEscrutado": null,
+      "censoAnterior": 419903,
+      "votantesAnterior": 310134,
+      "participacionPctAnterior": 73.86,
+      "censoAnteriorConCera": 430830,
+      "participacionPctAnteriorConCera": 72.32,
+      "mesas": 754,
+      "mesasConstituidas": 754,
+      "avances": [
+        {
+          "hora": "14:00",
+          "etiqueta": "Primer avance",
+          "votantes": 14138,
+          "participacionPct": 52.01,
+          "pctSobreCensoTotal": 3.25,
+          "pctMesasNotificadas": 6.23,
+          "mesasNotificadas": 47,
+          "participacionPctAnterior": 46.46
+        },
+        {
+          "hora": "18:00",
+          "etiqueta": "Segundo avance",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 58.86,
+          "arrastrado": {
+            "hora": "14:00",
+            "etiqueta": "Primer avance",
+            "votantes": 14138,
+            "participacionPct": 52.01
+          }
+        },
+        {
+          "hora": "Cierre",
+          "etiqueta": "Cierre de la jornada",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctEscrutado": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 73.86
+        }
+      ],
+      "nombre": "Castelló/Castellón",
+      "poblacion": 590616
+    },
+    "13": {
+      "fecha": "2026-11-29",
+      "horaTotalizacion": "14:01",
+      "censo": 385578,
+      "votantes": null,
+      "participacionPct": null,
+      "pctSobreCensoTotal": null,
+      "pctEscrutado": null,
+      "censoAnterior": 384479,
+      "votantesAnterior": 285943,
+      "participacionPctAnterior": 74.37,
+      "censoAnteriorConCera": 391495,
+      "participacionPctAnteriorConCera": 73.28,
+      "mesas": 711,
+      "mesasConstituidas": 711,
+      "avances": [
+        {
+          "hora": "14:00",
+          "etiqueta": "Primer avance",
+          "votantes": 9376,
+          "participacionPct": 46.92,
+          "pctSobreCensoTotal": 2.43,
+          "pctMesasNotificadas": 5.34,
+          "mesasNotificadas": 38,
+          "participacionPctAnterior": 45.46
+        },
+        {
+          "hora": "18:00",
+          "etiqueta": "Segundo avance",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 56.39,
+          "arrastrado": {
+            "hora": "14:00",
+            "etiqueta": "Primer avance",
+            "votantes": 9376,
+            "participacionPct": 46.92
+          }
+        },
+        {
+          "hora": "Cierre",
+          "etiqueta": "Cierre de la jornada",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctEscrutado": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 74.37
+        }
+      ],
+      "nombre": "Ciudad Real",
+      "poblacion": 490806
+    },
+    "14": {
+      "fecha": "2026-11-29",
+      "horaTotalizacion": "14:01",
+      "censo": 627827,
+      "votantes": null,
+      "participacionPct": null,
+      "pctSobreCensoTotal": null,
+      "pctEscrutado": null,
+      "censoAnterior": 626123,
+      "votantesAnterior": 453432,
+      "participacionPctAnterior": 72.42,
+      "censoAnteriorConCera": 645288,
+      "participacionPctAnteriorConCera": 70.6,
+      "mesas": 956,
+      "mesasConstituidas": 956,
+      "avances": [
+        {
+          "hora": "14:00",
+          "etiqueta": "Primer avance",
+          "votantes": 10375,
+          "participacionPct": 45.02,
+          "pctSobreCensoTotal": 1.65,
+          "pctMesasNotificadas": 3.66,
+          "mesasNotificadas": 35,
+          "participacionPctAnterior": 46.07
+        },
+        {
+          "hora": "18:00",
+          "etiqueta": "Segundo avance",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 56.17,
+          "arrastrado": {
+            "hora": "14:00",
+            "etiqueta": "Primer avance",
+            "votantes": 10375,
+            "participacionPct": 45.02
+          }
+        },
+        {
+          "hora": "Cierre",
+          "etiqueta": "Cierre de la jornada",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctEscrutado": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 72.42
+        }
+      ],
+      "nombre": "Córdoba",
+      "poblacion": 772464
+    },
+    "15": {
+      "fecha": "2026-11-29",
+      "horaTotalizacion": "14:01",
+      "censo": 928060,
+      "votantes": null,
+      "participacionPct": null,
+      "pctSobreCensoTotal": null,
+      "pctEscrutado": null,
+      "censoAnterior": 922306,
+      "votantesAnterior": 672785,
+      "participacionPctAnterior": 72.95,
+      "censoAnteriorConCera": 1085673,
+      "participacionPctAnteriorConCera": 62.93,
+      "mesas": 1528,
+      "mesasConstituidas": 1528,
+      "avances": [
+        {
+          "hora": "14:00",
+          "etiqueta": "Primer avance",
+          "votantes": 23044,
+          "participacionPct": 44.15,
+          "pctSobreCensoTotal": 2.48,
+          "pctMesasNotificadas": 6.22,
+          "mesasNotificadas": 95,
+          "participacionPctAnterior": 38.42
+        },
+        {
+          "hora": "18:00",
+          "etiqueta": "Segundo avance",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 55.96,
+          "arrastrado": {
+            "hora": "14:00",
+            "etiqueta": "Primer avance",
+            "votantes": 23044,
+            "participacionPct": 44.15
+          }
+        },
+        {
+          "hora": "Cierre",
+          "etiqueta": "Cierre de la jornada",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctEscrutado": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 72.95
+        }
+      ],
+      "nombre": "A Coruña",
+      "poblacion": 1119180
+    },
+    "16": {
+      "fecha": "2026-11-29",
+      "horaTotalizacion": "14:01",
+      "censo": 147724,
+      "votantes": null,
+      "participacionPct": null,
+      "pctSobreCensoTotal": null,
+      "pctEscrutado": null,
+      "censoAnterior": 149438,
+      "votantesAnterior": 114910,
+      "participacionPctAnterior": 76.89,
+      "censoAnteriorConCera": 152694,
+      "participacionPctAnteriorConCera": 75.5,
+      "mesas": 379,
+      "mesasConstituidas": 379,
+      "avances": [
+        {
+          "hora": "14:00",
+          "etiqueta": "Primer avance",
+          "votantes": 4040,
+          "participacionPct": 47.95,
+          "pctSobreCensoTotal": 2.73,
+          "pctMesasNotificadas": 6.33,
+          "mesasNotificadas": 24,
+          "participacionPctAnterior": 45.41
+        },
+        {
+          "hora": "18:00",
+          "etiqueta": "Segundo avance",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 57.62,
+          "arrastrado": {
+            "hora": "14:00",
+            "etiqueta": "Primer avance",
+            "votantes": 4040,
+            "participacionPct": 47.95
+          }
+        },
+        {
+          "hora": "Cierre",
+          "etiqueta": "Cierre de la jornada",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctEscrutado": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 76.89
+        }
+      ],
+      "nombre": "Cuenca",
+      "poblacion": 195215
+    },
+    "17": {
+      "fecha": "2026-11-29",
+      "horaTotalizacion": "14:01",
+      "censo": 545015,
+      "votantes": null,
+      "participacionPct": null,
+      "pctSobreCensoTotal": null,
+      "pctEscrutado": null,
+      "censoAnterior": 522354,
+      "votantesAnterior": 324824,
+      "participacionPctAnterior": 62.18,
+      "censoAnteriorConCera": 546370,
+      "participacionPctAnteriorConCera": 59.88,
+      "mesas": 894,
+      "mesasConstituidas": 894,
+      "avances": [
+        {
+          "hora": "14:00",
+          "etiqueta": "Primer avance",
+          "votantes": 12880,
+          "participacionPct": 43.66,
+          "pctSobreCensoTotal": 2.36,
+          "pctMesasNotificadas": 5.37,
+          "mesasNotificadas": 48,
+          "participacionPctAnterior": 34.66
+        },
+        {
+          "hora": "18:00",
+          "etiqueta": "Segundo avance",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 46.48,
+          "arrastrado": {
+            "hora": "14:00",
+            "etiqueta": "Primer avance",
+            "votantes": 12880,
+            "participacionPct": 43.66
+          }
+        },
+        {
+          "hora": "Cierre",
+          "etiqueta": "Cierre de la jornada",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctEscrutado": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 62.18
+        }
+      ],
+      "nombre": "Girona",
+      "poblacion": 793478
+    },
+    "18": {
+      "fecha": "2026-11-29",
+      "horaTotalizacion": "14:01",
+      "censo": 728577,
+      "votantes": null,
+      "participacionPct": null,
+      "pctSobreCensoTotal": null,
+      "pctEscrutado": null,
+      "censoAnterior": 712178,
+      "votantesAnterior": 504830,
+      "participacionPctAnterior": 70.89,
+      "censoAnteriorConCera": 765478,
+      "participacionPctAnteriorConCera": 66.56,
+      "mesas": 1143,
+      "mesasConstituidas": 1143,
+      "avances": [
+        {
+          "hora": "14:00",
+          "etiqueta": "Primer avance",
+          "votantes": 23344,
+          "participacionPct": 45.93,
+          "pctSobreCensoTotal": 3.2,
+          "pctMesasNotificadas": 7.61,
+          "mesasNotificadas": 87,
+          "participacionPctAnterior": 43.47
+        },
+        {
+          "hora": "18:00",
+          "etiqueta": "Segundo avance",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 53.97,
+          "arrastrado": {
+            "hora": "14:00",
+            "etiqueta": "Primer avance",
+            "votantes": 23344,
+            "participacionPct": 45.93
+          }
+        },
+        {
+          "hora": "Cierre",
+          "etiqueta": "Cierre de la jornada",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctEscrutado": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 70.89
+        }
+      ],
+      "nombre": "Granada",
+      "poblacion": 921987
+    },
+    "19": {
+      "fecha": "2026-11-29",
+      "horaTotalizacion": "14:01",
+      "censo": 202513,
+      "votantes": null,
+      "participacionPct": null,
+      "pctSobreCensoTotal": null,
+      "pctEscrutado": null,
+      "censoAnterior": 191796,
+      "votantesAnterior": 141987,
+      "participacionPctAnterior": 74.03,
+      "censoAnteriorConCera": 196983,
+      "participacionPctAnteriorConCera": 72.47,
+      "mesas": 588,
+      "mesasConstituidas": 588,
+      "avances": [
+        {
+          "hora": "14:00",
+          "etiqueta": "Primer avance",
+          "votantes": 4676,
+          "participacionPct": 49.04,
+          "pctSobreCensoTotal": 2.31,
+          "pctMesasNotificadas": 5.78,
+          "mesasNotificadas": 34,
+          "participacionPctAnterior": 41.04
+        },
+        {
+          "hora": "18:00",
+          "etiqueta": "Segundo avance",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 54.07,
+          "arrastrado": {
+            "hora": "14:00",
+            "etiqueta": "Primer avance",
+            "votantes": 4676,
+            "participacionPct": 49.04
+          }
+        },
+        {
+          "hora": "Cierre",
+          "etiqueta": "Cierre de la jornada",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctEscrutado": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 74.03
+        }
+      ],
+      "nombre": "Guadalajara",
+      "poblacion": 268127
+    },
+    "20": {
+      "fecha": "2026-11-29",
+      "horaTotalizacion": "14:01",
+      "censo": 561839,
+      "votantes": null,
+      "participacionPct": null,
+      "pctSobreCensoTotal": null,
+      "pctEscrutado": null,
+      "censoAnterior": 556075,
+      "votantesAnterior": 374628,
+      "participacionPctAnterior": 67.37,
+      "censoAnteriorConCera": 585873,
+      "participacionPctAnteriorConCera": 64.68,
+      "mesas": 867,
+      "mesasConstituidas": 867,
+      "avances": [
+        {
+          "hora": "14:00",
+          "etiqueta": "Primer avance",
+          "votantes": 6624,
+          "participacionPct": 47.42,
+          "pctSobreCensoTotal": 1.18,
+          "pctMesasNotificadas": 2.54,
+          "mesasNotificadas": 22,
+          "participacionPctAnterior": 38.63
+        },
+        {
+          "hora": "18:00",
+          "etiqueta": "Segundo avance",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 52.82,
+          "arrastrado": {
+            "hora": "14:00",
+            "etiqueta": "Primer avance",
+            "votantes": 6624,
+            "participacionPct": 47.42
+          }
+        },
+        {
+          "hora": "Cierre",
+          "etiqueta": "Cierre de la jornada",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctEscrutado": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 67.37
+        }
+      ],
+      "nombre": "Gipuzkoa",
+      "poblacion": 724418
+    },
+    "21": {
+      "fecha": "2026-11-29",
+      "horaTotalizacion": "14:01",
+      "censo": 399651,
+      "votantes": null,
+      "participacionPct": null,
+      "pctSobreCensoTotal": null,
+      "pctEscrutado": null,
+      "censoAnterior": 394310,
+      "votantesAnterior": 260172,
+      "participacionPctAnterior": 65.98,
+      "censoAnteriorConCera": 402504,
+      "participacionPctAnteriorConCera": 64.81,
+      "mesas": 656,
+      "mesasConstituidas": 656,
+      "avances": [
+        {
+          "hora": "14:00",
+          "etiqueta": "Primer avance",
+          "votantes": 9653,
+          "participacionPct": 42.01,
+          "pctSobreCensoTotal": 2.42,
+          "pctMesasNotificadas": 5.49,
+          "mesasNotificadas": 36,
+          "participacionPctAnterior": 39.38
+        },
+        {
+          "hora": "18:00",
+          "etiqueta": "Segundo avance",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 49.59,
+          "arrastrado": {
+            "hora": "14:00",
+            "etiqueta": "Primer avance",
+            "votantes": 9653,
+            "participacionPct": 42.01
+          }
+        },
+        {
+          "hora": "Cierre",
+          "etiqueta": "Cierre de la jornada",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctEscrutado": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 65.98
+        }
+      ],
+      "nombre": "Huelva",
+      "poblacion": 528763
+    },
+    "22": {
+      "fecha": "2026-11-29",
+      "horaTotalizacion": "14:01",
+      "censo": 166250,
+      "votantes": null,
+      "participacionPct": null,
+      "pctSobreCensoTotal": null,
+      "pctEscrutado": null,
+      "censoAnterior": 165249,
+      "votantesAnterior": 120190,
+      "participacionPctAnterior": 72.73,
+      "censoAnteriorConCera": 173391,
+      "participacionPctAnteriorConCera": 69.87,
+      "mesas": 404,
+      "mesasConstituidas": 404,
+      "avances": [
+        {
+          "hora": "14:00",
+          "etiqueta": "Primer avance",
+          "votantes": 5328,
+          "participacionPct": 46.59,
+          "pctSobreCensoTotal": 3.2,
+          "pctMesasNotificadas": 5.94,
+          "mesasNotificadas": 24,
+          "participacionPctAnterior": 41.28
+        },
+        {
+          "hora": "18:00",
+          "etiqueta": "Segundo avance",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 52.52,
+          "arrastrado": {
+            "hora": "14:00",
+            "etiqueta": "Primer avance",
+            "votantes": 5328,
+            "participacionPct": 46.59
+          }
+        },
+        {
+          "hora": "Cierre",
+          "etiqueta": "Cierre de la jornada",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctEscrutado": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 72.73
+        }
+      ],
+      "nombre": "Huesca",
+      "poblacion": 225456
+    },
+    "23": {
+      "fecha": "2026-11-29",
+      "horaTotalizacion": "14:01",
+      "censo": 500508,
+      "votantes": null,
+      "participacionPct": null,
+      "pctSobreCensoTotal": null,
+      "pctEscrutado": null,
+      "censoAnterior": 504825,
+      "votantesAnterior": 372097,
+      "participacionPctAnterior": 73.71,
+      "censoAnteriorConCera": 518371,
+      "participacionPctAnteriorConCera": 72.08,
+      "mesas": 870,
+      "mesasConstituidas": 870,
+      "avances": [
+        {
+          "hora": "14:00",
+          "etiqueta": "Primer avance",
+          "votantes": 14656,
+          "participacionPct": 43.2,
+          "pctSobreCensoTotal": 2.93,
+          "pctMesasNotificadas": 7.01,
+          "mesasNotificadas": 61,
+          "participacionPctAnterior": 45.9
+        },
+        {
+          "hora": "18:00",
+          "etiqueta": "Segundo avance",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 55.29,
+          "arrastrado": {
+            "hora": "14:00",
+            "etiqueta": "Primer avance",
+            "votantes": 14656,
+            "participacionPct": 43.2
+          }
+        },
+        {
+          "hora": "Cierre",
+          "etiqueta": "Cierre de la jornada",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctEscrutado": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 73.71
+        }
+      ],
+      "nombre": "Jaén",
+      "poblacion": 623761
+    },
+    "24": {
+      "fecha": "2026-11-29",
+      "horaTotalizacion": "14:01",
+      "censo": 370867,
+      "votantes": null,
+      "participacionPct": null,
+      "pctSobreCensoTotal": null,
+      "pctEscrutado": null,
+      "censoAnterior": 374272,
+      "votantesAnterior": 273742,
+      "participacionPctAnterior": 73.14,
+      "censoAnteriorConCera": 422917,
+      "participacionPctAnteriorConCera": 65.67,
+      "mesas": 676,
+      "mesasConstituidas": 676,
+      "avances": [
+        {
+          "hora": "14:00",
+          "etiqueta": "Primer avance",
+          "votantes": 6735,
+          "participacionPct": 42.8,
+          "pctSobreCensoTotal": 1.82,
+          "pctMesasNotificadas": 5.03,
+          "mesasNotificadas": 34,
+          "participacionPctAnterior": 39.55
+        },
+        {
+          "hora": "18:00",
+          "etiqueta": "Segundo avance",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 54.25,
+          "arrastrado": {
+            "hora": "14:00",
+            "etiqueta": "Primer avance",
+            "votantes": 6735,
+            "participacionPct": 42.8
+          }
+        },
+        {
+          "hora": "Cierre",
+          "etiqueta": "Cierre de la jornada",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctEscrutado": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 73.14
+        }
+      ],
+      "nombre": "León",
+      "poblacion": 448179
+    },
+    "25": {
+      "fecha": "2026-11-29",
+      "horaTotalizacion": "14:01",
+      "censo": 304354,
+      "votantes": null,
+      "participacionPct": null,
+      "pctSobreCensoTotal": null,
+      "pctEscrutado": null,
+      "censoAnterior": 298948,
+      "votantesAnterior": 185171,
+      "participacionPctAnterior": 61.94,
+      "censoAnteriorConCera": 317225,
+      "participacionPctAnteriorConCera": 58.93,
+      "mesas": 562,
+      "mesasConstituidas": 562,
+      "avances": [
+        {
+          "hora": "14:00",
+          "etiqueta": "Primer avance",
+          "votantes": 2874,
+          "participacionPct": 39.91,
+          "pctSobreCensoTotal": 0.94,
+          "pctMesasNotificadas": 2.85,
+          "mesasNotificadas": 16,
+          "participacionPctAnterior": 35.06
+        },
+        {
+          "hora": "18:00",
+          "etiqueta": "Segundo avance",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 45.1,
+          "arrastrado": {
+            "hora": "14:00",
+            "etiqueta": "Primer avance",
+            "votantes": 2874,
+            "participacionPct": 39.91
+          }
+        },
+        {
+          "hora": "Cierre",
+          "etiqueta": "Cierre de la jornada",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctEscrutado": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 61.94
+        }
+      ],
+      "nombre": "Lleida",
+      "poblacion": 441443
+    },
+    "26": {
+      "fecha": "2026-11-29",
+      "horaTotalizacion": "14:01",
+      "censo": 238458,
+      "votantes": null,
+      "participacionPct": null,
+      "pctSobreCensoTotal": null,
+      "pctEscrutado": null,
+      "censoAnterior": 234383,
+      "votantesAnterior": 175458,
+      "participacionPctAnterior": 74.86,
+      "censoAnteriorConCera": 252091,
+      "participacionPctAnteriorConCera": 70.19,
+      "mesas": 518,
+      "mesasConstituidas": 518,
+      "avances": [
+        {
+          "hora": "14:00",
+          "etiqueta": "Primer avance",
+          "votantes": 6401,
+          "participacionPct": 51.31,
+          "pctSobreCensoTotal": 2.68,
+          "pctMesasNotificadas": 5.79,
+          "mesasNotificadas": 30,
+          "participacionPctAnterior": 45.76
+        },
+        {
+          "hora": "18:00",
+          "etiqueta": "Segundo avance",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 57.12,
+          "arrastrado": {
+            "hora": "14:00",
+            "etiqueta": "Primer avance",
+            "votantes": 6401,
+            "participacionPct": 51.31
+          }
+        },
+        {
+          "hora": "Cierre",
+          "etiqueta": "Cierre de la jornada",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctEscrutado": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 74.86
+        }
+      ],
+      "nombre": "La Rioja",
+      "poblacion": 319892
+    },
+    "27": {
+      "fecha": "2026-11-29",
+      "horaTotalizacion": "14:01",
+      "censo": 264082,
+      "votantes": null,
+      "participacionPct": null,
+      "pctSobreCensoTotal": null,
+      "pctEscrutado": null,
+      "censoAnterior": 268657,
+      "votantesAnterior": 196972,
+      "participacionPctAnterior": 73.32,
+      "censoAnteriorConCera": 337755,
+      "participacionPctAnteriorConCera": 59.42,
+      "mesas": 517,
+      "mesasConstituidas": 517,
+      "avances": [
+        {
+          "hora": "14:00",
+          "etiqueta": "Primer avance",
+          "votantes": 12086,
+          "participacionPct": 42.36,
+          "pctSobreCensoTotal": 4.58,
+          "pctMesasNotificadas": 12.19,
+          "mesasNotificadas": 63,
+          "participacionPctAnterior": 37.26
+        },
+        {
+          "hora": "18:00",
+          "etiqueta": "Segundo avance",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 54.07,
+          "arrastrado": {
+            "hora": "14:00",
+            "etiqueta": "Primer avance",
+            "votantes": 12086,
+            "participacionPct": 42.36
+          }
+        },
+        {
+          "hora": "Cierre",
+          "etiqueta": "Cierre de la jornada",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctEscrutado": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 73.32
+        }
+      ],
+      "nombre": "Lugo",
+      "poblacion": 323989
+    },
+    "28": {
+      "fecha": "2026-11-29",
+      "horaTotalizacion": "14:01",
+      "censo": 5036558,
+      "votantes": null,
+      "participacionPct": null,
+      "pctSobreCensoTotal": null,
+      "pctEscrutado": null,
+      "censoAnterior": 4848057,
+      "votantesAnterior": 3594693,
+      "participacionPctAnterior": 74.15,
+      "censoAnteriorConCera": 5224561,
+      "participacionPctAnteriorConCera": 69.66,
+      "mesas": 7608,
+      "mesasConstituidas": 7608,
+      "avances": [
+        {
+          "hora": "14:00",
+          "etiqueta": "Primer avance",
+          "votantes": 75137,
+          "participacionPct": 45.98,
+          "pctSobreCensoTotal": 1.49,
+          "pctMesasNotificadas": 3.23,
+          "mesasNotificadas": 246,
+          "participacionPctAnterior": 40.83
+        },
+        {
+          "hora": "18:00",
+          "etiqueta": "Segundo avance",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 53.7,
+          "arrastrado": {
+            "hora": "14:00",
+            "etiqueta": "Primer avance",
+            "votantes": 75137,
+            "participacionPct": 45.98
+          }
+        },
+        {
+          "hora": "Cierre",
+          "etiqueta": "Cierre de la jornada",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctEscrutado": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 74.15
+        }
+      ],
+      "nombre": "Madrid",
+      "poblacion": 6750336
+    },
+    "29": {
+      "fecha": "2026-11-29",
+      "horaTotalizacion": "14:01",
+      "censo": 1218788,
+      "votantes": null,
+      "participacionPct": null,
+      "pctSobreCensoTotal": null,
+      "pctEscrutado": null,
+      "censoAnterior": 1178993,
+      "votantesAnterior": 792942,
+      "participacionPctAnterior": 67.26,
+      "censoAnteriorConCera": 1239846,
+      "participacionPctAnteriorConCera": 64.41,
+      "mesas": 1778,
+      "mesasConstituidas": 1778,
+      "avances": [
+        {
+          "hora": "14:00",
+          "etiqueta": "Primer avance",
+          "votantes": 20827,
+          "participacionPct": 42.96,
+          "pctSobreCensoTotal": 1.71,
+          "pctMesasNotificadas": 3.99,
+          "mesasNotificadas": 71,
+          "participacionPctAnterior": 40.12
+        },
+        {
+          "hora": "18:00",
+          "etiqueta": "Segundo avance",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 52.91,
+          "arrastrado": {
+            "hora": "14:00",
+            "etiqueta": "Primer avance",
+            "votantes": 20827,
+            "participacionPct": 42.96
+          }
+        },
+        {
+          "hora": "Cierre",
+          "etiqueta": "Cierre de la jornada",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctEscrutado": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 67.26
+        }
+      ],
+      "nombre": "Málaga",
+      "poblacion": 1717504
+    },
+    "30": {
+      "fecha": "2026-11-29",
+      "horaTotalizacion": "14:01",
+      "censo": 1099584,
+      "votantes": null,
+      "participacionPct": null,
+      "pctSobreCensoTotal": null,
+      "pctEscrutado": null,
+      "censoAnterior": 1061943,
+      "votantesAnterior": 751711,
+      "participacionPctAnterior": 70.79,
+      "censoAnteriorConCera": 1099703,
+      "participacionPctAnteriorConCera": 68.68,
+      "mesas": 1743,
+      "mesasConstituidas": 1743,
+      "avances": [
+        {
+          "hora": "14:00",
+          "etiqueta": "Primer avance",
+          "votantes": 17882,
+          "participacionPct": 47.44,
+          "pctSobreCensoTotal": 1.63,
+          "pctMesasNotificadas": 3.44,
+          "mesasNotificadas": 60,
+          "participacionPctAnterior": 44.24
+        },
+        {
+          "hora": "18:00",
+          "etiqueta": "Segundo avance",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 55.09,
+          "arrastrado": {
+            "hora": "14:00",
+            "etiqueta": "Primer avance",
+            "votantes": 17882,
+            "participacionPct": 47.44
+          }
+        },
+        {
+          "hora": "Cierre",
+          "etiqueta": "Cierre de la jornada",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctEscrutado": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 70.79
+        }
+      ],
+      "nombre": "Murcia",
+      "poblacion": 1531878
+    },
+    "31": {
+      "fecha": "2026-11-29",
+      "horaTotalizacion": "14:01",
+      "censo": 500298,
+      "votantes": null,
+      "participacionPct": null,
+      "pctSobreCensoTotal": null,
+      "pctEscrutado": null,
+      "censoAnterior": 489978,
+      "votantesAnterior": 342284,
+      "participacionPctAnterior": 69.86,
+      "censoAnteriorConCera": 519918,
+      "participacionPctAnteriorConCera": 66.37,
+      "mesas": 956,
+      "mesasConstituidas": 956,
+      "avances": [
+        {
+          "hora": "14:00",
+          "etiqueta": "Primer avance",
+          "votantes": 14826,
+          "participacionPct": 47.2,
+          "pctSobreCensoTotal": 2.96,
+          "pctMesasNotificadas": 6.38,
+          "mesasNotificadas": 61,
+          "participacionPctAnterior": 41.28
+        },
+        {
+          "hora": "18:00",
+          "etiqueta": "Segundo avance",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 51.77,
+          "arrastrado": {
+            "hora": "14:00",
+            "etiqueta": "Primer avance",
+            "votantes": 14826,
+            "participacionPct": 47.2
+          }
+        },
+        {
+          "hora": "Cierre",
+          "etiqueta": "Cierre de la jornada",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctEscrutado": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 69.86
+        }
+      ],
+      "nombre": "Navarra",
+      "poblacion": 664117
+    },
+    "32": {
+      "fecha": "2026-11-29",
+      "horaTotalizacion": "14:01",
+      "censo": 249092,
+      "votantes": null,
+      "participacionPct": null,
+      "pctSobreCensoTotal": null,
+      "pctEscrutado": null,
+      "censoAnterior": 252827,
+      "votantesAnterior": 182216,
+      "participacionPctAnterior": 72.07,
+      "censoAnteriorConCera": 355765,
+      "participacionPctAnteriorConCera": 52.86,
+      "mesas": 523,
+      "mesasConstituidas": 523,
+      "avances": [
+        {
+          "hora": "14:00",
+          "etiqueta": "Primer avance",
+          "votantes": 10617,
+          "participacionPct": 43.99,
+          "pctSobreCensoTotal": 4.26,
+          "pctMesasNotificadas": 9.18,
+          "mesasNotificadas": 48,
+          "participacionPctAnterior": 39.03
+        },
+        {
+          "hora": "18:00",
+          "etiqueta": "Segundo avance",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 53.48,
+          "arrastrado": {
+            "hora": "14:00",
+            "etiqueta": "Primer avance",
+            "votantes": 10617,
+            "participacionPct": 43.99
+          }
+        },
+        {
+          "hora": "Cierre",
+          "etiqueta": "Cierre de la jornada",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctEscrutado": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 72.07
+        }
+      ],
+      "nombre": "Ourense",
+      "poblacion": 304280
+    },
+    "33": {
+      "fecha": "2026-11-29",
+      "horaTotalizacion": "14:01",
+      "censo": 835351,
+      "votantes": null,
+      "participacionPct": null,
+      "pctSobreCensoTotal": null,
+      "pctEscrutado": null,
+      "censoAnterior": 835593,
+      "votantesAnterior": 594417,
+      "participacionPctAnterior": 71.14,
+      "censoAnteriorConCera": 959023,
+      "participacionPctAnteriorConCera": 62.9,
+      "mesas": 1443,
+      "mesasConstituidas": 1443,
+      "avances": [
+        {
+          "hora": "14:00",
+          "etiqueta": "Primer avance",
+          "votantes": 28494,
+          "participacionPct": 43.74,
+          "pctSobreCensoTotal": 3.41,
+          "pctMesasNotificadas": 7.97,
+          "mesasNotificadas": 115,
+          "participacionPctAnterior": 39.04
+        },
+        {
+          "hora": "18:00",
+          "etiqueta": "Segundo avance",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 54.11,
+          "arrastrado": {
+            "hora": "14:00",
+            "etiqueta": "Primer avance",
+            "votantes": 28494,
+            "participacionPct": 43.74
+          }
+        },
+        {
+          "hora": "Cierre",
+          "etiqueta": "Cierre de la jornada",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctEscrutado": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 71.14
+        }
+      ],
+      "nombre": "Asturias",
+      "poblacion": 1004686
+    },
+    "34": {
+      "fecha": "2026-11-29",
+      "horaTotalizacion": "14:01",
+      "censo": 128712,
+      "votantes": null,
+      "participacionPct": null,
+      "pctSobreCensoTotal": null,
+      "pctEscrutado": null,
+      "censoAnterior": 130129,
+      "votantesAnterior": 97309,
+      "participacionPctAnterior": 74.78,
+      "censoAnteriorConCera": 137642,
+      "participacionPctAnteriorConCera": 71.26,
+      "mesas": 342,
+      "mesasConstituidas": 342,
+      "avances": [
+        {
+          "hora": "14:00",
+          "etiqueta": "Primer avance",
+          "votantes": 2562,
+          "participacionPct": 41.45,
+          "pctSobreCensoTotal": 1.99,
+          "pctMesasNotificadas": 3.8,
+          "mesasNotificadas": 13,
+          "participacionPctAnterior": 41.08
+        },
+        {
+          "hora": "18:00",
+          "etiqueta": "Segundo avance",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 54.68,
+          "arrastrado": {
+            "hora": "14:00",
+            "etiqueta": "Primer avance",
+            "votantes": 2562,
+            "participacionPct": 41.45
+          }
+        },
+        {
+          "hora": "Cierre",
+          "etiqueta": "Cierre de la jornada",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctEscrutado": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 74.78
+        }
+      ],
+      "nombre": "Palencia",
+      "poblacion": 158008
+    },
+    "35": {
+      "fecha": "2026-11-29",
+      "horaTotalizacion": "14:01",
+      "censo": 872890,
+      "votantes": null,
+      "participacionPct": null,
+      "pctSobreCensoTotal": null,
+      "pctEscrutado": null,
+      "censoAnterior": 843241,
+      "votantesAnterior": 532285,
+      "participacionPctAnterior": 63.12,
+      "censoAnteriorConCera": 898882,
+      "participacionPctAnteriorConCera": 59.51,
+      "mesas": 1559,
+      "mesasConstituidas": 1559,
+      "avances": [
+        {
+          "hora": "14:00",
+          "etiqueta": "Primer avance",
+          "votantes": 21828,
+          "participacionPct": 35.87,
+          "pctSobreCensoTotal": 2.5,
+          "pctMesasNotificadas": 6.8,
+          "mesasNotificadas": 106,
+          "participacionPctAnterior": 28.75
+        },
+        {
+          "hora": "18:00",
+          "etiqueta": "Segundo avance",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 45.0,
+          "arrastrado": {
+            "hora": "14:00",
+            "etiqueta": "Primer avance",
+            "votantes": 21828,
+            "participacionPct": 35.87
+          }
+        },
+        {
+          "hora": "Cierre",
+          "etiqueta": "Cierre de la jornada",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctEscrutado": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 63.12
+        }
+      ],
+      "nombre": "Las Palmas",
+      "poblacion": 1129395
+    },
+    "36": {
+      "fecha": "2026-11-29",
+      "horaTotalizacion": "14:01",
+      "censo": 776140,
+      "votantes": null,
+      "participacionPct": null,
+      "pctSobreCensoTotal": null,
+      "pctEscrutado": null,
+      "censoAnterior": 772695,
+      "votantesAnterior": 569295,
+      "participacionPctAnterior": 73.68,
+      "censoAnteriorConCera": 909434,
+      "participacionPctAnteriorConCera": 63.68,
+      "mesas": 1344,
+      "mesasConstituidas": 1344,
+      "avances": [
+        {
+          "hora": "14:00",
+          "etiqueta": "Primer avance",
+          "votantes": 18209,
+          "participacionPct": 43.31,
+          "pctSobreCensoTotal": 2.35,
+          "pctMesasNotificadas": 5.8,
+          "mesasNotificadas": 78,
+          "participacionPctAnterior": 40.32
+        },
+        {
+          "hora": "18:00",
+          "etiqueta": "Segundo avance",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 57.45,
+          "arrastrado": {
+            "hora": "14:00",
+            "etiqueta": "Primer avance",
+            "votantes": 18209,
+            "participacionPct": 43.31
+          }
+        },
+        {
+          "hora": "Cierre",
+          "etiqueta": "Cierre de la jornada",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctEscrutado": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 73.68
+        }
+      ],
+      "nombre": "Pontevedra",
+      "poblacion": 943015
+    },
+    "37": {
+      "fecha": "2026-11-29",
+      "horaTotalizacion": "14:01",
+      "censo": 268150,
+      "votantes": null,
+      "participacionPct": null,
+      "pctSobreCensoTotal": null,
+      "pctEscrutado": null,
+      "censoAnterior": 268868,
+      "votantesAnterior": 198897,
+      "participacionPctAnterior": 73.98,
+      "censoAnteriorConCera": 300506,
+      "participacionPctAnteriorConCera": 67.03,
+      "mesas": 633,
+      "mesasConstituidas": 633,
+      "avances": [
+        {
+          "hora": "14:00",
+          "etiqueta": "Primer avance",
+          "votantes": 7801,
+          "participacionPct": 44.31,
+          "pctSobreCensoTotal": 2.91,
+          "pctMesasNotificadas": 4.9,
+          "mesasNotificadas": 31,
+          "participacionPctAnterior": 41.74
+        },
+        {
+          "hora": "18:00",
+          "etiqueta": "Segundo avance",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 54.67,
+          "arrastrado": {
+            "hora": "14:00",
+            "etiqueta": "Primer avance",
+            "votantes": 7801,
+            "participacionPct": 44.31
+          }
+        },
+        {
+          "hora": "Cierre",
+          "etiqueta": "Cierre de la jornada",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctEscrutado": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 73.98
+        }
+      ],
+      "nombre": "Salamanca",
+      "poblacion": 325898
+    },
+    "38": {
+      "fecha": "2026-11-29",
+      "horaTotalizacion": "14:01",
+      "censo": 801955,
+      "votantes": null,
+      "participacionPct": null,
+      "pctSobreCensoTotal": null,
+      "pctEscrutado": null,
+      "censoAnterior": 774004,
+      "votantesAnterior": 496119,
+      "participacionPctAnterior": 64.1,
+      "censoAnteriorConCera": 881217,
+      "participacionPctAnteriorConCera": 56.83,
+      "mesas": 1382,
+      "mesasConstituidas": 1382,
+      "avances": [
+        {
+          "hora": "14:00",
+          "etiqueta": "Primer avance",
+          "votantes": 22609,
+          "participacionPct": 36.07,
+          "pctSobreCensoTotal": 2.82,
+          "pctMesasNotificadas": 7.96,
+          "mesasNotificadas": 110,
+          "participacionPctAnterior": 29.08
+        },
+        {
+          "hora": "18:00",
+          "etiqueta": "Segundo avance",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 45.84,
+          "arrastrado": {
+            "hora": "14:00",
+            "etiqueta": "Primer avance",
+            "votantes": 22609,
+            "participacionPct": 36.07
+          }
+        },
+        {
+          "hora": "Cierre",
+          "etiqueta": "Cierre de la jornada",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctEscrutado": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 64.1
+        }
+      ],
+      "nombre": "Santa Cruz de Tenerife",
+      "poblacion": 1048306
+    },
+    "39": {
+      "fecha": "2026-11-29",
+      "horaTotalizacion": "14:01",
+      "censo": 473141,
+      "votantes": null,
+      "participacionPct": null,
+      "pctSobreCensoTotal": null,
+      "pctEscrutado": null,
+      "censoAnterior": 466589,
+      "votantesAnterior": 351698,
+      "participacionPctAnterior": 75.38,
+      "censoAnteriorConCera": 507818,
+      "participacionPctAnteriorConCera": 69.94,
+      "mesas": 742,
+      "mesasConstituidas": 742,
+      "avances": [
+        {
+          "hora": "14:00",
+          "etiqueta": "Primer avance",
+          "votantes": 12408,
+          "participacionPct": 46.48,
+          "pctSobreCensoTotal": 2.62,
+          "pctMesasNotificadas": 6.6,
+          "mesasNotificadas": 49,
+          "participacionPctAnterior": 43.0
+        },
+        {
+          "hora": "18:00",
+          "etiqueta": "Segundo avance",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 60.45,
+          "arrastrado": {
+            "hora": "14:00",
+            "etiqueta": "Primer avance",
+            "votantes": 12408,
+            "participacionPct": 46.48
+          }
+        },
+        {
+          "hora": "Cierre",
+          "etiqueta": "Cierre de la jornada",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctEscrutado": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 75.38
+        }
+      ],
+      "nombre": "Cantabria",
+      "poblacion": 585402
+    },
+    "40": {
+      "fecha": "2026-11-29",
+      "horaTotalizacion": "14:01",
+      "censo": 117269,
+      "votantes": null,
+      "participacionPct": null,
+      "pctSobreCensoTotal": null,
+      "pctEscrutado": null,
+      "censoAnterior": 115809,
+      "votantesAnterior": 89381,
+      "participacionPctAnterior": 77.18,
+      "censoAnteriorConCera": 119454,
+      "participacionPctAnteriorConCera": 75.3,
+      "mesas": 328,
+      "mesasConstituidas": 328,
+      "avances": [
+        {
+          "hora": "14:00",
+          "etiqueta": "Primer avance",
+          "votantes": 2037,
+          "participacionPct": 48.28,
+          "pctSobreCensoTotal": 1.74,
+          "pctMesasNotificadas": 5.49,
+          "mesasNotificadas": 18,
+          "participacionPctAnterior": 43.87
+        },
+        {
+          "hora": "18:00",
+          "etiqueta": "Segundo avance",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 58.0,
+          "arrastrado": {
+            "hora": "14:00",
+            "etiqueta": "Primer avance",
+            "votantes": 2037,
+            "participacionPct": 48.28
+          }
+        },
+        {
+          "hora": "Cierre",
+          "etiqueta": "Cierre de la jornada",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctEscrutado": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 77.18
+        }
+      ],
+      "nombre": "Segovia",
+      "poblacion": 153803
+    },
+    "41": {
+      "fecha": "2026-11-29",
+      "horaTotalizacion": "14:01",
+      "censo": 1563228,
+      "votantes": null,
+      "participacionPct": null,
+      "pctSobreCensoTotal": null,
+      "pctEscrutado": null,
+      "censoAnterior": 1525548,
+      "votantesAnterior": 1070436,
+      "participacionPctAnterior": 70.17,
+      "censoAnteriorConCera": 1564082,
+      "participacionPctAnteriorConCera": 68.74,
+      "mesas": 2625,
+      "mesasConstituidas": 2625,
+      "avances": [
+        {
+          "hora": "14:00",
+          "etiqueta": "Primer avance",
+          "votantes": 44583,
+          "participacionPct": 44.36,
+          "pctSobreCensoTotal": 2.85,
+          "pctMesasNotificadas": 6.36,
+          "mesasNotificadas": 167,
+          "participacionPctAnterior": 42.77
+        },
+        {
+          "hora": "18:00",
+          "etiqueta": "Segundo avance",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 53.34,
+          "arrastrado": {
+            "hora": "14:00",
+            "etiqueta": "Primer avance",
+            "votantes": 44583,
+            "participacionPct": 44.36
+          }
+        },
+        {
+          "hora": "Cierre",
+          "etiqueta": "Cierre de la jornada",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctEscrutado": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 70.17
+        }
+      ],
+      "nombre": "Sevilla",
+      "poblacion": 1948393
+    },
+    "42": {
+      "fecha": "2026-11-29",
+      "horaTotalizacion": "14:01",
+      "censo": 68010,
+      "votantes": null,
+      "participacionPct": null,
+      "pctSobreCensoTotal": null,
+      "pctEscrutado": null,
+      "censoAnterior": 68463,
+      "votantesAnterior": 50479,
+      "participacionPctAnterior": 73.73,
+      "censoAnteriorConCera": 75768,
+      "participacionPctAnteriorConCera": 67.52,
+      "mesas": 257,
+      "mesasConstituidas": 257,
+      "avances": [
+        {
+          "hora": "14:00",
+          "etiqueta": "Primer avance",
+          "votantes": 2491,
+          "participacionPct": 45.83,
+          "pctSobreCensoTotal": 3.66,
+          "pctMesasNotificadas": 5.06,
+          "mesasNotificadas": 13,
+          "participacionPctAnterior": 40.71
+        },
+        {
+          "hora": "18:00",
+          "etiqueta": "Segundo avance",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 52.91,
+          "arrastrado": {
+            "hora": "14:00",
+            "etiqueta": "Primer avance",
+            "votantes": 2491,
+            "participacionPct": 45.83
+          }
+        },
+        {
+          "hora": "Cierre",
+          "etiqueta": "Cierre de la jornada",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctEscrutado": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 73.73
+        }
+      ],
+      "nombre": "Soria",
+      "poblacion": 88377
+    },
+    "43": {
+      "fecha": "2026-11-29",
+      "horaTotalizacion": "14:01",
+      "censo": 599500,
+      "votantes": null,
+      "participacionPct": null,
+      "pctSobreCensoTotal": null,
+      "pctEscrutado": null,
+      "censoAnterior": 575113,
+      "votantesAnterior": 370434,
+      "participacionPctAnterior": 64.41,
+      "censoAnteriorConCera": 596689,
+      "participacionPctAnteriorConCera": 62.42,
+      "mesas": 1072,
+      "mesasConstituidas": 1072,
+      "avances": [
+        {
+          "hora": "14:00",
+          "etiqueta": "Primer avance",
+          "votantes": 14740,
+          "participacionPct": 43.81,
+          "pctSobreCensoTotal": 2.46,
+          "pctMesasNotificadas": 5.13,
+          "mesasNotificadas": 55,
+          "participacionPctAnterior": 37.55
+        },
+        {
+          "hora": "18:00",
+          "etiqueta": "Segundo avance",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 49.32,
+          "arrastrado": {
+            "hora": "14:00",
+            "etiqueta": "Primer avance",
+            "votantes": 14740,
+            "participacionPct": 43.81
+          }
+        },
+        {
+          "hora": "Cierre",
+          "etiqueta": "Cierre de la jornada",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctEscrutado": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 64.41
+        }
+      ],
+      "nombre": "Tarragona",
+      "poblacion": 830075
+    },
+    "44": {
+      "fecha": "2026-11-29",
+      "horaTotalizacion": "14:01",
+      "censo": 100354,
+      "votantes": null,
+      "participacionPct": null,
+      "pctSobreCensoTotal": null,
+      "pctEscrutado": null,
+      "censoAnterior": 101249,
+      "votantesAnterior": 76118,
+      "participacionPctAnterior": 75.18,
+      "censoAnteriorConCera": 106352,
+      "participacionPctAnteriorConCera": 71.99,
+      "mesas": 328,
+      "mesasConstituidas": 328,
+      "avances": [
+        {
+          "hora": "14:00",
+          "etiqueta": "Primer avance",
+          "votantes": 4925,
+          "participacionPct": 47.23,
+          "pctSobreCensoTotal": 4.91,
+          "pctMesasNotificadas": 7.32,
+          "mesasNotificadas": 24,
+          "participacionPctAnterior": 41.93
+        },
+        {
+          "hora": "18:00",
+          "etiqueta": "Segundo avance",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 54.26,
+          "arrastrado": {
+            "hora": "14:00",
+            "etiqueta": "Primer avance",
+            "votantes": 4925,
+            "participacionPct": 47.23
+          }
+        },
+        {
+          "hora": "Cierre",
+          "etiqueta": "Cierre de la jornada",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctEscrutado": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 75.18
+        }
+      ],
+      "nombre": "Teruel",
+      "poblacion": 134421
+    },
+    "45": {
+      "fecha": "2026-11-29",
+      "horaTotalizacion": "14:01",
+      "censo": 553837,
+      "votantes": null,
+      "participacionPct": null,
+      "pctSobreCensoTotal": null,
+      "pctEscrutado": null,
+      "censoAnterior": 529311,
+      "votantesAnterior": 391467,
+      "participacionPctAnterior": 73.96,
+      "censoAnteriorConCera": 542567,
+      "participacionPctAnteriorConCera": 72.43,
+      "mesas": 932,
+      "mesasConstituidas": 932,
+      "avances": [
+        {
+          "hora": "14:00",
+          "etiqueta": "Primer avance",
+          "votantes": 11178,
+          "participacionPct": 47.72,
+          "pctSobreCensoTotal": 2.02,
+          "pctMesasNotificadas": 4.72,
+          "mesasNotificadas": 44,
+          "participacionPctAnterior": 45.34
+        },
+        {
+          "hora": "18:00",
+          "etiqueta": "Segundo avance",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 57.54,
+          "arrastrado": {
+            "hora": "14:00",
+            "etiqueta": "Primer avance",
+            "votantes": 11178,
+            "participacionPct": 47.72
+          }
+        },
+        {
+          "hora": "Cierre",
+          "etiqueta": "Cierre de la jornada",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctEscrutado": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 73.96
+        }
+      ],
+      "nombre": "Toledo",
+      "poblacion": 713453
+    },
+    "46": {
+      "fecha": "2026-11-29",
+      "horaTotalizacion": "14:01",
+      "censo": 1984250,
+      "votantes": null,
+      "participacionPct": null,
+      "pctSobreCensoTotal": null,
+      "pctEscrutado": null,
+      "censoAnterior": 1928949,
+      "votantesAnterior": 1443668,
+      "participacionPctAnterior": 74.84,
+      "censoAnteriorConCera": 1999340,
+      "participacionPctAnteriorConCera": 72.58,
+      "mesas": 3207,
+      "mesasConstituidas": 3207,
+      "avances": [
+        {
+          "hora": "14:00",
+          "etiqueta": "Primer avance",
+          "votantes": 45094,
+          "participacionPct": 51.6,
+          "pctSobreCensoTotal": 2.27,
+          "pctMesasNotificadas": 4.52,
+          "mesasNotificadas": 145,
+          "participacionPctAnterior": 46.77
+        },
+        {
+          "hora": "18:00",
+          "etiqueta": "Segundo avance",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 58.53,
+          "arrastrado": {
+            "hora": "14:00",
+            "etiqueta": "Primer avance",
+            "votantes": 45094,
+            "participacionPct": 51.6
+          }
+        },
+        {
+          "hora": "Cierre",
+          "etiqueta": "Cierre de la jornada",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctEscrutado": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 74.84
+        }
+      ],
+      "nombre": "València/Valencia",
+      "poblacion": 2605757
+    },
+    "47": {
+      "fecha": "2026-11-29",
+      "horaTotalizacion": "14:01",
+      "censo": 422416,
+      "votantes": null,
+      "participacionPct": null,
+      "pctSobreCensoTotal": null,
+      "pctEscrutado": null,
+      "censoAnterior": 416646,
+      "votantesAnterior": 317147,
+      "participacionPctAnterior": 76.12,
+      "censoAnteriorConCera": 431381,
+      "participacionPctAnteriorConCera": 74.02,
+      "mesas": 774,
+      "mesasConstituidas": 774,
+      "avances": [
+        {
+          "hora": "14:00",
+          "etiqueta": "Primer avance",
+          "votantes": 18794,
+          "participacionPct": 45.01,
+          "pctSobreCensoTotal": 4.45,
+          "pctMesasNotificadas": 8.91,
+          "mesasNotificadas": 69,
+          "participacionPctAnterior": 42.6
+        },
+        {
+          "hora": "18:00",
+          "etiqueta": "Segundo avance",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 55.72,
+          "arrastrado": {
+            "hora": "14:00",
+            "etiqueta": "Primer avance",
+            "votantes": 18794,
+            "participacionPct": 45.01
+          }
+        },
+        {
+          "hora": "Cierre",
+          "etiqueta": "Cierre de la jornada",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctEscrutado": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 76.12
+        }
+      ],
+      "nombre": "Valladolid",
+      "poblacion": 517975
+    },
+    "48": {
+      "fecha": "2026-11-29",
+      "horaTotalizacion": "14:01",
+      "censo": 909176,
+      "votantes": null,
+      "participacionPct": null,
+      "pctSobreCensoTotal": null,
+      "pctEscrutado": null,
+      "censoAnterior": 900563,
+      "votantesAnterior": 611348,
+      "participacionPctAnterior": 67.89,
+      "censoAnteriorConCera": 942983,
+      "participacionPctAnteriorConCera": 65.21,
+      "mesas": 1402,
+      "mesasConstituidas": 1402,
+      "avances": [
+        {
+          "hora": "14:00",
+          "etiqueta": "Primer avance",
+          "votantes": 13468,
+          "participacionPct": 46.6,
+          "pctSobreCensoTotal": 1.48,
+          "pctMesasNotificadas": 3.28,
+          "mesasNotificadas": 46,
+          "participacionPctAnterior": 36.6
+        },
+        {
+          "hora": "18:00",
+          "etiqueta": "Segundo avance",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 53.39,
+          "arrastrado": {
+            "hora": "14:00",
+            "etiqueta": "Primer avance",
+            "votantes": 13468,
+            "participacionPct": 46.6
+          }
+        },
+        {
+          "hora": "Cierre",
+          "etiqueta": "Cierre de la jornada",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctEscrutado": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 67.89
+        }
+      ],
+      "nombre": "Bizkaia",
+      "poblacion": 1149344
+    },
+    "49": {
+      "fecha": "2026-11-29",
+      "horaTotalizacion": "14:01",
+      "censo": 138140,
+      "votantes": null,
+      "participacionPct": null,
+      "pctSobreCensoTotal": null,
+      "pctEscrutado": null,
+      "censoAnterior": 142159,
+      "votantesAnterior": 102925,
+      "participacionPctAnterior": 72.4,
+      "censoAnteriorConCera": 162998,
+      "participacionPctAnteriorConCera": 64.22,
+      "mesas": 368,
+      "mesasConstituidas": 368,
+      "avances": [
+        {
+          "hora": "14:00",
+          "etiqueta": "Primer avance",
+          "votantes": 3990,
+          "participacionPct": 42.77,
+          "pctSobreCensoTotal": 2.89,
+          "pctMesasNotificadas": 4.89,
+          "mesasNotificadas": 18,
+          "participacionPctAnterior": 40.88
+        },
+        {
+          "hora": "18:00",
+          "etiqueta": "Segundo avance",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 54.47,
+          "arrastrado": {
+            "hora": "14:00",
+            "etiqueta": "Primer avance",
+            "votantes": 3990,
+            "participacionPct": 42.77
+          }
+        },
+        {
+          "hora": "Cierre",
+          "etiqueta": "Cierre de la jornada",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctEscrutado": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 72.4
+        }
+      ],
+      "nombre": "Zamora",
+      "poblacion": 167215
+    },
+    "50": {
+      "fecha": "2026-11-29",
+      "horaTotalizacion": "14:01",
+      "censo": 729968,
+      "votantes": null,
+      "participacionPct": null,
+      "pctSobreCensoTotal": null,
+      "pctEscrutado": null,
+      "censoAnterior": 713505,
+      "votantesAnterior": 519339,
+      "participacionPctAnterior": 72.79,
+      "censoAnteriorConCera": 740060,
+      "participacionPctAnteriorConCera": 70.73,
+      "mesas": 1484,
+      "mesasConstituidas": 1484,
+      "avances": [
+        {
+          "hora": "14:00",
+          "etiqueta": "Primer avance",
+          "votantes": 12799,
+          "participacionPct": 49.37,
+          "pctSobreCensoTotal": 1.75,
+          "pctMesasNotificadas": 3.71,
+          "mesasNotificadas": 55,
+          "participacionPctAnterior": 42.28
+        },
+        {
+          "hora": "18:00",
+          "etiqueta": "Segundo avance",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 52.33,
+          "arrastrado": {
+            "hora": "14:00",
+            "etiqueta": "Primer avance",
+            "votantes": 12799,
+            "participacionPct": 49.37
+          }
+        },
+        {
+          "hora": "Cierre",
+          "etiqueta": "Cierre de la jornada",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctEscrutado": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 72.79
+        }
+      ],
+      "nombre": "Zaragoza",
+      "poblacion": 966438
+    },
+    "51": {
+      "fecha": "2026-11-29",
+      "horaTotalizacion": "14:01",
+      "censo": 62231,
+      "votantes": null,
+      "participacionPct": null,
+      "pctSobreCensoTotal": null,
+      "pctEscrutado": null,
+      "censoAnterior": 60335,
+      "votantesAnterior": 33585,
+      "participacionPctAnterior": 55.66,
+      "censoAnteriorConCera": 63310,
+      "participacionPctAnteriorConCera": 53.19,
+      "mesas": 96,
+      "mesasConstituidas": 96,
+      "avances": [
+        {
+          "hora": "14:00",
+          "etiqueta": "Primer avance",
+          "votantes": 1458,
+          "participacionPct": 37.1,
+          "pctSobreCensoTotal": 2.34,
+          "pctMesasNotificadas": 7.29,
+          "mesasNotificadas": 7,
+          "participacionPctAnterior": 27.44
+        },
+        {
+          "hora": "18:00",
+          "etiqueta": "Segundo avance",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 39.3,
+          "arrastrado": {
+            "hora": "14:00",
+            "etiqueta": "Primer avance",
+            "votantes": 1458,
+            "participacionPct": 37.1
+          }
+        },
+        {
+          "hora": "Cierre",
+          "etiqueta": "Cierre de la jornada",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctEscrutado": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 55.66
+        }
+      ],
+      "nombre": "Ceuta",
+      "poblacion": 83117
+    },
+    "52": {
+      "fecha": "2026-11-29",
+      "horaTotalizacion": "14:01",
+      "censo": 57087,
+      "votantes": null,
+      "participacionPct": null,
+      "pctSobreCensoTotal": null,
+      "pctEscrutado": null,
+      "censoAnterior": 55150,
+      "votantesAnterior": 27472,
+      "participacionPctAnterior": 49.81,
+      "censoAnteriorConCera": 61118,
+      "participacionPctAnteriorConCera": 45.24,
+      "mesas": 87,
+      "mesasConstituidas": 87,
+      "avances": [
+        {
+          "hora": "14:00",
+          "etiqueta": "Primer avance",
+          "votantes": 429,
+          "participacionPct": 37.99,
+          "pctSobreCensoTotal": 0.75,
+          "pctMesasNotificadas": 2.3,
+          "mesasNotificadas": 2,
+          "participacionPctAnterior": 23.3
+        },
+        {
+          "hora": "18:00",
+          "etiqueta": "Segundo avance",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 31.94,
+          "arrastrado": {
+            "hora": "14:00",
+            "etiqueta": "Primer avance",
+            "votantes": 429,
+            "participacionPct": 37.99
+          }
+        },
+        {
+          "hora": "Cierre",
+          "etiqueta": "Cierre de la jornada",
+          "votantes": null,
+          "participacionPct": null,
+          "pctSobreCensoTotal": null,
+          "pctEscrutado": null,
+          "pctMesasNotificadas": null,
+          "mesasNotificadas": null,
+          "participacionPctAnterior": 49.81
+        }
+      ],
+      "nombre": "Melilla",
+      "poblacion": 85170
+    }
+  }
+}
