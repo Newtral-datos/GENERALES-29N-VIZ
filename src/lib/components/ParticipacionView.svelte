@@ -34,6 +34,7 @@
 	// Senado; aquí se calcula una sola vez y se reparte hacia abajo, para que
 	// todo el bloque se mueva junto según avanza la jornada.
 	let activeIdx = $derived(indiceAvanceActivo(nacional));
+
 </script>
 
 <main class="main">

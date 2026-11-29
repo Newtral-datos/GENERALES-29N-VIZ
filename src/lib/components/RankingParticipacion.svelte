@@ -1,30 +1,58 @@
 <script lang="ts">
 	import { CONVOCATORIA_ANTERIOR } from '#lib/config';
-	import { getParticipacion, type ArrastreAvance, type ParticipacionProvincia } from '#lib/data';
+	import {
+		getParticipacion,
+		getCcaaProvincias,
+		getCodigosCcaa,
+		agregarComunidadesParticipacion,
+		type ArrastreAvance,
+		type ParticipacionProvincia
+	} from '#lib/data';
 	import { pctDelCorte } from '#lib/participacion';
 
 	// activeIdx viene de ParticipacionView: mismo avance activo que las
 	// cajitas de arriba y el mapa.
 	let { activeIdx }: { activeIdx: number } = $props();
 
+	// Qué ámbitos lista la tabla. Lo elige el lector y es independiente del nivel
+	// del mapa: estar mirando una provincia en el mapa no obliga a perder de
+	// vista el ranking de comunidades. No hay nivel municipal aquí — un ranking
+	// de los 8.132 municipios de España no es una lista.
+	let ambito = $state<'ccaa' | 'provincia'>('ccaa');
+
 	let provincias = $state<Record<string, ParticipacionProvincia> | null>(null);
+	let comunidades = $state<Record<string, ParticipacionProvincia> | null>(null);
 
 	$effect(() => {
 		getParticipacion().then((d) => {
 			provincias = d.provincias;
 		});
+
+		Promise.all([getParticipacion(), getCcaaProvincias(), getCodigosCcaa()]).then(
+			([d, ccaaDeProv, codigos]) => {
+				comunidades = agregarComunidadesParticipacion(d.provincias, ccaaDeProv, codigos);
+			}
+		);
 	});
+
+	let ambitos = $derived(ambito === 'ccaa' ? comunidades : provincias);
+
+	// Cómo se ordena. La tabla enseña siempre las dos cifras —el porcentaje de
+	// hoy y la diferencia con 2023—, así que esto no cambia qué se ve: cambia
+	// qué pregunta responde la lista. Dónde se vota más y dónde más ha cambiado
+	// el comportamiento casi nunca son los mismos territorios.
+	let ordenarPor = $state<'pct' | 'delta'>('delta');
 
 	// Mismo motivo que el rótulo de los dos mapas: con las tres cajas de arriba
 	// enseñando cifra, el ranking tiene que decir de qué corte es el suyo.
 	let corteActivo = $derived.by(() => {
-		if (!provincias || activeIdx < 0) return null;
-		return Object.values(provincias)[0]?.avances[activeIdx] ?? null;
+		if (!ambitos || activeIdx < 0) return null;
+		return Object.values(ambitos)[0]?.avances[activeIdx] ?? null;
 	});
 
 	let filas = $derived.by(() => {
-		if (!provincias || activeIdx < 0) return [];
-		return Object.entries(provincias)
+		if (!ambitos || activeIdx < 0) return [];
+		return Object.entries(ambitos)
 			.map(([cod, p]) => {
 				const resuelto = pctDelCorte(p.avances[activeIdx]);
 				return {
@@ -43,7 +71,15 @@
 						: (p.avances[activeIdx]?.participacionPctAnterior ?? null)
 				};
 			})
-			.filter((p): p is Fila => p.pct !== null);
+			.filter((p): p is Fila => p.pct !== null)
+			.map((p) => ({
+				...p,
+				// La diferencia en puntos con el mismo corte de la convocatoria
+				// anterior. `null` cuando no hay con qué comparar — no un 0, que
+				// significaría "igual que entonces" (misma norma que el resto del
+				// panel con `pctVotosAnterior`).
+				delta: p.previo === null ? null : Math.round((p.pct - p.previo) * 100) / 100
+			}));
 	});
 
 	type Fila = {
@@ -65,8 +101,25 @@
 	 * no están votando menos, solo contando más tarde — el mismo error que el
 	 * AGENTS.md avisa del filtro de "está en juego": el titular sugiere una
 	 * selección que no existe.
+	 *
+	 * El orden lo elige el lector (ver `ordenarPor`); las dos cifras se ven en
+	 * los dos casos.
 	 */
-	let ranking = $derived(filas.filter((p) => !p.arrastrado).sort((a, b) => b.pct - a.pct));
+	let ranking = $derived.by(() => {
+		// `.sort()` sobre el array que acaba de devolver `.filter()`, que ya es una
+		// copia: nada de `toSorted`, que es Safari 17+ y aquí no aporta nada.
+		// Las que no tienen comparativa no pueden colocarse en ningún sitio del
+		// orden: van al final, con un guion, en vez de colarse arriba o abajo
+		// como si su delta fuera 0.
+		const lista = filas.filter((p) => !p.arrastrado);
+		if (ordenarPor === 'pct') return lista.sort((a, b) => b.pct - a.pct);
+		return lista.sort((a, b) => {
+			if (a.delta === null && b.delta === null) return b.pct - a.pct;
+			if (a.delta === null) return 1;
+			if (b.delta === null) return -1;
+			return b.delta - a.delta;
+		});
+	});
 
 	// Fuera del orden, pero no fuera de la pieza: antes se caían de la lista sin
 	// dejar rastro y el ranking pasaba de 52 filas a 30 sin decir por qué.
@@ -75,17 +128,55 @@
 
 <div class="panel">
 	<p class="kicker">
-		Ranking de provincias{#if corteActivo}
+		Ranking{#if corteActivo}
 			— {corteActivo.etiqueta.toLowerCase()}{corteActivo.hora !== 'Cierre' ? ` (${corteActivo.hora})` : ''}
 		{/if}
 	</p>
 
-	{#if !provincias}
+	{#if !ambitos}
 		<p class="loading">Cargando…</p>
 	{:else if activeIdx < 0}
 		<p class="loading">Esperando el primer avance de participación…</p>
 	{:else}
-		<ul class="ranking">
+		<!-- Dos grupos y dos preguntas: qué se lista y cómo se ordena. Botones y
+		     no desplegables porque son dos opciones cada uno — se ven las dos a la
+		     vez y cambiar cuesta un toque. El filete los separa para que no se
+		     lean como un grupo de cuatro. -->
+		<div class="orden">
+			<div class="grupo">
+				<button
+					type="button"
+					class:activo={ambito === 'ccaa'}
+					aria-pressed={ambito === 'ccaa'}
+					onclick={() => (ambito = 'ccaa')}>Comunidades</button
+				>
+				<button
+					type="button"
+					class:activo={ambito === 'provincia'}
+					aria-pressed={ambito === 'provincia'}
+					onclick={() => (ambito = 'provincia')}>Provincias</button
+				>
+			</div>
+
+			<span class="sep" aria-hidden="true"></span>
+
+			<div class="grupo">
+				<button
+					type="button"
+					class:activo={ordenarPor === 'pct'}
+					aria-pressed={ordenarPor === 'pct'}
+					onclick={() => (ordenarPor = 'pct')}>% actual</button
+				>
+				<button
+					type="button"
+					class:activo={ordenarPor === 'delta'}
+					aria-pressed={ordenarPor === 'delta'}
+					onclick={() => (ordenarPor = 'delta')}>Dif. {CONVOCATORIA_ANTERIOR}</button
+				>
+			</div>
+		</div>
+
+		<ul class="ranking con-delta">
 			{#each ranking as p, i (p.cod)}
 				<li>
 					<span class="rank">{i + 1}</span>
@@ -105,6 +196,20 @@
 						{/if}
 					</span>
 					<span class="valor">{p.pct.toLocaleString('es-ES', { minimumFractionDigits: 1 })}%</span>
+					<!-- La clave de orden tiene que verse: una lista ordenada por algo
+					     que no está en pantalla no se puede leer. -->
+					{#if p.delta === null}
+						<span class="delta sin-dato" title="Sin cifra comparable de {CONVOCATORIA_ANTERIOR}"
+							>—</span
+						>
+					{:else}
+						<span class="delta" class:up={p.delta > 0} class:down={p.delta < 0}
+							>{p.delta > 0 ? '+' : ''}{p.delta.toLocaleString('es-ES', {
+								minimumFractionDigits: 1,
+								maximumFractionDigits: 1
+							})}</span
+						>
+					{/if}
 				</li>
 			{/each}
 		</ul>
@@ -177,6 +282,89 @@
 		border-bottom: 1px solid #f0f0f0;
 	}
 
+	/* El ancho sale del nombre, no de la barra: a 390px la columna de la
+	   provincia ya va con elipsis y quitarle 38px más la deja ilegible. */
+	.ranking.con-delta li {
+		grid-template-columns: 18px 84px 1fr 44px 38px;
+	}
+
+	.orden {
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: center;
+		align-items: center;
+		gap: 6px;
+		margin: 0 0 8px 0;
+	}
+
+	.grupo {
+		display: flex;
+		gap: 6px;
+	}
+
+	/* Separa "qué se lista" de "cómo se ordena". Se esconde si los dos grupos
+	   caen en líneas distintas al envolver: ahí ya separa el salto. */
+	.sep {
+		width: 1px;
+		align-self: stretch;
+		background: var(--border);
+		margin: 0 2px;
+	}
+
+	
+
+	
+
+	
+
+	.orden button {
+		font-family: var(--font-display);
+		font-size: 9px;
+		font-weight: 700;
+		letter-spacing: 0.06em;
+		text-transform: uppercase;
+		color: var(--grey);
+		background: none;
+		border: 1px solid var(--border);
+		padding: 3px 8px;
+		cursor: pointer;
+		transition:
+			transform 0.12s,
+			box-shadow 0.12s;
+	}
+
+	.orden button:hover {
+		/* Sombra de sello del workspace, igual que el resto de lo pulsable. */
+		transform: translate(-2px, -2px);
+		box-shadow: var(--shadow-hard);
+	}
+
+	.orden button.activo {
+		color: var(--ink);
+		border-color: var(--ink);
+	}
+
+	.delta {
+		font-family: var(--font-mono);
+		font-size: 10px;
+		font-weight: 700;
+		text-align: right;
+		color: var(--grey);
+		font-variant-numeric: tabular-nums;
+	}
+
+	.delta.up {
+		color: #0a7a4a;
+	}
+
+	.delta.down {
+		color: var(--stamp);
+	}
+
+	.delta.sin-dato {
+		color: var(--rule);
+	}
+
 	.rank {
 		font-family: var(--font-mono);
 		font-size: 9px;
@@ -208,8 +396,6 @@
 		background: var(--c);
 		border-radius: 0 4px 4px 0;
 	}
-
-
 
 	.marca-anterior {
 		position: absolute;

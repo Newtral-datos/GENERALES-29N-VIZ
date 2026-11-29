@@ -1,6 +1,12 @@
 <script lang="ts">
-	import { CONVOCATORIA } from '#lib/config';
-	import { getParticipacion, type ParticipacionProvincia } from '#lib/data';
+	import { CONVOCATORIA, CONVOCATORIA_ANTERIOR } from '#lib/config';
+	import {
+		getParticipacion,
+		getCcaaProvincias,
+		getCodigosCcaa,
+		agregarComunidadesParticipacion,
+		type ParticipacionProvincia
+	} from '#lib/data';
 	import { RAMPA, escalaDe, colorDeAmbito } from '#lib/escala-participacion';
 	import { formatMiles } from '#lib/format';
 	import { pctDelCorte } from '#lib/participacion';
@@ -28,18 +34,28 @@
 	// bloque según avanza la jornada (-1 = todavía sin ningún avance publicado).
 	let { activeIdx }: { activeIdx: number } = $props();
 
+	// El nivel que se está viendo. Es asunto del mapa y de nadie más: la tabla
+	// de al lado tiene su propio selector, porque querer ver el mapa de una
+	// provincia y la tabla de comunidades a la vez es una petición razonable.
+	let nivel = $state<'ccaa' | 'provincia' | 'municipio'>('ccaa');
+
 	let provincias = $state<Record<string, ParticipacionProvincia> | null>(null);
+	let comunidades = $state<Record<string, ParticipacionProvincia> | null>(null);
 
 	$effect(() => {
 		getParticipacion().then((d) => {
 			provincias = d.provincias;
 		});
-	});
 
-	// El nivel en el que está el mapa, para saber si toca enseñar esta leyenda:
-	// en el municipal manda la del mapa de municipios, que tiene su propia
-	// escala.
-	let nivel = $state<'ccaa' | 'provincia' | 'municipio'>('provincia');
+		// El nivel de comunidad se agrega en el cliente desde las 52 provincias:
+		// el JSON de participación no trae bloque `comunidades` (ver
+		// `agregarComunidadesParticipacion`, que explica por qué y que es deuda).
+		Promise.all([getParticipacion(), getCcaaProvincias(), getCodigosCcaa()]).then(
+			([d, ccaaDeProv, codigos]) => {
+				comunidades = agregarComunidadesParticipacion(d.provincias, ccaaDeProv, codigos);
+			}
+		);
+	});
 
 	// Valor del avance activo para una provincia; null si ese corte todavía no
 	// tiene dato (antes de que se publique, o antes del primer avance de todos).
@@ -66,10 +82,15 @@
 	 * representando — es lo que hace la línea de abajo. Sin eso, comparar los dos
 	 * niveles a ojo lleva a conclusiones falsas.
 	 */
-	let escala = $derived(escalaDe(Object.values(provincias ?? {}).map((p) => pctFor(p))));
+	// Qué conjunto manda en el nivel que se está viendo. En el municipal no se
+	// usa ninguno de los dos: ese nivel lo pinta MapaParticipacionMunicipios con
+	// su propia escala.
+	let ambitos = $derived(nivel === 'ccaa' ? comunidades : provincias);
 
-	function colorFor(codProv: string): string {
-		const p = provincias?.[codProv];
+	let escala = $derived(escalaDe(Object.values(ambitos ?? {}).map((p) => pctFor(p))));
+
+	function colorFor(cod: string): string {
+		const p = ambitos?.[cod];
 		return colorDeAmbito(p ? pctFor(p) : null, escala);
 	}
 
@@ -98,14 +119,15 @@
 			(arrastradas > 0
 				? ` — ${arrastradas === 1 ? '1 provincia' : `${arrastradas} provincias`} sin notificar este corte: se pinta${arrastradas === 1 ? '' : 'n'} con el avance anterior`
 				: '') +
-			' — pasa el ratón por una provincia para ver el detalle, pulsa para bajar a sus municipios'
+			(nivel === 'ccaa'
+				? ' — pasa el ratón por una comunidad para ver el detalle, pulsa para bajar a sus provincias'
+				: ' — pasa el ratón por una provincia para ver el detalle, pulsa para bajar a sus municipios')
 	);
 </script>
 
 <MapaTerritorios
-	comunidades={null}
+	{comunidades}
 	{provincias}
-	nivelInicial="provincia"
 	bind:nivel
 	color={colorFor}
 	{nota}
@@ -141,13 +163,16 @@
 				</p>
 			{:else if avance?.participacionPctAnterior != null}
 				<!-- La comparativa solo con cifra propia del corte: el
-				     `participacionPctAnterior` es el de ESTE corte en 2019, así que
-				     restarle un porcentaje arrastrado de otra hora daría un delta
-				     entre dos cortes distintos. -->
+				     `participacionPctAnterior` es el de ESTE corte en la convocatoria
+				     anterior, así que restarle un porcentaje arrastrado de otra hora
+				     daría un delta entre dos cortes distintos.
+				     El rótulo sale de `CONVOCATORIA_ANTERIOR`, no escrito a mano:
+				     este popup decía "de 2019" mientras compara con julio de 2023,
+				     y era el único sitio del panel que se quedó sin centralizar. -->
 				{@const delta = Math.round((pct - avance.participacionPctAnterior) * 100) / 100}
 				<p class="popup-delta" class:up={delta > 0} class:down={delta < 0}>
 					{delta > 0 ? '+' : ''}{delta.toLocaleString('es-ES', { minimumFractionDigits: 1 })} pts vs
-					{avance.hora} de 2019
+					{avance.hora} de {CONVOCATORIA_ANTERIOR}
 				</p>
 			{/if}
 		{:else}
@@ -165,7 +190,12 @@
 					</li>
 				{/each}
 			</ul>
-			<p class="leyenda-rango">Escala ajustada a las 52 provincias en este corte</p>
+			<!-- El rango de la escala es el del nivel que se está viendo (ver el
+			     comentario de `escala`), así que la nota tiene que decir cuál es: el
+			     mismo color significa cosas distintas en comunidades y en provincias. -->
+			<p class="leyenda-rango">
+				Escala ajustada a {nivel === 'ccaa' ? 'las 19 comunidades' : 'las 52 provincias'} en este corte
+			</p>
 		{/if}
 	{/snippet}
 

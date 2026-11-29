@@ -6,7 +6,10 @@
 // desde Participación (ParticipacionView.svelte). Cambiar a `true` cuando
 // arranque la jornada electoral y volver a desplegar — no hay lógica de
 // fecha/hora automática, es manual a propósito.
-export const ESCRUTINIO_ABIERTO = true;
+// 28/11: a `false` para publicar el panel la víspera. Hay que volver a ponerlo
+// en `true` mañana y **desplegar otra vez** — es el propio mecanismo de "abrir"
+// el panel, y no lo hace ningún reloj.
+export const ESCRUTINIO_ABIERTO = false;
 
 /**
  * Qué sello de tiempo enseña el faldón mientras no hay datos de la jornada.
@@ -100,7 +103,10 @@ export const DATOS_SIMULADOS = false;
  * `anterior.etiqueta` de los JSON (ver `_comun_29n`).
  */
 export const CONVOCATORIA = '29N';
-export const CONVOCATORIA_ANTERIOR = '23J';
+// 29/11, decisión editorial: "2023" en vez de "23J" en todo el panel. El año se
+// lee sin saber nada; "23J" exige recordar qué fue aquel día. Se cambia aquí y
+// no pieza a pieza, que es justo lo que esta constante viene a evitar.
+export const CONVOCATORIA_ANTERIOR = '2023';
 
 /**
  * A partir de qué % escrutado **de una provincia** su batalla por el último

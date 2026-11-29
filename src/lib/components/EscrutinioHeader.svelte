@@ -211,7 +211,10 @@
 			{#if participacion !== null}
 				<span class="label label-part">Participación</span>
 				<span class="number number-part"
-					>{participacion.toLocaleString('es-ES', { maximumFractionDigits: 1 })}<span
+					>{participacion.toLocaleString('es-ES', {
+						minimumFractionDigits: 2,
+						maximumFractionDigits: 2
+					})}<span
 						class="number-unit">%</span
 					></span
 				>

@@ -322,6 +322,32 @@ export function getCcaaProvincias(): Promise<Record<string, string>> {
 	return cacheCcaaProvincias;
 }
 
+let cacheCodigosCcaa: Promise<Record<string, string>> | null = null;
+
+/**
+ * Nombre de comunidad -> `cod_ccaa`, sacado del propio geojson de comunidades.
+ *
+ * Hace falta porque `ccaa-provincias.json` dice en qué comunidad está cada
+ * provincia **por nombre**, y `MapaTerritorios` indexa los ámbitos por código,
+ * que es la clave de la geometría. Comprobado que los 19 nombres coinciden
+ * exactamente entre los dos ficheros; si algún día dejaran de hacerlo, la
+ * comunidad se quedaría sin datos en silencio, así que el que llama avisa.
+ */
+export function getCodigosCcaa(): Promise<Record<string, string>> {
+	if (!cacheCodigosCcaa) {
+		cacheCodigosCcaa = fetch(asset('data/ccaa.geojson'), { cache: 'no-cache' })
+			.then((res) => {
+				if (!res.ok) throw new Error(`HTTP ${res.status}`);
+				return res.json();
+			})
+			.then((geo: { features: { properties: { ccaa: string; cod_ccaa: string } }[] }) =>
+				Object.fromEntries(geo.features.map((f) => [f.properties.ccaa, f.properties.cod_ccaa]))
+			)
+			.catch(() => ({}));
+	}
+	return cacheCodigosCcaa;
+}
+
 export type MunicipioIndice = { nombre: string; provincia: string; codProv: string; ine: string };
 
 let cacheIndiceMunicipios: Promise<MunicipioIndice[]> | null = null;
@@ -551,6 +577,133 @@ export function getParticipacion(): Promise<Participacion> {
 		cacheParticipacion = leerJsonOVacio<Participacion>(rutaDe('participacion'), PARTICIPACION_VACIA);
 	}
 	return cacheParticipacion;
+}
+
+/**
+ * Las 19 comunidades de participación, agregadas desde las 52 provincias.
+ *
+ * **Esto debería estar en el pipeline, y es deuda declarada.** El fichero del
+ * Ministerio trae ámbito de comunidad (`tipo: CM`), pero
+ * `referencia/avances-23j.json` solo tiene `nacional` y `provincias`, así que un
+ * nivel de comunidad leído del fichero nacería **sin comparativa con 2023** —
+ * que es justo la columna que se quiere mirar. Derivarla exige agregar las
+ * provincias de todas formas, y agregar desde el ámbito más fino es además lo
+ * que manda el AGENTS.md. Se hace aquí y no en `participacion_29n.py` por una
+ * razón de fecha, no de diseño: se pidió el 29/11 con la jornada en marcha y
+ * tocar el script que corre en cada vuelta no compensaba. Mover a `pipeline/`.
+ *
+ * Reglas de la agregación, que son donde está el riesgo de mentir:
+ *
+ * - El porcentaje se pondera por censo (`Σvotantes / Σcenso`), nunca se hace la
+ *   media de los porcentajes provinciales: Soria pesaría igual que Madrid.
+ * - La cifra de la convocatoria anterior se reconstruye igual, pero sobre
+ *   `censoAnterior`, que es otro denominador — usar el censo de hoy para los
+ *   votantes de entonces mete error en las comunidades que más han crecido.
+ * - **Solo entran las provincias con cifra propia de ese corte.** Una provincia
+ *   arrastrada (que aún no ha notificado) traería un votante de otra hora, y la
+ *   suma diría que la comunidad ha votado menos cuando lo que pasa es que una
+ *   provincia cuenta más tarde. Las que faltan se cuentan en `parciales` para
+ *   que el popup pueda decirlo.
+ * - Con ninguna provincia notificada el corte va a `null`, no a 0: el mapa lo
+ *   pinta en el gris de "sin datos", que es la verdad.
+ */
+export function agregarComunidadesParticipacion(
+	provincias: Record<string, ParticipacionProvincia>,
+	ccaaDeProvincia: Record<string, string>,
+	codigosCcaa: Record<string, string>
+): Record<string, ParticipacionProvincia & { parciales: number; totalProvincias: number }> {
+	type Acc = {
+		nombre: string;
+		censo: number;
+		censoAnterior: number;
+		provincias: ParticipacionProvincia[];
+	};
+	const porCcaa: Record<string, Acc> = {};
+
+	for (const [cod, p] of Object.entries(provincias)) {
+		const nombre = ccaaDeProvincia[cod];
+		if (!nombre) continue;
+		const acc = (porCcaa[nombre] ??= {
+			nombre,
+			censo: 0,
+			censoAnterior: 0,
+			provincias: []
+		});
+		acc.censo += p.censo ?? 0;
+		acc.censoAnterior += p.censoAnterior ?? 0;
+		acc.provincias.push(p);
+	}
+
+	const salida: Record<
+		string,
+		ParticipacionProvincia & { parciales: number; totalProvincias: number }
+	> = {};
+
+	for (const acc of Object.values(porCcaa)) {
+		// Los cortes son los mismos en todas las provincias (los escribe el mismo
+		// procesado), así que la primera sirve de plantilla de horas y etiquetas.
+		const plantilla = acc.provincias[0]?.avances ?? [];
+		let parciales = 0;
+
+		const avances: AvanceParticipacion[] = plantilla.map((molde, i) => {
+			let votantes = 0;
+			let censo = 0;
+			let votantesAnt = 0;
+			let censoAnt = 0;
+			let conCifra = 0;
+
+			for (const p of acc.provincias) {
+				const a = p.avances[i];
+				// `arrastrado` = sin cifra propia de este corte. Ver cabecera.
+				if (!a || a.participacionPct === null || a.arrastrado) continue;
+				conCifra++;
+				votantes += a.votantes ?? 0;
+				censo += p.censo ?? 0;
+				if (a.participacionPctAnterior !== null && p.censoAnterior) {
+					votantesAnt += (a.participacionPctAnterior / 100) * p.censoAnterior;
+					censoAnt += p.censoAnterior;
+				}
+			}
+
+			if (i === 0) parciales = acc.provincias.length - conCifra;
+
+			const redondear = (n: number) => Math.round(n * 100) / 100;
+			return {
+				hora: molde.hora,
+				etiqueta: molde.etiqueta,
+				votantes: conCifra > 0 ? votantes : null,
+				participacionPct: conCifra > 0 && censo > 0 ? redondear((votantes / censo) * 100) : null,
+				participacionPctAnterior:
+					censoAnt > 0 ? redondear((votantesAnt / censoAnt) * 100) : null
+			};
+		});
+
+		// El corte que manda para los campos de primer nivel es el último con
+		// cifra, igual que hace el pipeline con el bloque de cada provincia.
+		const ultimo = [...avances].reverse().find((a) => a.participacionPct !== null);
+
+		// La clave es el código, que es por donde la busca el mapa. Sin código no
+		// se publica el ámbito: mejor una comunidad que no se pinta que una
+		// comunidad colgada de una clave que la geometría nunca va a pedir.
+		const cod = codigosCcaa[acc.nombre];
+		if (!cod) continue;
+
+		salida[cod] = {
+			nombre: acc.nombre,
+			poblacion: 0,
+			mesas: acc.provincias.reduce((s, p) => s + (p.mesas ?? 0), 0),
+			censo: acc.censo,
+			censoAnterior: acc.censoAnterior,
+			votantes: ultimo?.votantes ?? 0,
+			participacionPct: ultimo?.participacionPct ?? 0,
+			participacionPctAnterior: ultimo?.participacionPctAnterior ?? null,
+			avances,
+			parciales,
+			totalProvincias: acc.provincias.length
+		} as ParticipacionProvincia & { parciales: number; totalProvincias: number };
+	}
+
+	return salida;
 }
 
 export type PartidoSenado = {
