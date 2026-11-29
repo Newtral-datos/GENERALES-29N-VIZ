@@ -2,8 +2,8 @@
   "_guia": "Senado 29N. Ojo con tres cosas antes de tocar nada: (1) los 209 (`electosTotales`) son los senadores que se ELIGEN en las urnas, y son lo único que este fichero publica: los designados por los parlamentos autonómicos llegan semanas después, su número no está confirmado y NO se publica, así que aquí no hay total de Cámara ni mayoría absoluta — el único umbral es `mitadElectos` (105), que es la mitad de los 209 y no la mayoría del Senado. (2) No hay escaños por municipio: se adjudican por circunscripción. (3) La comparativa con 23J solo puede ser de escaños — el fichero ANT del Senado no trae votos ni candidatos. Partidos ordenados por escaños, votos y resultado anterior.",
   "nacional": {
     "fecha": "2026-11-29",
-    "horaTotalizacion": "21:28",
-    "pctEscrutado": 0.81,
+    "horaTotalizacion": "21:31",
+    "pctEscrutado": 0.96,
     "totalEscanos": 192,
     "electosTotales": 209,
     "mitadElectos": 105,
@@ -13,7 +13,7 @@
         "siglas": "PP",
         "color": "#0557A1",
         "lado": 2,
-        "escanos": 104,
+        "escanos": 102,
         "escanosAnterior": 120
       },
       {
@@ -21,7 +21,7 @@
         "siglas": "SENADO DE PROGRESO",
         "color": "#E10819",
         "lado": 1,
-        "escanos": 60,
+        "escanos": 62,
         "escanosAnterior": 73
       },
       {
@@ -29,7 +29,7 @@
         "siglas": "EH Bildu",
         "color": "#A4CE4E",
         "lado": 1,
-        "escanos": 19,
+        "escanos": 20,
         "escanosAnterior": null
       },
       {
@@ -37,7 +37,7 @@
         "siglas": "JxCAT - JUNTS",
         "color": "#0B8457",
         "lado": 2,
-        "escanos": 6,
+        "escanos": 5,
         "escanosAnterior": 1
       },
       {
@@ -127,17 +127,8 @@
         "siglas": "PP",
         "color": "#0557A1",
         "escanos": 16,
-        "estado": "empate",
-        "empatados": [
-          {
-            "siglas": "PP",
-            "color": "#0557A1"
-          },
-          {
-            "siglas": "SENADO DE PROGRESO",
-            "color": "#E10819"
-          }
-        ]
+        "estado": "claro",
+        "empatados": []
       },
       "composicion": [
         {
@@ -150,7 +141,13 @@
           "siglas": "SENADO DE PROGRESO",
           "nombre": "SENADO DE PROGRESO (PSOE Y ALIADOS)",
           "color": "#E10819",
-          "escanos": 16
+          "escanos": 15
+        },
+        {
+          "siglas": "Vox",
+          "nombre": "VOX",
+          "color": "#02C119",
+          "escanos": 1
         }
       ]
     },
@@ -275,7 +272,7 @@
       "ganador": {
         "siglas": "PP",
         "color": "#0557A1",
-        "escanos": 13,
+        "escanos": 11,
         "estado": "claro",
         "empatados": []
       },
@@ -284,13 +281,13 @@
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
           "color": "#0557A1",
-          "escanos": 13
+          "escanos": 11
         },
         {
           "siglas": "SENADO DE PROGRESO",
           "nombre": "SENADO DE PROGRESO (PSOE Y ALIADOS)",
           "color": "#E10819",
-          "escanos": 7
+          "escanos": 9
         }
       ]
     },
@@ -323,7 +320,7 @@
       "ganador": {
         "siglas": "EH Bildu",
         "color": "#A4CE4E",
-        "escanos": 9,
+        "escanos": 10,
         "estado": "claro",
         "empatados": []
       },
@@ -332,13 +329,13 @@
           "siglas": "EH Bildu",
           "nombre": "EUSKAL HERRIA BILDU",
           "color": "#A4CE4E",
-          "escanos": 9
+          "escanos": 10
         },
         {
           "siglas": "JxCAT - JUNTS",
           "nombre": "JUNTS PER CATALUNYA - JUNTS",
           "color": "#0B8457",
-          "escanos": 6
+          "escanos": 5
         },
         {
           "siglas": "SENADO DE PROGRESO",
@@ -351,24 +348,33 @@
     "10": {
       "nombre": "Extremadura",
       "ganador": {
-        "siglas": "SENADO DE PROGRESO",
-        "color": "#E10819",
-        "escanos": 5,
-        "estado": "claro",
-        "empatados": []
+        "siglas": "PP",
+        "color": "#0557A1",
+        "escanos": 4,
+        "estado": "empate",
+        "empatados": [
+          {
+            "siglas": "PP",
+            "color": "#0557A1"
+          },
+          {
+            "siglas": "SENADO DE PROGRESO",
+            "color": "#E10819"
+          }
+        ]
       },
       "composicion": [
-        {
-          "siglas": "SENADO DE PROGRESO",
-          "nombre": "SENADO DE PROGRESO (PSOE Y ALIADOS)",
-          "color": "#E10819",
-          "escanos": 5
-        },
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
           "color": "#0557A1",
-          "escanos": 3
+          "escanos": 4
+        },
+        {
+          "siglas": "SENADO DE PROGRESO",
+          "nombre": "SENADO DE PROGRESO (PSOE Y ALIADOS)",
+          "color": "#E10819",
+          "escanos": 4
         }
       ]
     },
@@ -491,9 +497,9 @@
           "escanos": 3
         },
         {
-          "siglas": "Vox",
-          "nombre": "VOX",
-          "color": "#02C119",
+          "siglas": "SENADO DE PROGRESO",
+          "nombre": "SENADO DE PROGRESO (PSOE Y ALIADOS)",
+          "color": "#E10819",
           "escanos": 1
         }
       ]
@@ -527,7 +533,7 @@
       "ganador": {
         "siglas": "PP",
         "color": "#0557A1",
-        "escanos": 9,
+        "escanos": 8,
         "estado": "claro",
         "empatados": []
       },
@@ -536,13 +542,13 @@
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
           "color": "#0557A1",
-          "escanos": 9
+          "escanos": 8
         },
         {
           "siglas": "SENADO DE PROGRESO",
           "nombre": "SENADO DE PROGRESO (PSOE Y ALIADOS)",
           "color": "#E10819",
-          "escanos": 3
+          "escanos": 4
         }
       ]
     },
@@ -658,25 +664,25 @@
               "nombre": "Miriam García Navarro",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 926
+              "votos": 1098
             },
             {
               "nombre": "Antonio Martínez Gómez",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 904
+              "votos": 1076
             },
             {
               "nombre": "Pilar Milagros Rojo Noguera",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 887
+              "votos": 1054
             },
             {
               "nombre": "Isabel Belén Iniesta Egido",
               "siglas": "SENADO DE PROGRESO",
               "color": "#E10819",
-              "votos": 865
+              "votos": 967
             }
           ]
         }
@@ -687,22 +693,31 @@
       "ganador": {
         "siglas": "PP",
         "color": "#0557A1",
-        "escanos": 3,
-        "estado": "claro",
-        "empatados": []
+        "escanos": 2,
+        "estado": "empate",
+        "empatados": [
+          {
+            "siglas": "PP",
+            "color": "#0557A1"
+          },
+          {
+            "siglas": "SENADO DE PROGRESO",
+            "color": "#E10819"
+          }
+        ]
       },
       "composicion": [
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
           "color": "#0557A1",
-          "escanos": 3
+          "escanos": 2
         },
         {
           "siglas": "SENADO DE PROGRESO",
           "nombre": "SENADO DE PROGRESO (PSOE Y ALIADOS)",
           "color": "#E10819",
-          "escanos": 1
+          "escanos": 2
         }
       ],
       "circunscripciones": [
@@ -714,25 +729,25 @@
               "nombre": "Eva Ortiz Vilella",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 759
+              "votos": 967
             },
             {
               "nombre": "Agustín Almodóbar Barceló",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 751
-            },
-            {
-              "nombre": "María Francisca Sempere Ripoll",
-              "siglas": "PP",
-              "color": "#0557A1",
-              "votos": 627
+              "votos": 961
             },
             {
               "nombre": "Francisco Miguel Fenollar Iváñez",
               "siglas": "SENADO DE PROGRESO",
               "color": "#E10819",
-              "votos": 625
+              "votos": 872
+            },
+            {
+              "nombre": "Inmaculada Orozco Ripoll",
+              "siglas": "SENADO DE PROGRESO",
+              "color": "#E10819",
+              "votos": 867
             }
           ]
         }
@@ -770,25 +785,25 @@
               "nombre": "Miguel Ángel Castellón Rubio",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 527
+              "votos": 742
             },
             {
               "nombre": "Ana María Martínez Labella",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 520
+              "votos": 733
             },
             {
               "nombre": "Juan José Matarí Sáez",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 501
+              "votos": 709
             },
             {
               "nombre": "María Jesús Amate Ruiz",
               "siglas": "SENADO DE PROGRESO",
               "color": "#E10819",
-              "votos": 350
+              "votos": 496
             }
           ]
         }
@@ -826,25 +841,25 @@
               "nombre": "Carlos García González",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 5396
+              "votos": 5572
             },
             {
               "nombre": "Alicia García Rodríguez",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 5364
+              "votos": 5541
             },
             {
               "nombre": "María Pilar Rodríguez Aparicio",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 5219
+              "votos": 5385
             },
             {
               "nombre": "Carlos Montesino Garro",
               "siglas": "SENADO DE PROGRESO",
               "color": "#E10819",
-              "votos": 2593
+              "votos": 2681
             }
           ]
         }
@@ -853,24 +868,33 @@
     "06": {
       "nombre": "Badajoz",
       "ganador": {
-        "siglas": "SENADO DE PROGRESO",
-        "color": "#E10819",
-        "escanos": 3,
-        "estado": "claro",
-        "empatados": []
+        "siglas": "PP",
+        "color": "#0557A1",
+        "escanos": 2,
+        "estado": "empate",
+        "empatados": [
+          {
+            "siglas": "PP",
+            "color": "#0557A1"
+          },
+          {
+            "siglas": "SENADO DE PROGRESO",
+            "color": "#E10819"
+          }
+        ]
       },
       "composicion": [
-        {
-          "siglas": "SENADO DE PROGRESO",
-          "nombre": "SENADO DE PROGRESO (PSOE Y ALIADOS)",
-          "color": "#E10819",
-          "escanos": 3
-        },
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
           "color": "#0557A1",
-          "escanos": 1
+          "escanos": 2
+        },
+        {
+          "siglas": "SENADO DE PROGRESO",
+          "nombre": "SENADO DE PROGRESO (PSOE Y ALIADOS)",
+          "color": "#E10819",
+          "escanos": 2
         }
       ],
       "circunscripciones": [
@@ -879,28 +903,28 @@
           "escanos": 4,
           "ganadores": [
             {
+              "nombre": "Ana Fernández Salguero Elena",
+              "siglas": "PP",
+              "color": "#0557A1",
+              "votos": 302
+            },
+            {
+              "nombre": "José Antonio Monago Terraza",
+              "siglas": "PP",
+              "color": "#0557A1",
+              "votos": 296
+            },
+            {
               "nombre": "José Luis Quintana Álvarez",
               "siglas": "SENADO DE PROGRESO",
               "color": "#E10819",
-              "votos": 100
+              "votos": 280
             },
             {
               "nombre": "Sandra Caballero Expósito",
               "siglas": "SENADO DE PROGRESO",
               "color": "#E10819",
-              "votos": 100
-            },
-            {
-              "nombre": "Joaquín Macías Rodríguez",
-              "siglas": "SENADO DE PROGRESO",
-              "color": "#E10819",
-              "votos": 100
-            },
-            {
-              "nombre": "Ana Fernández Salguero Elena",
-              "siglas": "PP",
-              "color": "#0557A1",
-              "votos": 54
+              "votos": 280
             }
           ]
         }
@@ -981,24 +1005,33 @@
     "08": {
       "nombre": "Barcelona",
       "ganador": {
-        "siglas": "JxCAT - JUNTS",
-        "color": "#0B8457",
-        "escanos": 3,
-        "estado": "claro",
-        "empatados": []
+        "siglas": "EH Bildu",
+        "color": "#A4CE4E",
+        "escanos": 2,
+        "estado": "empate",
+        "empatados": [
+          {
+            "siglas": "EH Bildu",
+            "color": "#A4CE4E"
+          },
+          {
+            "siglas": "JxCAT - JUNTS",
+            "color": "#0B8457"
+          }
+        ]
       },
       "composicion": [
-        {
-          "siglas": "JxCAT - JUNTS",
-          "nombre": "JUNTS PER CATALUNYA - JUNTS",
-          "color": "#0B8457",
-          "escanos": 3
-        },
         {
           "siglas": "EH Bildu",
           "nombre": "EUSKAL HERRIA BILDU",
           "color": "#A4CE4E",
-          "escanos": 1
+          "escanos": 2
+        },
+        {
+          "siglas": "JxCAT - JUNTS",
+          "nombre": "JUNTS PER CATALUNYA - JUNTS",
+          "color": "#0B8457",
+          "escanos": 2
         }
       ],
       "circunscripciones": [
@@ -1007,28 +1040,28 @@
           "escanos": 4,
           "ganadores": [
             {
-              "nombre": "Josep Maria Vida de Abadal i Serra",
-              "siglas": "JxCAT - JUNTS",
-              "color": "#0B8457",
-              "votos": 1098
-            },
-            {
               "nombre": "Francesc-Marc Álvaro i Vidal",
               "siglas": "EH Bildu",
               "color": "#A4CE4E",
-              "votos": 1061
+              "votos": 1354
+            },
+            {
+              "nombre": "Josep Maria Vida de Abadal i Serra",
+              "siglas": "JxCAT - JUNTS",
+              "color": "#0B8457",
+              "votos": 1309
             },
             {
               "nombre": "Anna Cols i Aguilar",
               "siglas": "JxCAT - JUNTS",
               "color": "#0B8457",
-              "votos": 1004
+              "votos": 1199
             },
             {
-              "nombre": "Oriol Izquierdo i Llopis",
-              "siglas": "JxCAT - JUNTS",
-              "color": "#0B8457",
-              "votos": 930
+              "nombre": "Mercedes Vidal Lago",
+              "siglas": "EH Bildu",
+              "color": "#A4CE4E",
+              "votos": 1198
             }
           ]
         }
@@ -1066,25 +1099,25 @@
               "nombre": "Francisco Javier Lacalle Lacalle",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 7252
+              "votos": 7698
             },
             {
               "nombre": "María Sandra Moneo Díez",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 7156
+              "votos": 7597
             },
             {
               "nombre": "Salvador De Foronda Vaquero",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 6883
+              "votos": 7318
             },
             {
               "nombre": "María Aitana Hernando Ruiz",
               "siglas": "SENADO DE PROGRESO",
               "color": "#E10819",
-              "votos": 4458
+              "votos": 4907
             }
           ]
         }
@@ -1131,25 +1164,25 @@
               "nombre": "Fernando Pizarro García",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 1049
+              "votos": 1250
             },
             {
               "nombre": "María Inés Rubio Díaz",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 1040
+              "votos": 1237
             },
             {
               "nombre": "Joaquín Cuello Martínez-Pereda",
               "siglas": "SENADO DE PROGRESO",
               "color": "#E10819",
-              "votos": 997
+              "votos": 1182
             },
             {
               "nombre": "Inés Mirella Conejero Domínguez",
               "siglas": "SENADO DE PROGRESO",
               "color": "#E10819",
-              "votos": 996
+              "votos": 1180
             }
           ]
         }
@@ -1187,25 +1220,25 @@
               "nombre": "Juan Carlos Ruiz Boix",
               "siglas": "SENADO DE PROGRESO",
               "color": "#E10819",
-              "votos": 460
+              "votos": 691
             },
             {
               "nombre": "Violeta Márquez Ruiz",
               "siglas": "SENADO DE PROGRESO",
               "color": "#E10819",
-              "votos": 456
+              "votos": 679
             },
             {
               "nombre": "Javier Rodríguez Cabeza",
               "siglas": "SENADO DE PROGRESO",
               "color": "#E10819",
-              "votos": 452
+              "votos": 671
             },
             {
               "nombre": "Jacinto Muñoz Madrid",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 444
+              "votos": 619
             }
           ]
         }
@@ -1243,25 +1276,25 @@
               "nombre": "Alberto Fabra Part",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 2587
+              "votos": 3064
             },
             {
               "nombre": "María Nieves Martínez Tarazona",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 2541
+              "votos": 3015
             },
             {
               "nombre": "Miguel Rovira de la Fuente",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 2520
+              "votos": 2996
             },
             {
               "nombre": "Eva María Redondo Gamero",
               "siglas": "SENADO DE PROGRESO",
               "color": "#E10819",
-              "votos": 1888
+              "votos": 2202
             }
           ]
         }
@@ -1299,25 +1332,25 @@
               "nombre": "Rosa Melchor Quiralte",
               "siglas": "SENADO DE PROGRESO",
               "color": "#E10819",
-              "votos": 563
+              "votos": 786
             },
             {
               "nombre": "Pedro César Mellado Moreno",
               "siglas": "SENADO DE PROGRESO",
               "color": "#E10819",
-              "votos": 562
+              "votos": 784
             },
             {
               "nombre": "María del Carmen Ballesteros Vélez",
               "siglas": "SENADO DE PROGRESO",
               "color": "#E10819",
-              "votos": 546
+              "votos": 769
             },
             {
               "nombre": "Raúl Dalmacio Valero Mejía",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 325
+              "votos": 566
             }
           ]
         }
@@ -1340,9 +1373,9 @@
           "escanos": 3
         },
         {
-          "siglas": "SENADO DE PROGRESO",
-          "nombre": "SENADO DE PROGRESO (PSOE Y ALIADOS)",
-          "color": "#E10819",
+          "siglas": "Vox",
+          "nombre": "VOX",
+          "color": "#02C119",
           "escanos": 1
         }
       ],
@@ -1352,28 +1385,28 @@
           "escanos": 4,
           "ganadores": [
             {
-              "nombre": "María Dolores Blanco López",
-              "siglas": "PP",
-              "color": "#0557A1",
-              "votos": 65
-            },
-            {
               "nombre": "Salvador Fuentes Lopera",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 64
+              "votos": 226
+            },
+            {
+              "nombre": "María Dolores Blanco López",
+              "siglas": "PP",
+              "color": "#0557A1",
+              "votos": 223
             },
             {
               "nombre": "Florentino Santos Porras",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 62
+              "votos": 209
             },
             {
-              "nombre": "Rafaela Crespín Rubio",
-              "siglas": "SENADO DE PROGRESO",
-              "color": "#E10819",
-              "votos": 44
+              "nombre": "Miguel Antonio Gómez de la Rosa Aranda",
+              "siglas": "Vox",
+              "color": "#02C119",
+              "votos": 158
             }
           ]
         }
@@ -1411,25 +1444,25 @@
               "nombre": "José Manuel Rey Varela",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 3513
+              "votos": 4710
             },
             {
               "nombre": "Marta González Vázquez",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 3449
+              "votos": 4606
             },
             {
               "nombre": "Adrián Pardo López",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 3418
+              "votos": 4545
             },
             {
               "nombre": "Gumersindo Guinarte Cabada",
               "siglas": "SENADO DE PROGRESO",
               "color": "#E10819",
-              "votos": 1682
+              "votos": 2491
             }
           ]
         }
@@ -1467,25 +1500,25 @@
               "nombre": "María Jesús Bonilla Domínguez",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 2514
+              "votos": 2699
             },
             {
               "nombre": "Daniel Pérez Osma",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 2492
+              "votos": 2679
             },
             {
               "nombre": "Alejo Joaquín Miranda De Larra Arnaiz",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 2065
+              "votos": 2202
             },
             {
               "nombre": "José López Carrizo",
               "siglas": "SENADO DE PROGRESO",
               "color": "#E10819",
-              "votos": 1999
+              "votos": 2177
             }
           ]
         }
@@ -1532,25 +1565,25 @@
               "nombre": "Etna Estrems Fayos",
               "siglas": "EH Bildu",
               "color": "#A4CE4E",
-              "votos": 1937
+              "votos": 2297
             },
             {
               "nombre": "Joan Bagué i Roura",
               "siglas": "JxCAT - JUNTS",
               "color": "#0B8457",
-              "votos": 1743
-            },
-            {
-              "nombre": "Miquel Reverter Tres",
-              "siglas": "EH Bildu",
-              "color": "#A4CE4E",
-              "votos": 1662
+              "votos": 2135
             },
             {
               "nombre": "Júlia Barceló i Puig",
               "siglas": "JxCAT - JUNTS",
               "color": "#0B8457",
-              "votos": 1654
+              "votos": 2031
+            },
+            {
+              "nombre": "Miquel Reverter Tres",
+              "siglas": "EH Bildu",
+              "color": "#A4CE4E",
+              "votos": 1979
             }
           ]
         }
@@ -1644,25 +1677,25 @@
               "nombre": "Lucas Castillo Rodríguez",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 3226
+              "votos": 3376
             },
             {
               "nombre": "María Patricio Zafra",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 3177
+              "votos": 3321
             },
             {
               "nombre": "Antonio Román Jasanada",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 3101
+              "votos": 3243
             },
             {
               "nombre": "Rafael Esteban Santamaría",
               "siglas": "SENADO DE PROGRESO",
               "color": "#E10819",
-              "votos": 2916
+              "votos": 3062
             }
           ]
         }
@@ -1700,25 +1733,25 @@
               "nombre": "Sonia Jacinto Garcia",
               "siglas": "EH Bildu",
               "color": "#A4CE4E",
-              "votos": 5533
+              "votos": 7164
             },
             {
               "nombre": "Mario Zubiaga Garate",
               "siglas": "EH Bildu",
               "color": "#A4CE4E",
-              "votos": 5432
+              "votos": 7031
             },
             {
               "nombre": "Olaia Duarte Lopez",
               "siglas": "EH Bildu",
               "color": "#A4CE4E",
-              "votos": 5426
+              "votos": 7011
             },
             {
               "nombre": "Luke Uribe-Etxebarria Apalategi",
               "siglas": "EAJ-PNV",
               "color": "#00843D",
-              "votos": 2611
+              "votos": 3615
             }
           ]
         }
@@ -1812,25 +1845,25 @@
               "nombre": "José Antonio Lagüens Martín",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 1992
+              "votos": 2356
             },
             {
               "nombre": "Melania Mur Sangra",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 1974
+              "votos": 2339
             },
             {
               "nombre": "Blanca Mónica Galindo Sanz",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 1730
+              "votos": 2051
             },
             {
               "nombre": "Tania Solans Raluy",
               "siglas": "SENADO DE PROGRESO",
               "color": "#E10819",
-              "votos": 1725
+              "votos": 2043
             }
           ]
         }
@@ -1924,25 +1957,25 @@
               "nombre": "Silvia Franco González",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 2223
+              "votos": 2542
             },
             {
               "nombre": "Antonio Silván Rodríguez",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 2178
+              "votos": 2489
             },
             {
               "nombre": "María Asunción Mayo Fernández",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 2133
+              "votos": 2436
             },
             {
               "nombre": "Salvador Vidal Varela",
               "siglas": "SENADO DE PROGRESO",
               "color": "#E10819",
-              "votos": 1495
+              "votos": 1820
             }
           ]
         }
@@ -1980,25 +2013,25 @@
               "nombre": "Sílvia Martínez i Fuentes",
               "siglas": "EH Bildu",
               "color": "#A4CE4E",
-              "votos": 1746
+              "votos": 1833
             },
             {
               "nombre": "Pol Oliva i Solé",
               "siglas": "EH Bildu",
               "color": "#A4CE4E",
-              "votos": 1604
+              "votos": 1683
             },
             {
               "nombre": "Judith Gisbert i Ester",
               "siglas": "EH Bildu",
               "color": "#A4CE4E",
-              "votos": 1545
+              "votos": 1626
             },
             {
               "nombre": "Rosa Maria Melines i Rius",
               "siglas": "JxCAT - JUNTS",
               "color": "#0B8457",
-              "votos": 1430
+              "votos": 1496
             }
           ]
         }
@@ -2036,25 +2069,25 @@
               "nombre": "Javier Merino Martínez",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 2579
+              "votos": 2812
             },
             {
               "nombre": "María del Mar San Martín Ibarra",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 2533
+              "votos": 2770
             },
             {
               "nombre": "Carlos Yécora Roca",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 2454
+              "votos": 2684
             },
             {
               "nombre": "Concepción Andreu Rodríguez",
               "siglas": "SENADO DE PROGRESO",
               "color": "#E10819",
-              "votos": 1942
+              "votos": 2219
             }
           ]
         }
@@ -2092,25 +2125,25 @@
               "nombre": "José Manuel Barreiro Fernández",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 2765
+              "votos": 4080
             },
             {
               "nombre": "Dolores Castro Ochoa",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 2747
+              "votos": 4044
             },
             {
               "nombre": "Juan Carlos Serrano López",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 2730
+              "votos": 4016
             },
             {
               "nombre": "César Alejandro Mogo Zaro",
               "siglas": "SENADO DE PROGRESO",
               "color": "#E10819",
-              "votos": 1235
+              "votos": 1963
             }
           ]
         }
@@ -2148,25 +2181,25 @@
               "nombre": "María Acín Carrera",
               "siglas": "SENADO DE PROGRESO",
               "color": "#E10819",
-              "votos": 452
+              "votos": 472
             },
             {
               "nombre": "Antonio Hernando Vera",
               "siglas": "SENADO DE PROGRESO",
               "color": "#E10819",
-              "votos": 450
+              "votos": 469
             },
             {
               "nombre": "José Luis García Sánchez",
               "siglas": "SENADO DE PROGRESO",
               "color": "#E10819",
-              "votos": 445
+              "votos": 464
             },
             {
               "nombre": "Pedro Rollán Ojeda",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 240
+              "votos": 269
             }
           ]
         }
@@ -2245,9 +2278,9 @@
           "escanos": 3
         },
         {
-          "siglas": "Vox",
-          "nombre": "VOX",
-          "color": "#02C119",
+          "siglas": "SENADO DE PROGRESO",
+          "nombre": "SENADO DE PROGRESO (PSOE Y ALIADOS)",
+          "color": "#E10819",
           "escanos": 1
         }
       ],
@@ -2260,25 +2293,25 @@
               "nombre": "Francisco Martín Bernabé Pérez",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 356
+              "votos": 511
             },
             {
               "nombre": "María Hernández Benítez",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 351
+              "votos": 506
             },
             {
               "nombre": "Antonio Luengo Zapata",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 345
+              "votos": 495
             },
             {
-              "nombre": "José Manuel Pancorbo de la Torre",
-              "siglas": "Vox",
-              "color": "#02C119",
-              "votos": 287
+              "nombre": "Irene Jódar Pérez",
+              "siglas": "SENADO DE PROGRESO",
+              "color": "#E10819",
+              "votos": 466
             }
           ]
         }
@@ -2316,25 +2349,25 @@
               "nombre": "Florencio Aoiz Monreal",
               "siglas": "EH Bildu",
               "color": "#A4CE4E",
-              "votos": 2205
+              "votos": 2230
             },
             {
               "nombre": "Paula García García",
               "siglas": "EH Bildu",
               "color": "#A4CE4E",
-              "votos": 1827
+              "votos": 1848
             },
             {
               "nombre": "Ane María Sánchez Jiménez",
               "siglas": "SENADO DE PROGRESO",
               "color": "#E10819",
-              "votos": 1803
+              "votos": 1843
             },
             {
               "nombre": "Angel Martín Unzue Ayanz",
               "siglas": "EH Bildu",
               "color": "#A4CE4E",
-              "votos": 1660
+              "votos": 1680
             }
           ]
         }
@@ -2372,25 +2405,25 @@
               "nombre": "Miguel Ángel Santalices Vieira",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 3749
+              "votos": 4306
             },
             {
               "nombre": "Rosa María Sánchez Gándara",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 3692
+              "votos": 4241
             },
             {
               "nombre": "José Antonio Cerdeira Pérez",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 3674
+              "votos": 4217
             },
             {
               "nombre": "María Fernández Ojea",
               "siglas": "SENADO DE PROGRESO",
               "color": "#E10819",
-              "votos": 1378
+              "votos": 1688
             }
           ]
         }
@@ -2434,28 +2467,28 @@
           "escanos": 4,
           "ganadores": [
             {
-              "nombre": "María del Pilar Fernández Pardo",
-              "siglas": "PP",
-              "color": "#0557A1",
-              "votos": 2049
-            },
-            {
               "nombre": "Silverio Argüelles García",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 2047
+              "votos": 2425
+            },
+            {
+              "nombre": "María del Pilar Fernández Pardo",
+              "siglas": "PP",
+              "color": "#0557A1",
+              "votos": 2425
             },
             {
               "nombre": "Iván González Espina",
               "siglas": "SENADO DE PROGRESO",
               "color": "#E10819",
-              "votos": 1842
+              "votos": 2132
             },
             {
               "nombre": "Antona Luengo Sánchez",
               "siglas": "SENADO DE PROGRESO",
               "color": "#E10819",
-              "votos": 1806
+              "votos": 2095
             }
           ]
         }
@@ -2493,25 +2526,25 @@
               "nombre": "Roberto Martín Casado",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 3534
+              "votos": 3718
             },
             {
               "nombre": "Cristina Sandino Vallejo",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 3516
+              "votos": 3698
             },
             {
               "nombre": "Jorge Domingo Martínez Antolín",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 3445
+              "votos": 3624
             },
             {
               "nombre": "Rosa María Aldea Gómez",
               "siglas": "SENADO DE PROGRESO",
               "color": "#E10819",
-              "votos": 1681
+              "votos": 1761
             }
           ]
         }
@@ -2577,25 +2610,25 @@
               "nombre": "Nidia María Arévalo Gómez",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 736
+              "votos": 995
             },
             {
               "nombre": "José Crespo Iglesias",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 730
+              "votos": 985
             },
             {
               "nombre": "Mónica Domínguez Estévez",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 707
+              "votos": 953
             },
             {
               "nombre": "María del Carmen «Carmela» Silva Rego",
               "siglas": "SENADO DE PROGRESO",
               "color": "#E10819",
-              "votos": 394
+              "votos": 533
             }
           ]
         }
@@ -2633,25 +2666,25 @@
               "nombre": "Bienvenido de Arriba Sánchez",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 7263
+              "votos": 7459
             },
             {
               "nombre": "Marta Labrador Gutiérrez",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 7220
+              "votos": 7418
             },
             {
               "nombre": "Pedro Samuel Martín García",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 7042
+              "votos": 7235
             },
             {
               "nombre": "Carlos Fernández Chanca",
               "siglas": "SENADO DE PROGRESO",
               "color": "#E10819",
-              "votos": 3665
+              "votos": 3836
             }
           ]
         }
@@ -2722,25 +2755,25 @@
               "nombre": "Luis Venancio Martínez Abad",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 863
+              "votos": 1228
             },
             {
               "nombre": "Gema Igual Ortiz",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 851
+              "votos": 1216
             },
             {
               "nombre": "María Carmen Bedoya Morton",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 850
+              "votos": 1211
             },
             {
               "nombre": "Paz Mercedes de la Cuesta Aguado",
               "siglas": "SENADO DE PROGRESO",
               "color": "#E10819",
-              "votos": 655
+              "votos": 972
             }
           ]
         }
@@ -2778,25 +2811,25 @@
               "nombre": "Juan José Sanz Vitorio",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 3304
+              "votos": 3782
             },
             {
               "nombre": "María Ángeles García Herrero",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 3280
+              "votos": 3758
             },
             {
               "nombre": "José María Bravo Gozalo",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 3211
+              "votos": 3681
             },
             {
               "nombre": "María del Lirio Martín García",
               "siglas": "SENADO DE PROGRESO",
               "color": "#E10819",
-              "votos": 1826
+              "votos": 2069
             }
           ]
         }
@@ -2890,25 +2923,25 @@
               "nombre": "Benito Serrano Mata",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 2960
+              "votos": 3086
             },
             {
               "nombre": "María Yolanda de Gregorio Pachón",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 2925
+              "votos": 3052
             },
             {
               "nombre": "Javier Jiménez Santamaría",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 2750
+              "votos": 2868
             },
             {
               "nombre": "Ana Alegre Martínez",
               "siglas": "SENADO DE PROGRESO",
               "color": "#E10819",
-              "votos": 1322
+              "votos": 1390
             }
           ]
         }
@@ -2946,25 +2979,25 @@
               "nombre": "Noemí Llauradó Sans",
               "siglas": "EH Bildu",
               "color": "#A4CE4E",
-              "votos": 946
+              "votos": 1289
             },
             {
               "nombre": "Xavier Faura Sanmartín",
               "siglas": "EH Bildu",
               "color": "#A4CE4E",
-              "votos": 838
+              "votos": 1165
             },
             {
               "nombre": "Montserrat Ventura Jané",
               "siglas": "EH Bildu",
               "color": "#A4CE4E",
-              "votos": 812
+              "votos": 1128
             },
             {
               "nombre": "Manel de la Vega Carrera",
               "siglas": "SENADO DE PROGRESO",
               "color": "#E10819",
-              "votos": 605
+              "votos": 959
             }
           ]
         }
@@ -3002,25 +3035,25 @@
               "nombre": "Emma Buj Sánchez",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 2733
+              "votos": 2994
             },
             {
               "nombre": "Carlos Boné Amela",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 2614
+              "votos": 2865
             },
             {
               "nombre": "Celia Durbán Solaz",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 2503
+              "votos": 2749
             },
             {
               "nombre": "María José Villalba Chavarría",
               "siglas": "SENADO DE PROGRESO",
               "color": "#E10819",
-              "votos": 1989
+              "votos": 2207
             }
           ]
         }
@@ -3029,23 +3062,23 @@
     "45": {
       "nombre": "Toledo",
       "ganador": {
-        "siglas": "PP",
-        "color": "#0557A1",
+        "siglas": "SENADO DE PROGRESO",
+        "color": "#E10819",
         "escanos": 3,
         "estado": "claro",
         "empatados": []
       },
       "composicion": [
         {
-          "siglas": "PP",
-          "nombre": "PARTIDO POPULAR",
-          "color": "#0557A1",
-          "escanos": 3
-        },
-        {
           "siglas": "SENADO DE PROGRESO",
           "nombre": "SENADO DE PROGRESO (PSOE Y ALIADOS)",
           "color": "#E10819",
+          "escanos": 3
+        },
+        {
+          "siglas": "PP",
+          "nombre": "PARTIDO POPULAR",
+          "color": "#0557A1",
           "escanos": 1
         }
       ],
@@ -3055,28 +3088,28 @@
           "escanos": 4,
           "ganadores": [
             {
-              "nombre": "Agustín Conde Bajén",
-              "siglas": "PP",
-              "color": "#0557A1",
-              "votos": 561
-            },
-            {
-              "nombre": "María Pilar Alía Aguado",
-              "siglas": "PP",
-              "color": "#0557A1",
-              "votos": 555
-            },
-            {
-              "nombre": "Vicente Tirado Ochoa",
-              "siglas": "PP",
-              "color": "#0557A1",
-              "votos": 542
-            },
-            {
               "nombre": "José Manuel Tofiño Pérez",
               "siglas": "SENADO DE PROGRESO",
               "color": "#E10819",
-              "votos": 516
+              "votos": 763
+            },
+            {
+              "nombre": "María Isabel Álvarez Domínguez",
+              "siglas": "SENADO DE PROGRESO",
+              "color": "#E10819",
+              "votos": 757
+            },
+            {
+              "nombre": "Agustín Conde Bajén",
+              "siglas": "PP",
+              "color": "#0557A1",
+              "votos": 752
+            },
+            {
+              "nombre": "Ignacio Hernández Rodríguez",
+              "siglas": "SENADO DE PROGRESO",
+              "color": "#E10819",
+              "votos": 747
             }
           ]
         }
@@ -3170,25 +3203,25 @@
               "nombre": "Jesús Julio Carnero García",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 3710
+              "votos": 3844
             },
             {
               "nombre": "María Mercedes Cantalapiedra Álvarez",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 3709
+              "votos": 3840
             },
             {
               "nombre": "José Ángel Alonso Pérez",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 3649
+              "votos": 3777
             },
             {
               "nombre": "Sara Maria Galván Lobato",
               "siglas": "SENADO DE PROGRESO",
               "color": "#E10819",
-              "votos": 2073
+              "votos": 2132
             }
           ]
         }
@@ -3226,25 +3259,25 @@
               "nombre": "Txema Oleaga Zalvidea",
               "siglas": "SENADO DE PROGRESO",
               "color": "#E10819",
-              "votos": 8190
-            },
-            {
-              "nombre": "Idurre Bideguren Gabantxo",
-              "siglas": "EH Bildu",
-              "color": "#A4CE4E",
-              "votos": 8080
+              "votos": 11678
             },
             {
               "nombre": "Alba Gutierrez Gomez",
               "siglas": "SENADO DE PROGRESO",
               "color": "#E10819",
-              "votos": 8032
+              "votos": 11444
             },
             {
               "nombre": "Juan Carlos (Txitxo) Abascal Candas",
               "siglas": "SENADO DE PROGRESO",
               "color": "#E10819",
-              "votos": 7788
+              "votos": 11024
+            },
+            {
+              "nombre": "Idurre Bideguren Gabantxo",
+              "siglas": "EH Bildu",
+              "color": "#A4CE4E",
+              "votos": 10906
             }
           ]
         }
@@ -3282,25 +3315,25 @@
               "nombre": "José María Barrios Tejero",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 2811
+              "votos": 3022
             },
             {
               "nombre": "Elvira Velasco Morillo",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 2759
+              "votos": 2970
             },
             {
               "nombre": "Óscar Ramajo Prada",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 2721
+              "votos": 2930
             },
             {
               "nombre": "José Fernández Blanco",
               "siglas": "SENADO DE PROGRESO",
               "color": "#E10819",
-              "votos": 1717
+              "votos": 1852
             }
           ]
         }
@@ -3338,25 +3371,25 @@
               "nombre": "Luis María Beamonte Mesa",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 4375
+              "votos": 4506
             },
             {
               "nombre": "María Elena Bondía Pinós",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 4340
+              "votos": 4477
             },
             {
               "nombre": "José Manuel Aranda Lassa",
               "siglas": "PP",
               "color": "#0557A1",
-              "votos": 3709
+              "votos": 3809
             },
             {
               "nombre": "Miguel Dalmau Blanco",
               "siglas": "SENADO DE PROGRESO",
               "color": "#E10819",
-              "votos": 3309
+              "votos": 3383
             }
           ]
         }
